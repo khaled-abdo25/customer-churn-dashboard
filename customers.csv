@@ -1,0 +1,2401 @@
+customer_id,signup_date,plan,contract,monthly_fee,tenure_months,support_tickets,last_active_days,churned,churn_reason
+CUST-00001,2025-06-13,Basic,Annual,199,2,1,165,1,Too expensive
+CUST-00002,2024-01-31,Basic,Annual,199,1,0,7,0,
+CUST-00003,2025-06-03,Standard,Monthly,349,28,0,25,0,
+CUST-00004,2024-10-14,Premium,Annual,599,7,0,50,0,
+CUST-00005,2024-07-15,Basic,Monthly,199,15,0,18,0,
+CUST-00006,2024-07-15,Basic,Monthly,199,10,2,62,0,
+CUST-00007,2025-04-16,Standard,Annual,349,15,8,40,0,
+CUST-00008,2025-05-30,Basic,Annual,199,36,0,9,0,
+CUST-00009,2025-06-09,Basic,Annual,199,1,3,86,1,Too expensive
+CUST-00010,2024-01-25,Basic,Monthly,199,4,0,159,1,Missing features I need
+CUST-00011,2025-01-30,Basic,Annual,199,13,5,25,0,
+CUST-00012,2025-02-10,Standard,Annual,349,2,0,69,0,
+CUST-00013,2024-09-01,Standard,Annual,349,3,5,28,0,
+CUST-00014,2024-11-01,Standard,Monthly,349,11,0,195,1,Missing features I need
+CUST-00015,2025-09-20,Premium,Annual,599,6,3,27,0,
+CUST-00016,2024-03-14,Premium,Annual,599,10,0,41,0,
+CUST-00017,2024-07-20,Basic,Monthly,199,17,0,76,0,
+CUST-00018,2025-09-30,Standard,Annual,349,5,3,76,0,
+CUST-00019,2025-08-01,Basic,Annual,199,8,0,107,1,Too hard to use
+CUST-00020,2025-06-22,Basic,Monthly,199,9,8,47,1,Poor support experience
+CUST-00021,2025-08-01,Basic,Monthly,199,14,0,146,1,Too expensive
+CUST-00022,2024-06-02,Standard,Monthly,349,25,0,75,0,
+CUST-00023,2025-08-11,Basic,Monthly,199,36,0,68,0,
+CUST-00024,2024-06-30,Basic,Monthly,199,3,0,78,1,Too hard to use
+CUST-00025,2024-02-04,Basic,Annual,199,6,2,60,0,
+CUST-00026,2025-02-03,Standard,Monthly,349,2,0,148,1,Too hard to use
+CUST-00027,2024-05-07,Premium,Annual,599,19,1,39,1,Too expensive
+CUST-00028,2024-01-28,Standard,Monthly,349,8,0,112,1,Missing features I need
+CUST-00029,2024-12-03,Basic,Monthly,199,25,1,75,1,Missing features I need
+CUST-00030,2024-06-26,Standard,Monthly,349,4,1,112,1,Missing features I need
+CUST-00031,2025-02-21,Premium,Monthly,599,8,0,32,0,
+CUST-00032,2024-02-03,Basic,Monthly,199,7,2,136,1,Too expensive
+CUST-00033,2025-04-09,Premium,Monthly,599,19,5,13,0,
+CUST-00034,2025-05-06,Standard,Monthly,349,14,0,73,1,Switched to a competitor
+CUST-00035,2024-06-20,Basic,Annual,199,11,1,71,0,
+CUST-00036,2024-06-01,Basic,Monthly,199,2,8,40,0,
+CUST-00037,2025-02-13,Standard,Monthly,349,14,3,5,0,
+CUST-00038,2024-10-22,Premium,Monthly,599,17,2,76,0,
+CUST-00039,2024-10-24,Standard,Annual,349,1,5,60,0,
+CUST-00040,2025-07-10,Basic,Monthly,199,17,2,2,0,
+CUST-00041,2025-05-11,Premium,Monthly,599,1,2,16,0,
+CUST-00042,2025-05-25,Basic,Monthly,199,7,0,88,1,Missing features I need
+CUST-00043,2024-11-16,Standard,Annual,349,7,0,80,0,
+CUST-00044,2024-09-25,Premium,Annual,599,36,0,23,0,
+CUST-00045,2024-10-18,Standard,Monthly,349,4,0,53,1,No longer needed
+CUST-00046,2025-03-03,Standard,Monthly,349,3,0,33,0,
+CUST-00047,2025-01-29,Premium,Monthly,599,1,0,71,1,Too hard to use
+CUST-00048,2024-03-20,Premium,Annual,599,4,2,82,0,
+CUST-00049,2024-05-05,Basic,Monthly,199,6,1,76,1,Switched to a competitor
+CUST-00050,2024-04-22,Premium,Monthly,599,14,2,10,0,
+CUST-00051,2025-08-01,Basic,Monthly,199,10,2,38,0,
+CUST-00052,2025-01-31,Basic,Annual,199,10,3,36,0,
+CUST-00053,2025-07-02,Basic,Monthly,199,9,0,69,0,
+CUST-00054,2025-02-05,Premium,Annual,599,8,0,65,0,
+CUST-00055,2024-06-06,Basic,Monthly,199,32,3,81,0,
+CUST-00056,2025-06-21,Standard,Monthly,349,2,5,11,0,
+CUST-00057,2025-05-22,Basic,Monthly,199,9,0,109,1,Switched to a competitor
+CUST-00058,2025-03-23,Basic,Monthly,199,19,0,64,0,
+CUST-00059,2024-09-21,Premium,Monthly,599,6,8,26,0,
+CUST-00060,2025-09-25,Premium,Annual,599,1,0,114,1,Too expensive
+CUST-00061,2024-12-03,Basic,Monthly,199,2,0,88,0,
+CUST-00062,2024-03-15,Basic,Monthly,199,10,0,150,1,No longer needed
+CUST-00063,2024-08-11,Basic,Annual,199,12,1,67,0,
+CUST-00064,2024-07-09,Basic,Annual,199,22,2,40,0,
+CUST-00065,2025-09-01,Premium,Annual,599,1,8,38,0,
+CUST-00066,2024-05-09,Basic,Annual,199,3,2,190,1,Too hard to use
+CUST-00067,2025-09-23,Standard,Monthly,349,6,0,43,1,Too expensive
+CUST-00068,2024-04-23,Premium,Monthly,599,5,1,177,1,Missing features I need
+CUST-00069,2024-12-31,Premium,Annual,599,31,1,199,1,Poor support experience
+CUST-00070,2024-05-12,Standard,Monthly,349,9,0,36,0,
+CUST-00071,2025-07-17,Basic,Monthly,199,13,1,84,0,
+CUST-00072,2025-02-18,Standard,Monthly,349,34,5,10,0,
+CUST-00073,2024-07-02,Standard,Monthly,349,5,2,50,1,Too expensive
+CUST-00074,2024-05-29,Standard,Annual,349,1,1,3,0,
+CUST-00075,2025-05-20,Standard,Annual,349,5,0,60,1,Too hard to use
+CUST-00076,2025-09-20,Standard,Annual,349,3,1,31,0,
+CUST-00077,2025-06-02,Basic,Monthly,199,1,0,153,1,No longer needed
+CUST-00078,2024-11-18,Basic,Monthly,199,25,0,56,1,Switched to a competitor
+CUST-00079,2024-10-22,Basic,Annual,199,7,1,139,1,No longer needed
+CUST-00080,2025-06-13,Premium,Monthly,599,21,1,20,0,
+CUST-00081,2024-12-17,Standard,Monthly,349,17,0,73,0,
+CUST-00082,2025-04-14,Basic,Monthly,199,5,2,14,0,
+CUST-00083,2025-08-02,Basic,Annual,199,8,3,123,1,Missing features I need
+CUST-00084,2024-06-29,Standard,Monthly,349,20,1,186,1,Missing features I need
+CUST-00085,2025-09-13,Basic,Monthly,199,4,1,32,0,
+CUST-00086,2024-12-12,Standard,Monthly,349,21,1,79,0,
+CUST-00087,2024-11-09,Basic,Monthly,199,4,2,73,1,No longer needed
+CUST-00088,2024-10-23,Basic,Annual,199,16,0,37,0,
+CUST-00089,2024-10-15,Standard,Monthly,349,1,2,39,0,
+CUST-00090,2024-07-06,Basic,Monthly,199,5,0,113,1,Too hard to use
+CUST-00091,2024-03-14,Basic,Monthly,199,29,1,57,0,
+CUST-00092,2024-11-19,Basic,Monthly,199,3,3,90,0,
+CUST-00093,2025-01-07,Basic,Monthly,199,11,2,156,1,Too hard to use
+CUST-00094,2025-06-25,Basic,Annual,199,6,0,46,1,Too expensive
+CUST-00095,2024-01-24,Basic,Monthly,199,3,1,86,0,
+CUST-00096,2025-03-15,Premium,Monthly,599,6,1,70,0,
+CUST-00097,2025-09-07,Basic,Monthly,199,10,1,193,1,Switched to a competitor
+CUST-00098,2024-03-09,Standard,Annual,349,3,0,45,0,
+CUST-00099,2024-01-15,Basic,Monthly,199,4,3,127,1,Switched to a competitor
+CUST-00100,2024-02-15,Basic,Annual,199,10,3,36,0,
+CUST-00101,2024-02-21,Premium,Monthly,599,1,0,7,0,
+CUST-00102,2025-06-20,Basic,Monthly,199,1,2,113,1,Too expensive
+CUST-00103,2024-07-23,Basic,Monthly,199,2,2,143,1,No longer needed
+CUST-00104,2025-09-30,Standard,Annual,349,16,2,78,0,
+CUST-00105,2025-01-08,Premium,Monthly,599,19,2,52,0,
+CUST-00106,2024-10-25,Premium,Annual,599,6,2,21,0,
+CUST-00107,2025-09-18,Standard,Monthly,349,7,2,109,1,No longer needed
+CUST-00108,2024-05-14,Basic,Monthly,199,6,5,206,1,No longer needed
+CUST-00109,2024-05-29,Standard,Annual,349,21,1,48,0,
+CUST-00110,2024-07-23,Basic,Monthly,199,7,2,103,1,Too hard to use
+CUST-00111,2024-01-25,Premium,Annual,599,4,0,7,0,
+CUST-00112,2024-09-02,Premium,Annual,599,3,0,41,0,
+CUST-00113,2025-08-20,Basic,Annual,199,13,1,3,0,
+CUST-00114,2024-06-03,Premium,Annual,599,11,0,13,0,
+CUST-00115,2024-11-23,Basic,Monthly,199,7,3,107,1,Missing features I need
+CUST-00116,2025-05-06,Basic,Monthly,199,9,0,9,0,
+CUST-00117,2024-05-27,Standard,Monthly,349,3,5,3,0,
+CUST-00118,2024-10-30,Basic,Monthly,199,15,0,167,1,No longer needed
+CUST-00119,2025-07-27,Standard,Monthly,349,16,5,65,0,
+CUST-00120,2024-08-05,Standard,Monthly,349,14,3,81,0,
+CUST-00121,2025-03-14,Basic,Monthly,199,23,5,63,0,
+CUST-00122,2025-08-20,Basic,Monthly,199,17,3,1,0,
+CUST-00123,2025-07-22,Basic,Monthly,199,16,2,34,0,
+CUST-00124,2025-01-19,Basic,Annual,199,3,1,58,0,
+CUST-00125,2025-07-26,Standard,Monthly,349,5,2,12,0,
+CUST-00126,2024-04-15,Standard,Monthly,349,5,0,57,1,Too hard to use
+CUST-00127,2025-03-24,Standard,Monthly,349,1,1,22,0,
+CUST-00128,2025-07-11,Basic,Annual,199,23,0,8,0,
+CUST-00129,2024-07-31,Premium,Annual,599,32,8,36,0,
+CUST-00130,2025-08-26,Premium,Monthly,599,29,5,31,0,
+CUST-00131,2025-02-26,Standard,Monthly,349,2,0,158,1,Switched to a competitor
+CUST-00132,2024-01-01,Standard,Annual,349,9,0,184,1,Too expensive
+CUST-00133,2024-01-13,Basic,Monthly,199,11,1,102,1,Switched to a competitor
+CUST-00134,2025-08-07,Standard,Annual,349,28,5,57,0,
+CUST-00135,2025-03-19,Standard,Annual,349,24,1,52,1,Poor support experience
+CUST-00136,2024-10-17,Basic,Annual,199,7,3,5,0,
+CUST-00137,2024-03-12,Basic,Annual,199,20,1,40,0,
+CUST-00138,2024-09-18,Basic,Annual,199,21,0,83,0,
+CUST-00139,2025-02-17,Standard,Annual,349,4,0,65,0,
+CUST-00140,2025-05-05,Basic,Monthly,199,12,2,26,0,
+CUST-00141,2025-04-19,Premium,Monthly,599,6,3,32,1,No longer needed
+CUST-00142,2024-10-12,Basic,Annual,199,2,0,64,0,
+CUST-00143,2024-05-27,Basic,Monthly,199,12,2,55,0,
+CUST-00144,2024-06-29,Standard,Annual,349,9,5,11,0,
+CUST-00145,2025-04-27,Standard,Annual,349,14,0,90,0,
+CUST-00146,2025-01-22,Standard,Monthly,349,36,0,11,0,
+CUST-00147,2025-07-03,Premium,Annual,599,11,3,66,0,
+CUST-00148,2024-06-19,Standard,Monthly,349,1,0,72,0,
+CUST-00149,2025-01-01,Standard,Monthly,349,6,1,20,0,
+CUST-00150,2024-05-27,Premium,Annual,599,10,0,80,0,
+CUST-00151,2025-07-26,Basic,Annual,199,22,2,14,0,
+CUST-00152,2025-03-12,Standard,Monthly,349,13,5,83,0,
+CUST-00153,2025-03-13,Basic,Annual,199,10,1,51,0,
+CUST-00154,2024-07-02,Standard,Monthly,349,8,5,55,0,
+CUST-00155,2025-01-04,Standard,Monthly,349,3,1,18,0,
+CUST-00156,2024-01-16,Basic,Annual,199,2,0,161,1,Too hard to use
+CUST-00157,2024-01-21,Standard,Annual,349,6,2,198,1,Too expensive
+CUST-00158,2024-05-18,Premium,Monthly,599,17,3,111,1,Poor support experience
+CUST-00159,2024-07-09,Basic,Monthly,199,8,3,90,0,
+CUST-00160,2024-03-11,Standard,Annual,349,12,2,62,0,
+CUST-00161,2025-02-11,Basic,Monthly,199,5,3,45,1,No longer needed
+CUST-00162,2025-07-09,Basic,Annual,199,11,0,86,0,
+CUST-00163,2025-07-30,Premium,Annual,599,10,0,31,0,
+CUST-00164,2025-01-10,Basic,Annual,199,6,8,131,1,No longer needed
+CUST-00165,2024-11-23,Basic,Annual,199,29,2,55,0,
+CUST-00166,2024-11-16,Basic,Monthly,199,6,1,193,1,Too hard to use
+CUST-00167,2025-06-20,Standard,Monthly,349,8,0,89,0,
+CUST-00168,2024-09-15,Premium,Monthly,599,9,0,5,0,
+CUST-00169,2024-04-19,Standard,Annual,349,1,1,58,0,
+CUST-00170,2024-11-08,Basic,Monthly,199,2,1,106,1,Too hard to use
+CUST-00171,2024-04-08,Premium,Monthly,599,16,0,68,1,No longer needed
+CUST-00172,2025-03-15,Standard,Monthly,349,1,3,8,0,
+CUST-00173,2024-12-13,Basic,Annual,199,20,2,83,0,
+CUST-00174,2025-08-02,Basic,Monthly,199,25,2,33,0,
+CUST-00175,2025-07-31,Premium,Monthly,599,3,2,66,1,No longer needed
+CUST-00176,2024-01-11,Premium,Annual,599,3,5,7,0,
+CUST-00177,2024-09-17,Basic,Monthly,199,2,1,48,1,Switched to a competitor
+CUST-00178,2025-01-29,Standard,Monthly,349,2,0,51,1,Missing features I need
+CUST-00179,2024-08-25,Basic,Monthly,199,6,2,18,0,
+CUST-00180,2025-06-29,Standard,Monthly,349,7,3,59,1,No longer needed
+CUST-00181,2024-06-07,Basic,Monthly,199,5,0,57,0,
+CUST-00182,2025-10-02,Standard,Annual,349,7,1,70,0,
+CUST-00183,2025-01-10,Basic,Monthly,199,17,1,51,0,
+CUST-00184,2024-04-27,Basic,Monthly,199,17,0,87,1,Missing features I need
+CUST-00185,2025-04-30,Basic,Annual,199,7,0,86,0,
+CUST-00186,2024-06-26,Standard,Annual,349,10,1,8,0,
+CUST-00187,2024-04-11,Basic,Annual,199,2,1,108,1,Too expensive
+CUST-00188,2024-01-26,Basic,Monthly,199,9,2,14,0,
+CUST-00189,2024-12-21,Basic,Annual,199,6,0,8,0,
+CUST-00190,2024-12-11,Premium,Monthly,599,16,1,89,0,
+CUST-00191,2024-05-02,Premium,Monthly,599,3,0,18,0,
+CUST-00192,2024-10-06,Basic,Annual,199,3,0,50,0,
+CUST-00193,2025-08-07,Basic,Monthly,199,10,5,205,1,No longer needed
+CUST-00194,2024-11-01,Standard,Monthly,349,6,3,55,1,Too expensive
+CUST-00195,2025-05-09,Premium,Monthly,599,5,1,174,1,No longer needed
+CUST-00196,2024-09-22,Basic,Annual,199,4,1,55,0,
+CUST-00197,2025-03-23,Basic,Monthly,199,7,0,69,0,
+CUST-00198,2025-05-29,Basic,Annual,199,14,0,38,0,
+CUST-00199,2024-07-01,Standard,Monthly,349,20,0,155,1,Switched to a competitor
+CUST-00200,2025-01-28,Standard,Monthly,349,13,0,54,0,
+CUST-00201,2024-10-06,Premium,Monthly,599,7,2,109,1,Too expensive
+CUST-00202,2025-05-24,Standard,Monthly,349,5,0,53,0,
+CUST-00203,2024-06-05,Premium,Annual,599,14,1,44,0,
+CUST-00204,2024-05-05,Standard,Annual,349,1,0,66,1,Too expensive
+CUST-00205,2024-02-13,Standard,Monthly,349,5,0,65,1,Too expensive
+CUST-00206,2024-02-19,Standard,Monthly,349,9,3,70,0,
+CUST-00207,2024-07-03,Standard,Monthly,349,22,2,67,0,
+CUST-00208,2025-02-07,Basic,Monthly,199,4,0,109,1,Too hard to use
+CUST-00209,2024-03-25,Basic,Monthly,199,6,0,13,0,
+CUST-00210,2024-06-21,Premium,Monthly,599,11,0,18,0,
+CUST-00211,2024-11-08,Basic,Annual,199,1,3,104,1,Switched to a competitor
+CUST-00212,2024-04-14,Basic,Monthly,199,2,0,83,0,
+CUST-00213,2025-08-04,Premium,Monthly,599,6,1,58,0,
+CUST-00214,2025-05-26,Standard,Monthly,349,3,0,12,0,
+CUST-00215,2025-07-24,Basic,Monthly,199,4,0,33,0,
+CUST-00216,2025-03-28,Premium,Monthly,599,4,1,42,0,
+CUST-00217,2024-10-03,Standard,Annual,349,6,2,14,0,
+CUST-00218,2024-01-13,Basic,Monthly,199,13,2,73,0,
+CUST-00219,2024-10-25,Basic,Annual,199,1,1,39,0,
+CUST-00220,2025-08-01,Premium,Annual,599,21,0,58,0,
+CUST-00221,2024-07-30,Standard,Monthly,349,2,1,197,1,No longer needed
+CUST-00222,2025-07-02,Standard,Annual,349,1,1,7,0,
+CUST-00223,2024-05-30,Basic,Annual,199,22,3,53,0,
+CUST-00224,2025-03-22,Basic,Monthly,199,11,3,7,0,
+CUST-00225,2025-09-06,Basic,Monthly,199,3,0,71,1,Too expensive
+CUST-00226,2024-02-03,Standard,Monthly,349,5,2,76,0,
+CUST-00227,2024-03-16,Basic,Annual,199,18,0,16,0,
+CUST-00228,2025-09-22,Basic,Annual,199,1,1,37,1,Missing features I need
+CUST-00229,2025-08-24,Standard,Monthly,349,15,1,84,0,
+CUST-00230,2024-03-10,Basic,Monthly,199,7,1,83,0,
+CUST-00231,2024-04-25,Standard,Annual,349,9,2,27,0,
+CUST-00232,2025-01-07,Premium,Monthly,599,2,0,37,0,
+CUST-00233,2025-08-18,Basic,Monthly,199,4,0,86,0,
+CUST-00234,2024-06-01,Standard,Monthly,349,5,1,80,1,Too expensive
+CUST-00235,2024-02-16,Basic,Monthly,199,13,0,82,1,Too expensive
+CUST-00236,2025-05-31,Basic,Monthly,199,16,1,20,0,
+CUST-00237,2024-12-05,Basic,Annual,199,7,0,72,0,
+CUST-00238,2025-01-21,Basic,Annual,199,7,2,13,0,
+CUST-00239,2024-01-06,Basic,Annual,199,4,8,43,0,
+CUST-00240,2025-03-20,Premium,Monthly,599,3,0,52,0,
+CUST-00241,2025-07-31,Standard,Annual,349,5,0,69,0,
+CUST-00242,2024-10-30,Standard,Monthly,349,13,1,24,0,
+CUST-00243,2024-06-18,Basic,Monthly,199,6,0,141,1,Missing features I need
+CUST-00244,2024-05-01,Basic,Monthly,199,11,0,35,0,
+CUST-00245,2025-01-18,Basic,Monthly,199,12,1,114,1,Missing features I need
+CUST-00246,2025-06-15,Standard,Monthly,349,5,1,23,0,
+CUST-00247,2025-08-29,Standard,Monthly,349,8,1,87,0,
+CUST-00248,2025-05-30,Standard,Annual,349,2,2,168,1,Too expensive
+CUST-00249,2025-09-16,Standard,Annual,349,5,0,158,1,Too hard to use
+CUST-00250,2024-12-17,Premium,Monthly,599,1,0,113,1,Too expensive
+CUST-00251,2025-05-29,Premium,Monthly,599,14,0,40,0,
+CUST-00252,2024-05-14,Standard,Monthly,349,5,0,3,0,
+CUST-00253,2024-10-11,Premium,Annual,599,19,0,41,0,
+CUST-00254,2025-06-16,Basic,Monthly,199,6,0,189,1,Too expensive
+CUST-00255,2024-05-20,Basic,Annual,199,9,0,204,1,Switched to a competitor
+CUST-00256,2025-01-21,Basic,Annual,199,3,1,68,0,
+CUST-00257,2024-02-20,Basic,Monthly,199,36,5,56,0,
+CUST-00258,2024-08-06,Standard,Monthly,349,4,0,10,0,
+CUST-00259,2024-09-21,Basic,Monthly,199,25,2,33,0,
+CUST-00260,2025-02-04,Premium,Annual,599,1,1,65,0,
+CUST-00261,2025-06-03,Basic,Monthly,199,8,1,191,1,Too hard to use
+CUST-00262,2025-05-22,Standard,Monthly,349,3,0,24,0,
+CUST-00263,2025-01-24,Standard,Monthly,349,12,0,54,0,
+CUST-00264,2024-06-06,Standard,Monthly,349,11,1,63,0,
+CUST-00265,2025-03-18,Standard,Annual,349,14,3,67,0,
+CUST-00266,2025-01-07,Standard,Monthly,349,1,8,4,0,
+CUST-00267,2025-06-22,Basic,Monthly,199,5,0,51,0,
+CUST-00268,2024-04-26,Standard,Annual,349,10,1,50,0,
+CUST-00269,2024-09-30,Standard,Annual,349,2,0,74,0,
+CUST-00270,2024-05-16,Basic,Annual,199,22,0,23,0,
+CUST-00271,2025-07-28,Standard,Monthly,349,4,0,72,0,
+CUST-00272,2024-01-26,Basic,Annual,199,3,2,59,0,
+CUST-00273,2025-02-16,Standard,Annual,349,8,1,39,0,
+CUST-00274,2025-03-12,Premium,Monthly,599,11,2,123,1,No longer needed
+CUST-00275,2024-07-25,Basic,Monthly,199,11,3,86,1,Switched to a competitor
+CUST-00276,2024-01-06,Basic,Monthly,199,7,3,1,0,
+CUST-00277,2024-04-05,Standard,Annual,349,17,2,89,0,
+CUST-00278,2024-02-18,Basic,Annual,199,4,3,60,1,No longer needed
+CUST-00279,2024-08-04,Premium,Annual,599,16,5,51,0,
+CUST-00280,2025-06-07,Standard,Monthly,349,12,0,53,0,
+CUST-00281,2024-08-31,Premium,Monthly,599,3,0,22,0,
+CUST-00282,2025-06-06,Basic,Monthly,199,6,1,190,1,Too expensive
+CUST-00283,2025-02-14,Standard,Monthly,349,26,0,17,0,
+CUST-00284,2024-05-22,Basic,Monthly,199,5,0,43,0,
+CUST-00285,2025-01-13,Basic,Monthly,199,3,0,60,1,Missing features I need
+CUST-00286,2025-05-24,Standard,Monthly,349,20,3,14,0,
+CUST-00287,2025-03-22,Standard,Monthly,349,18,0,84,0,
+CUST-00288,2025-06-23,Basic,Monthly,199,4,3,46,0,
+CUST-00289,2024-03-14,Premium,Monthly,599,2,3,30,0,
+CUST-00290,2025-05-31,Standard,Monthly,349,3,0,81,0,
+CUST-00291,2024-10-31,Basic,Monthly,199,2,0,142,1,Switched to a competitor
+CUST-00292,2024-06-29,Basic,Monthly,199,13,8,44,0,
+CUST-00293,2025-03-16,Standard,Monthly,349,12,0,79,1,Poor support experience
+CUST-00294,2025-04-20,Basic,Monthly,199,19,1,134,1,Switched to a competitor
+CUST-00295,2024-03-07,Premium,Annual,599,18,2,29,0,
+CUST-00296,2024-09-05,Premium,Monthly,599,5,2,73,0,
+CUST-00297,2024-09-07,Basic,Monthly,199,6,1,155,1,Too expensive
+CUST-00298,2024-07-02,Premium,Annual,599,4,3,49,0,
+CUST-00299,2024-02-14,Standard,Monthly,349,5,0,50,0,
+CUST-00300,2025-03-24,Basic,Monthly,199,12,1,5,0,
+CUST-00301,2024-03-25,Basic,Monthly,199,10,1,65,0,
+CUST-00302,2024-07-04,Standard,Monthly,349,3,2,197,1,No longer needed
+CUST-00303,2025-03-17,Standard,Annual,349,1,0,61,0,
+CUST-00304,2025-02-26,Basic,Monthly,199,3,1,38,1,Switched to a competitor
+CUST-00305,2024-07-17,Premium,Monthly,599,6,2,4,0,
+CUST-00306,2025-01-30,Standard,Monthly,349,4,0,6,0,
+CUST-00307,2025-07-12,Standard,Monthly,349,4,3,18,0,
+CUST-00308,2024-02-26,Standard,Annual,349,22,2,52,0,
+CUST-00309,2024-02-22,Premium,Annual,599,2,0,42,0,
+CUST-00310,2025-03-29,Basic,Monthly,199,1,0,65,1,Too expensive
+CUST-00311,2024-12-12,Premium,Monthly,599,1,0,28,0,
+CUST-00312,2025-02-15,Standard,Annual,349,12,1,73,0,
+CUST-00313,2025-07-12,Standard,Annual,349,4,2,36,0,
+CUST-00314,2025-08-07,Basic,Monthly,199,21,1,11,0,
+CUST-00315,2024-06-05,Basic,Annual,199,10,1,26,0,
+CUST-00316,2024-06-16,Basic,Annual,199,3,2,39,0,
+CUST-00317,2024-08-13,Standard,Annual,349,4,0,46,0,
+CUST-00318,2025-04-06,Basic,Monthly,199,25,3,66,0,
+CUST-00319,2024-04-11,Standard,Monthly,349,36,2,157,1,Too expensive
+CUST-00320,2025-09-21,Basic,Monthly,199,7,1,44,0,
+CUST-00321,2024-04-14,Standard,Monthly,349,4,0,113,1,No longer needed
+CUST-00322,2024-12-09,Basic,Monthly,199,6,3,10,0,
+CUST-00323,2024-09-04,Basic,Monthly,199,15,0,86,0,
+CUST-00324,2025-06-28,Basic,Monthly,199,2,5,33,1,Missing features I need
+CUST-00325,2025-07-18,Basic,Monthly,199,7,3,19,0,
+CUST-00326,2025-09-04,Basic,Monthly,199,1,0,89,1,Missing features I need
+CUST-00327,2024-03-01,Basic,Monthly,199,1,1,128,1,Missing features I need
+CUST-00328,2025-06-24,Basic,Annual,199,18,0,18,0,
+CUST-00329,2024-01-15,Basic,Monthly,199,6,5,170,1,Switched to a competitor
+CUST-00330,2024-04-18,Standard,Monthly,349,6,1,14,0,
+CUST-00331,2024-09-29,Premium,Annual,599,3,0,21,0,
+CUST-00332,2024-11-18,Standard,Annual,349,1,8,27,0,
+CUST-00333,2024-09-26,Premium,Annual,599,18,0,38,0,
+CUST-00334,2024-05-28,Basic,Monthly,199,36,2,17,0,
+CUST-00335,2024-05-01,Premium,Annual,599,7,0,31,0,
+CUST-00336,2025-05-21,Premium,Monthly,599,24,0,59,0,
+CUST-00337,2025-04-14,Premium,Monthly,599,13,2,2,0,
+CUST-00338,2024-12-02,Premium,Annual,599,2,1,70,0,
+CUST-00339,2024-10-21,Standard,Monthly,349,5,1,143,1,Too hard to use
+CUST-00340,2025-05-19,Premium,Annual,599,2,1,85,0,
+CUST-00341,2024-08-21,Premium,Monthly,599,7,1,14,0,
+CUST-00342,2024-05-08,Basic,Annual,199,1,0,69,0,
+CUST-00343,2024-09-02,Standard,Monthly,349,3,0,82,1,Poor support experience
+CUST-00344,2024-08-18,Basic,Monthly,199,15,0,1,0,
+CUST-00345,2025-08-20,Standard,Annual,349,10,0,47,0,
+CUST-00346,2024-03-15,Standard,Annual,349,18,3,31,0,
+CUST-00347,2024-05-04,Basic,Annual,199,6,0,124,1,Too expensive
+CUST-00348,2025-06-15,Basic,Annual,199,12,0,24,0,
+CUST-00349,2024-06-08,Basic,Annual,199,4,1,75,0,
+CUST-00350,2025-07-05,Standard,Annual,349,3,3,50,0,
+CUST-00351,2025-09-20,Standard,Annual,349,3,3,47,0,
+CUST-00352,2024-12-29,Premium,Monthly,599,7,1,175,1,Too expensive
+CUST-00353,2025-09-08,Standard,Monthly,349,5,0,169,1,Too hard to use
+CUST-00354,2024-04-25,Standard,Monthly,349,7,0,53,1,No longer needed
+CUST-00355,2025-05-11,Standard,Monthly,349,15,0,50,0,
+CUST-00356,2025-04-07,Basic,Annual,199,9,3,60,0,
+CUST-00357,2025-03-18,Premium,Monthly,599,13,2,34,0,
+CUST-00358,2024-07-06,Premium,Monthly,599,10,0,4,0,
+CUST-00359,2024-02-05,Basic,Monthly,199,18,1,43,0,
+CUST-00360,2024-02-16,Standard,Annual,349,9,1,63,0,
+CUST-00361,2024-11-16,Basic,Annual,199,2,1,47,0,
+CUST-00362,2024-04-01,Basic,Monthly,199,1,0,185,1,Too expensive
+CUST-00363,2025-01-03,Premium,Annual,599,5,3,8,0,
+CUST-00364,2025-02-03,Basic,Annual,199,11,1,82,0,
+CUST-00365,2025-08-07,Basic,Annual,199,27,0,41,0,
+CUST-00366,2024-08-29,Basic,Annual,199,4,1,9,0,
+CUST-00367,2025-08-08,Basic,Annual,199,11,0,86,0,
+CUST-00368,2024-01-05,Premium,Annual,599,21,1,20,0,
+CUST-00369,2024-01-19,Premium,Annual,599,10,5,23,0,
+CUST-00370,2024-01-06,Standard,Monthly,349,2,0,48,0,
+CUST-00371,2025-08-19,Premium,Monthly,599,3,1,10,0,
+CUST-00372,2025-02-20,Standard,Monthly,349,12,1,8,0,
+CUST-00373,2024-08-02,Basic,Monthly,199,4,0,89,1,Poor support experience
+CUST-00374,2025-06-11,Standard,Annual,349,3,2,77,1,Poor support experience
+CUST-00375,2025-01-19,Standard,Monthly,349,2,0,18,0,
+CUST-00376,2024-08-05,Basic,Monthly,199,2,3,121,1,Too hard to use
+CUST-00377,2024-10-30,Premium,Monthly,599,8,0,45,0,
+CUST-00378,2024-11-11,Standard,Monthly,349,13,0,1,0,
+CUST-00379,2025-01-30,Basic,Annual,199,8,0,21,0,
+CUST-00380,2024-07-14,Standard,Annual,349,1,3,47,0,
+CUST-00381,2025-02-24,Standard,Annual,349,7,1,19,0,
+CUST-00382,2024-09-16,Basic,Monthly,199,34,0,56,0,
+CUST-00383,2024-11-27,Basic,Annual,199,3,2,193,1,Poor support experience
+CUST-00384,2025-08-08,Standard,Monthly,349,2,0,141,1,Too expensive
+CUST-00385,2024-04-23,Standard,Monthly,349,3,0,47,0,
+CUST-00386,2024-03-29,Premium,Annual,599,4,8,23,0,
+CUST-00387,2024-05-06,Standard,Monthly,349,5,0,128,1,Too hard to use
+CUST-00388,2024-02-26,Standard,Monthly,349,1,0,22,0,
+CUST-00389,2025-05-28,Standard,Annual,349,12,0,22,0,
+CUST-00390,2025-07-21,Basic,Annual,199,7,0,30,0,
+CUST-00391,2025-09-10,Basic,Annual,199,11,0,9,0,
+CUST-00392,2024-02-05,Standard,Annual,349,9,0,105,1,Too expensive
+CUST-00393,2025-08-08,Standard,Monthly,349,9,0,45,0,
+CUST-00394,2025-05-14,Premium,Annual,599,2,0,79,0,
+CUST-00395,2024-05-21,Standard,Annual,349,3,0,161,1,Missing features I need
+CUST-00396,2025-01-11,Standard,Monthly,349,13,2,1,0,
+CUST-00397,2025-01-12,Basic,Annual,199,10,1,146,1,Too expensive
+CUST-00398,2024-11-21,Premium,Annual,599,6,8,83,0,
+CUST-00399,2024-06-25,Premium,Annual,599,3,2,45,0,
+CUST-00400,2024-05-22,Standard,Monthly,349,5,0,36,1,Switched to a competitor
+CUST-00401,2025-08-03,Premium,Monthly,599,1,0,120,1,Too expensive
+CUST-00402,2024-02-01,Basic,Annual,199,1,1,64,1,No longer needed
+CUST-00403,2025-04-17,Standard,Annual,349,26,0,66,0,
+CUST-00404,2024-06-11,Premium,Annual,599,12,0,24,0,
+CUST-00405,2024-06-15,Basic,Monthly,199,5,0,60,1,Switched to a competitor
+CUST-00406,2024-12-10,Standard,Annual,349,8,3,167,1,Too expensive
+CUST-00407,2024-09-02,Premium,Monthly,599,3,0,82,0,
+CUST-00408,2025-03-08,Standard,Monthly,349,8,2,208,1,Too hard to use
+CUST-00409,2024-02-02,Standard,Monthly,349,17,0,75,0,
+CUST-00410,2024-08-20,Premium,Annual,599,3,0,1,0,
+CUST-00411,2025-04-01,Basic,Annual,199,1,0,92,1,No longer needed
+CUST-00412,2024-08-03,Basic,Monthly,199,15,0,206,1,Too hard to use
+CUST-00413,2024-06-26,Basic,Annual,199,7,1,39,0,
+CUST-00414,2025-09-28,Basic,Monthly,199,6,0,35,0,
+CUST-00415,2024-04-14,Premium,Monthly,599,2,0,25,0,
+CUST-00416,2024-05-21,Basic,Monthly,199,3,0,89,1,Missing features I need
+CUST-00417,2024-12-04,Basic,Annual,199,22,2,34,0,
+CUST-00418,2024-05-25,Standard,Annual,349,2,2,11,0,
+CUST-00419,2025-04-30,Standard,Monthly,349,9,2,29,0,
+CUST-00420,2024-12-05,Basic,Monthly,199,12,0,114,1,Missing features I need
+CUST-00421,2024-03-23,Premium,Monthly,599,9,1,45,0,
+CUST-00422,2024-01-25,Basic,Annual,199,11,3,69,0,
+CUST-00423,2024-12-30,Standard,Monthly,349,17,0,68,0,
+CUST-00424,2024-10-05,Standard,Annual,349,11,2,14,0,
+CUST-00425,2024-10-13,Standard,Annual,349,1,1,49,0,
+CUST-00426,2024-08-01,Basic,Monthly,199,16,2,88,1,Too hard to use
+CUST-00427,2025-06-02,Standard,Annual,349,8,2,78,1,No longer needed
+CUST-00428,2024-07-28,Standard,Monthly,349,21,0,8,0,
+CUST-00429,2024-02-27,Premium,Monthly,599,13,1,37,0,
+CUST-00430,2025-09-07,Basic,Monthly,199,6,0,65,1,Too hard to use
+CUST-00431,2025-04-25,Basic,Monthly,199,18,0,115,1,Switched to a competitor
+CUST-00432,2025-09-12,Basic,Monthly,199,2,3,18,0,
+CUST-00433,2024-09-19,Basic,Monthly,199,18,3,2,0,
+CUST-00434,2025-01-18,Standard,Annual,349,5,1,81,0,
+CUST-00435,2024-01-13,Basic,Monthly,199,12,1,18,0,
+CUST-00436,2025-01-12,Standard,Monthly,349,2,0,6,0,
+CUST-00437,2025-02-26,Basic,Monthly,199,25,8,51,0,
+CUST-00438,2024-02-09,Standard,Annual,349,11,1,83,0,
+CUST-00439,2025-08-17,Basic,Annual,199,9,3,44,0,
+CUST-00440,2025-04-21,Standard,Annual,349,17,1,5,0,
+CUST-00441,2024-08-18,Basic,Annual,199,2,1,173,1,Switched to a competitor
+CUST-00442,2024-08-07,Standard,Annual,349,2,0,16,0,
+CUST-00443,2025-07-11,Standard,Monthly,349,11,2,28,0,
+CUST-00444,2025-09-13,Basic,Annual,199,12,0,71,0,
+CUST-00445,2025-08-30,Basic,Monthly,199,11,0,53,0,
+CUST-00446,2025-09-03,Basic,Annual,199,13,1,52,1,Poor support experience
+CUST-00447,2024-11-20,Standard,Annual,349,29,0,43,0,
+CUST-00448,2024-01-04,Basic,Annual,199,2,2,90,0,
+CUST-00449,2024-01-13,Basic,Monthly,199,11,2,103,1,Missing features I need
+CUST-00450,2025-01-30,Standard,Monthly,349,3,1,12,0,
+CUST-00451,2025-06-02,Standard,Monthly,349,9,1,63,0,
+CUST-00452,2024-10-28,Basic,Annual,199,15,1,66,0,
+CUST-00453,2025-05-31,Standard,Annual,349,9,0,67,1,Too expensive
+CUST-00454,2024-12-05,Basic,Annual,199,18,1,63,0,
+CUST-00455,2024-07-29,Premium,Annual,599,1,0,10,0,
+CUST-00456,2024-11-16,Basic,Monthly,199,4,0,47,1,Missing features I need
+CUST-00457,2024-05-05,Basic,Monthly,199,4,3,70,0,
+CUST-00458,2024-06-09,Standard,Annual,349,13,0,24,0,
+CUST-00459,2025-03-30,Basic,Monthly,199,20,0,39,0,
+CUST-00460,2024-07-17,Basic,Monthly,199,27,1,45,0,
+CUST-00461,2025-05-31,Basic,Monthly,199,4,0,175,1,No longer needed
+CUST-00462,2024-08-30,Basic,Monthly,199,3,0,83,1,Switched to a competitor
+CUST-00463,2024-03-10,Premium,Annual,599,10,0,49,0,
+CUST-00464,2025-08-29,Standard,Monthly,349,11,1,49,0,
+CUST-00465,2024-08-31,Basic,Annual,199,8,1,34,0,
+CUST-00466,2024-05-07,Standard,Monthly,349,1,0,13,0,
+CUST-00467,2024-11-13,Basic,Monthly,199,5,0,75,0,
+CUST-00468,2024-02-14,Basic,Monthly,199,16,0,57,0,
+CUST-00469,2025-07-22,Basic,Annual,199,2,0,56,1,Switched to a competitor
+CUST-00470,2024-02-14,Standard,Annual,349,3,1,24,0,
+CUST-00471,2024-12-03,Basic,Monthly,199,3,1,6,0,
+CUST-00472,2024-01-04,Standard,Monthly,349,21,1,56,0,
+CUST-00473,2025-07-21,Basic,Annual,199,10,0,81,0,
+CUST-00474,2025-05-09,Premium,Monthly,599,27,2,186,1,Switched to a competitor
+CUST-00475,2024-12-08,Standard,Monthly,349,1,0,72,0,
+CUST-00476,2024-07-21,Premium,Monthly,599,1,0,10,0,
+CUST-00477,2024-06-12,Basic,Annual,199,9,1,76,0,
+CUST-00478,2025-01-14,Basic,Monthly,199,36,1,151,1,No longer needed
+CUST-00479,2025-02-01,Premium,Monthly,599,12,0,70,0,
+CUST-00480,2024-01-13,Premium,Annual,599,2,2,104,1,Missing features I need
+CUST-00481,2024-09-05,Premium,Annual,599,14,0,64,0,
+CUST-00482,2024-04-21,Standard,Monthly,349,11,5,14,0,
+CUST-00483,2025-02-22,Basic,Monthly,199,4,8,1,0,
+CUST-00484,2025-09-16,Premium,Monthly,599,12,0,67,0,
+CUST-00485,2024-11-01,Premium,Monthly,599,13,0,57,0,
+CUST-00486,2025-06-08,Standard,Monthly,349,16,2,46,0,
+CUST-00487,2025-07-22,Basic,Monthly,199,7,3,197,1,Missing features I need
+CUST-00488,2025-01-06,Standard,Monthly,349,3,1,102,1,Too hard to use
+CUST-00489,2024-01-05,Premium,Annual,599,6,2,90,0,
+CUST-00490,2025-07-24,Standard,Monthly,349,18,1,27,0,
+CUST-00491,2024-05-05,Basic,Monthly,199,12,0,34,0,
+CUST-00492,2025-03-23,Standard,Monthly,349,1,0,86,0,
+CUST-00493,2024-03-15,Basic,Annual,199,8,1,48,0,
+CUST-00494,2024-04-25,Standard,Monthly,349,10,2,188,1,Too expensive
+CUST-00495,2024-09-03,Basic,Annual,199,21,3,17,0,
+CUST-00496,2025-08-02,Basic,Monthly,199,13,0,82,0,
+CUST-00497,2024-08-12,Standard,Monthly,349,7,0,9,0,
+CUST-00498,2025-08-21,Premium,Monthly,599,4,0,56,0,
+CUST-00499,2025-06-27,Basic,Monthly,199,16,1,30,0,
+CUST-00500,2025-04-12,Premium,Monthly,599,9,0,7,0,
+CUST-00501,2024-04-19,Basic,Monthly,199,1,3,71,0,
+CUST-00502,2024-06-11,Basic,Monthly,199,8,0,2,0,
+CUST-00503,2025-07-04,Basic,Monthly,199,5,2,76,0,
+CUST-00504,2024-05-07,Standard,Monthly,349,1,2,96,1,Too hard to use
+CUST-00505,2024-09-02,Standard,Annual,349,10,5,9,0,
+CUST-00506,2024-11-19,Standard,Monthly,349,2,2,26,0,
+CUST-00507,2024-09-11,Basic,Monthly,199,12,1,9,0,
+CUST-00508,2024-10-08,Standard,Monthly,349,22,1,87,0,
+CUST-00509,2024-09-27,Standard,Monthly,349,4,0,83,0,
+CUST-00510,2024-04-24,Basic,Monthly,199,1,2,171,1,Switched to a competitor
+CUST-00511,2025-03-17,Standard,Monthly,349,7,1,86,0,
+CUST-00512,2025-01-30,Standard,Monthly,349,1,0,84,1,Switched to a competitor
+CUST-00513,2024-07-11,Standard,Annual,349,11,0,85,0,
+CUST-00514,2024-08-18,Basic,Annual,199,13,1,36,0,
+CUST-00515,2025-06-03,Basic,Monthly,199,4,5,82,1,Too expensive
+CUST-00516,2025-02-02,Standard,Monthly,349,1,1,6,0,
+CUST-00517,2025-03-28,Basic,Annual,199,6,1,39,0,
+CUST-00518,2025-04-10,Standard,Monthly,349,10,1,39,1,Poor support experience
+CUST-00519,2024-10-29,Standard,Monthly,349,7,5,76,0,
+CUST-00520,2024-09-07,Basic,Annual,199,11,1,58,0,
+CUST-00521,2025-05-28,Premium,Monthly,599,8,0,31,1,Poor support experience
+CUST-00522,2024-01-22,Basic,Monthly,199,3,5,106,1,No longer needed
+CUST-00523,2025-01-15,Basic,Monthly,199,36,5,13,0,
+CUST-00524,2025-04-09,Standard,Monthly,349,19,3,72,0,
+CUST-00525,2025-01-14,Standard,Annual,349,13,3,56,0,
+CUST-00526,2024-11-01,Standard,Monthly,349,2,0,76,0,
+CUST-00527,2024-08-05,Standard,Monthly,349,11,1,70,0,
+CUST-00528,2025-08-24,Basic,Annual,199,2,2,10,0,
+CUST-00529,2024-02-05,Standard,Monthly,349,6,0,39,0,
+CUST-00530,2025-04-29,Premium,Annual,599,8,1,43,0,
+CUST-00531,2024-04-05,Basic,Annual,199,19,1,86,0,
+CUST-00532,2024-01-27,Standard,Annual,349,27,1,8,0,
+CUST-00533,2024-04-17,Standard,Monthly,349,2,5,67,1,Poor support experience
+CUST-00534,2024-07-18,Basic,Annual,199,3,1,38,0,
+CUST-00535,2025-02-01,Premium,Annual,599,2,0,207,1,Too hard to use
+CUST-00536,2024-07-26,Basic,Annual,199,3,0,4,0,
+CUST-00537,2025-02-02,Standard,Annual,349,36,1,22,0,
+CUST-00538,2025-08-08,Basic,Monthly,199,1,0,104,1,Too expensive
+CUST-00539,2025-04-12,Standard,Monthly,349,8,1,80,0,
+CUST-00540,2025-04-04,Standard,Monthly,349,8,0,94,1,Missing features I need
+CUST-00541,2025-08-29,Premium,Annual,599,29,0,7,0,
+CUST-00542,2025-08-05,Standard,Monthly,349,2,2,33,0,
+CUST-00543,2025-03-02,Basic,Monthly,199,6,0,48,0,
+CUST-00544,2025-07-31,Standard,Monthly,349,34,0,16,0,
+CUST-00545,2024-01-30,Basic,Annual,199,3,0,74,0,
+CUST-00546,2024-12-09,Basic,Annual,199,33,3,61,0,
+CUST-00547,2024-02-23,Premium,Annual,599,4,8,80,0,
+CUST-00548,2024-08-04,Standard,Annual,349,2,0,65,0,
+CUST-00549,2024-09-11,Standard,Monthly,349,13,5,82,0,
+CUST-00550,2024-12-11,Premium,Monthly,599,10,1,1,0,
+CUST-00551,2024-05-19,Standard,Monthly,349,16,0,48,0,
+CUST-00552,2024-10-05,Standard,Monthly,349,7,1,65,1,No longer needed
+CUST-00553,2025-07-24,Standard,Monthly,349,1,1,79,0,
+CUST-00554,2024-07-27,Standard,Monthly,349,2,1,112,1,No longer needed
+CUST-00555,2024-07-06,Basic,Monthly,199,6,0,62,1,Switched to a competitor
+CUST-00556,2024-04-19,Standard,Monthly,349,1,0,27,0,
+CUST-00557,2025-09-01,Standard,Annual,349,27,1,31,0,
+CUST-00558,2025-01-09,Standard,Monthly,349,36,2,75,0,
+CUST-00559,2025-01-27,Premium,Monthly,599,18,0,39,0,
+CUST-00560,2024-03-24,Basic,Monthly,199,27,3,25,0,
+CUST-00561,2024-01-22,Basic,Monthly,199,33,1,192,1,Missing features I need
+CUST-00562,2025-07-08,Basic,Monthly,199,2,0,5,0,
+CUST-00563,2024-01-27,Standard,Annual,349,36,1,49,0,
+CUST-00564,2025-02-24,Standard,Monthly,349,35,1,38,0,
+CUST-00565,2025-07-10,Standard,Monthly,349,5,2,18,0,
+CUST-00566,2024-11-29,Basic,Monthly,199,4,3,90,0,
+CUST-00567,2024-07-29,Standard,Annual,349,3,2,61,0,
+CUST-00568,2025-03-07,Basic,Monthly,199,9,0,49,1,Missing features I need
+CUST-00569,2024-10-30,Basic,Monthly,199,2,1,38,0,
+CUST-00570,2025-04-26,Basic,Annual,199,22,0,37,0,
+CUST-00571,2025-02-09,Basic,Monthly,199,28,2,80,0,
+CUST-00572,2025-01-09,Standard,Monthly,349,3,3,134,1,Too expensive
+CUST-00573,2024-06-02,Basic,Monthly,199,4,0,70,0,
+CUST-00574,2024-06-05,Basic,Monthly,199,16,1,178,1,Missing features I need
+CUST-00575,2025-08-14,Standard,Monthly,349,27,1,78,0,
+CUST-00576,2024-06-01,Standard,Monthly,349,3,0,48,0,
+CUST-00577,2024-09-02,Premium,Monthly,599,6,3,78,0,
+CUST-00578,2024-04-05,Basic,Annual,199,2,0,47,0,
+CUST-00579,2024-03-09,Standard,Monthly,349,12,2,86,0,
+CUST-00580,2025-02-27,Basic,Monthly,199,3,0,78,0,
+CUST-00581,2024-01-24,Premium,Monthly,599,7,0,63,0,
+CUST-00582,2025-02-03,Standard,Monthly,349,14,2,35,0,
+CUST-00583,2024-01-13,Basic,Monthly,199,20,3,88,0,
+CUST-00584,2025-04-11,Standard,Monthly,349,18,0,69,0,
+CUST-00585,2025-05-31,Basic,Annual,199,7,1,86,0,
+CUST-00586,2024-12-09,Basic,Monthly,199,11,2,47,0,
+CUST-00587,2025-04-03,Standard,Monthly,349,4,0,78,0,
+CUST-00588,2024-03-18,Premium,Monthly,599,5,1,45,1,Too hard to use
+CUST-00589,2025-04-14,Basic,Monthly,199,4,0,54,0,
+CUST-00590,2024-02-16,Standard,Monthly,349,13,0,62,0,
+CUST-00591,2024-05-30,Basic,Monthly,199,3,0,27,0,
+CUST-00592,2024-01-26,Basic,Monthly,199,5,3,82,0,
+CUST-00593,2024-02-18,Basic,Annual,199,1,1,45,0,
+CUST-00594,2025-09-30,Basic,Monthly,199,7,0,73,0,
+CUST-00595,2024-08-31,Premium,Annual,599,36,2,80,0,
+CUST-00596,2024-04-07,Basic,Annual,199,14,1,90,0,
+CUST-00597,2025-05-23,Standard,Monthly,349,3,5,122,1,Switched to a competitor
+CUST-00598,2024-07-31,Basic,Monthly,199,15,5,34,0,
+CUST-00599,2025-05-29,Standard,Annual,349,3,0,35,0,
+CUST-00600,2024-02-17,Premium,Monthly,599,2,0,37,0,
+CUST-00601,2025-05-28,Basic,Monthly,199,8,1,209,1,Too expensive
+CUST-00602,2025-05-03,Standard,Annual,349,6,2,74,0,
+CUST-00603,2025-01-26,Standard,Monthly,349,6,2,52,0,
+CUST-00604,2024-02-06,Premium,Annual,599,4,1,42,0,
+CUST-00605,2024-07-15,Standard,Monthly,349,2,2,114,1,No longer needed
+CUST-00606,2025-06-15,Basic,Monthly,199,3,2,46,0,
+CUST-00607,2025-02-08,Standard,Monthly,349,17,1,56,0,
+CUST-00608,2025-09-15,Basic,Monthly,199,8,3,40,0,
+CUST-00609,2024-09-13,Premium,Monthly,599,6,3,6,0,
+CUST-00610,2025-02-28,Standard,Monthly,349,2,8,195,1,Missing features I need
+CUST-00611,2024-08-26,Basic,Monthly,199,20,5,85,0,
+CUST-00612,2024-01-18,Basic,Monthly,199,7,0,78,0,
+CUST-00613,2024-07-16,Standard,Monthly,349,29,0,77,0,
+CUST-00614,2024-11-20,Basic,Monthly,199,11,2,40,0,
+CUST-00615,2025-03-02,Standard,Monthly,349,26,0,79,0,
+CUST-00616,2025-08-19,Premium,Monthly,599,1,2,9,0,
+CUST-00617,2025-08-07,Standard,Annual,349,4,2,89,0,
+CUST-00618,2024-11-25,Premium,Monthly,599,20,1,44,0,
+CUST-00619,2025-04-21,Premium,Monthly,599,10,1,84,0,
+CUST-00620,2024-01-14,Premium,Monthly,599,1,3,43,1,Missing features I need
+CUST-00621,2024-03-03,Premium,Monthly,599,9,2,4,0,
+CUST-00622,2025-01-03,Basic,Monthly,199,8,0,113,1,Too expensive
+CUST-00623,2025-04-16,Basic,Annual,199,15,0,13,0,
+CUST-00624,2024-12-24,Basic,Annual,199,4,1,20,0,
+CUST-00625,2025-09-14,Standard,Monthly,349,2,2,81,0,
+CUST-00626,2024-10-21,Basic,Monthly,199,8,0,65,0,
+CUST-00627,2024-07-31,Basic,Monthly,199,10,5,197,1,Too expensive
+CUST-00628,2025-05-10,Basic,Annual,199,1,0,43,1,Switched to a competitor
+CUST-00629,2024-10-29,Standard,Monthly,349,3,2,49,0,
+CUST-00630,2024-02-27,Basic,Annual,199,12,2,80,0,
+CUST-00631,2024-04-17,Basic,Monthly,199,4,1,87,0,
+CUST-00632,2025-05-06,Premium,Monthly,599,16,2,77,0,
+CUST-00633,2024-05-03,Standard,Annual,349,2,0,16,0,
+CUST-00634,2025-08-04,Basic,Monthly,199,1,3,133,1,Switched to a competitor
+CUST-00635,2025-02-17,Standard,Monthly,349,8,0,84,0,
+CUST-00636,2024-04-13,Basic,Monthly,199,7,0,41,0,
+CUST-00637,2024-10-28,Basic,Monthly,199,5,2,19,0,
+CUST-00638,2025-03-11,Premium,Annual,599,2,3,38,0,
+CUST-00639,2024-09-15,Premium,Annual,599,17,2,68,0,
+CUST-00640,2024-09-29,Basic,Monthly,199,16,0,8,0,
+CUST-00641,2024-03-21,Basic,Monthly,199,1,1,50,0,
+CUST-00642,2024-03-04,Standard,Annual,349,11,1,48,0,
+CUST-00643,2024-02-26,Premium,Annual,599,2,0,62,0,
+CUST-00644,2025-09-22,Standard,Monthly,349,12,0,121,1,Too hard to use
+CUST-00645,2025-08-29,Premium,Monthly,599,19,3,25,0,
+CUST-00646,2024-08-28,Basic,Monthly,199,9,2,54,0,
+CUST-00647,2024-05-31,Premium,Monthly,599,6,1,86,0,
+CUST-00648,2024-10-19,Premium,Monthly,599,3,2,15,0,
+CUST-00649,2025-04-11,Premium,Monthly,599,7,0,58,0,
+CUST-00650,2025-04-29,Basic,Annual,199,2,0,46,1,Too hard to use
+CUST-00651,2024-05-27,Premium,Monthly,599,7,0,2,0,
+CUST-00652,2024-08-03,Basic,Monthly,199,3,3,153,1,Too expensive
+CUST-00653,2024-06-16,Basic,Monthly,199,7,3,18,0,
+CUST-00654,2025-01-13,Premium,Annual,599,9,2,30,0,
+CUST-00655,2025-09-16,Basic,Monthly,199,3,2,210,1,Poor support experience
+CUST-00656,2025-04-11,Standard,Annual,349,6,3,48,0,
+CUST-00657,2024-06-03,Standard,Monthly,349,8,1,53,0,
+CUST-00658,2024-12-05,Basic,Monthly,199,4,2,48,0,
+CUST-00659,2024-12-05,Standard,Monthly,349,1,0,44,0,
+CUST-00660,2024-11-19,Basic,Annual,199,36,2,80,0,
+CUST-00661,2024-06-06,Standard,Monthly,349,4,0,115,1,Missing features I need
+CUST-00662,2024-07-26,Standard,Monthly,349,11,3,25,0,
+CUST-00663,2024-04-29,Premium,Monthly,599,4,0,2,0,
+CUST-00664,2024-12-01,Basic,Monthly,199,35,0,24,0,
+CUST-00665,2025-06-25,Standard,Monthly,349,6,1,72,0,
+CUST-00666,2025-01-01,Basic,Annual,199,6,1,77,0,
+CUST-00667,2024-05-17,Basic,Monthly,199,8,1,72,0,
+CUST-00668,2024-02-21,Premium,Monthly,599,1,0,140,1,No longer needed
+CUST-00669,2024-02-18,Basic,Monthly,199,1,2,125,1,Missing features I need
+CUST-00670,2025-09-05,Basic,Monthly,199,4,2,138,1,Switched to a competitor
+CUST-00671,2024-10-27,Basic,Monthly,199,7,0,200,1,No longer needed
+CUST-00672,2025-09-08,Basic,Annual,199,19,0,26,0,
+CUST-00673,2025-02-28,Premium,Monthly,599,1,2,69,0,
+CUST-00674,2025-06-24,Basic,Monthly,199,4,1,161,1,Too hard to use
+CUST-00675,2025-08-18,Basic,Monthly,199,11,1,183,1,Switched to a competitor
+CUST-00676,2025-01-30,Premium,Monthly,599,1,1,6,0,
+CUST-00677,2025-02-13,Standard,Monthly,349,29,1,6,0,
+CUST-00678,2025-05-04,Standard,Monthly,349,4,1,46,0,
+CUST-00679,2025-01-01,Basic,Monthly,199,5,3,11,0,
+CUST-00680,2024-10-20,Basic,Monthly,199,9,2,209,1,Switched to a competitor
+CUST-00681,2024-07-25,Basic,Monthly,199,3,1,36,1,Missing features I need
+CUST-00682,2024-09-24,Standard,Monthly,349,1,1,175,1,Switched to a competitor
+CUST-00683,2025-07-23,Standard,Monthly,349,9,2,116,1,Too expensive
+CUST-00684,2025-08-25,Standard,Monthly,349,1,2,162,1,Poor support experience
+CUST-00685,2024-04-24,Basic,Annual,199,1,3,202,1,No longer needed
+CUST-00686,2024-04-09,Basic,Monthly,199,25,5,66,0,
+CUST-00687,2025-06-01,Premium,Monthly,599,1,3,187,1,Too hard to use
+CUST-00688,2025-05-06,Standard,Monthly,349,34,1,86,0,
+CUST-00689,2024-07-18,Basic,Monthly,199,6,0,23,0,
+CUST-00690,2025-06-12,Basic,Annual,199,9,2,15,0,
+CUST-00691,2024-08-07,Standard,Annual,349,12,2,59,0,
+CUST-00692,2024-09-11,Standard,Monthly,349,24,3,89,0,
+CUST-00693,2024-10-16,Standard,Monthly,349,1,2,28,0,
+CUST-00694,2024-08-24,Premium,Monthly,599,21,1,202,1,Poor support experience
+CUST-00695,2024-02-19,Standard,Monthly,349,11,3,6,0,
+CUST-00696,2024-08-19,Standard,Annual,349,33,8,41,0,
+CUST-00697,2025-08-06,Standard,Monthly,349,12,0,87,1,Too expensive
+CUST-00698,2024-01-15,Premium,Monthly,599,13,0,20,0,
+CUST-00699,2024-05-23,Premium,Monthly,599,12,0,89,0,
+CUST-00700,2024-06-13,Standard,Annual,349,19,1,29,0,
+CUST-00701,2025-02-20,Standard,Monthly,349,1,1,160,1,No longer needed
+CUST-00702,2025-06-01,Premium,Monthly,599,3,0,82,0,
+CUST-00703,2024-09-01,Standard,Monthly,349,36,0,45,0,
+CUST-00704,2024-07-16,Standard,Monthly,349,1,0,29,0,
+CUST-00705,2025-09-22,Premium,Monthly,599,20,1,39,0,
+CUST-00706,2024-06-09,Standard,Monthly,349,6,0,64,0,
+CUST-00707,2025-01-23,Basic,Annual,199,17,1,82,0,
+CUST-00708,2024-05-03,Basic,Monthly,199,2,0,138,1,Poor support experience
+CUST-00709,2025-05-30,Premium,Monthly,599,8,3,82,0,
+CUST-00710,2024-12-20,Standard,Monthly,349,12,0,126,1,Too hard to use
+CUST-00711,2025-07-25,Basic,Annual,199,11,1,81,0,
+CUST-00712,2024-06-27,Standard,Monthly,349,16,3,70,1,Switched to a competitor
+CUST-00713,2024-06-29,Standard,Monthly,349,11,8,60,0,
+CUST-00714,2025-05-04,Standard,Annual,349,22,1,34,0,
+CUST-00715,2025-07-19,Premium,Monthly,599,12,1,183,1,No longer needed
+CUST-00716,2025-06-03,Premium,Monthly,599,5,3,32,0,
+CUST-00717,2024-09-21,Basic,Annual,199,8,1,1,0,
+CUST-00718,2024-11-20,Premium,Monthly,599,3,0,61,1,Switched to a competitor
+CUST-00719,2025-05-24,Basic,Annual,199,6,1,27,0,
+CUST-00720,2024-04-20,Standard,Annual,349,7,2,84,0,
+CUST-00721,2024-06-27,Basic,Monthly,199,5,2,24,0,
+CUST-00722,2025-06-12,Premium,Monthly,599,21,2,33,0,
+CUST-00723,2024-09-12,Basic,Monthly,199,6,0,52,0,
+CUST-00724,2024-10-10,Standard,Annual,349,13,5,2,0,
+CUST-00725,2025-05-10,Standard,Monthly,349,36,1,40,0,
+CUST-00726,2024-10-23,Basic,Monthly,199,22,1,55,0,
+CUST-00727,2025-08-10,Basic,Monthly,199,5,1,47,0,
+CUST-00728,2024-03-30,Basic,Monthly,199,5,0,30,0,
+CUST-00729,2024-06-20,Basic,Monthly,199,36,0,42,0,
+CUST-00730,2024-11-08,Basic,Annual,199,7,2,9,0,
+CUST-00731,2024-08-14,Standard,Monthly,349,12,3,89,0,
+CUST-00732,2024-11-29,Basic,Monthly,199,3,1,84,1,Too expensive
+CUST-00733,2024-11-03,Basic,Annual,199,1,0,142,1,Too expensive
+CUST-00734,2024-07-11,Basic,Monthly,199,9,2,101,1,No longer needed
+CUST-00735,2024-11-16,Basic,Annual,199,2,3,4,0,
+CUST-00736,2025-08-20,Basic,Monthly,199,9,2,43,0,
+CUST-00737,2024-11-17,Standard,Annual,349,8,1,91,1,Too hard to use
+CUST-00738,2024-05-06,Basic,Annual,199,13,0,25,0,
+CUST-00739,2025-02-16,Premium,Annual,599,3,1,76,0,
+CUST-00740,2024-06-23,Premium,Monthly,599,13,0,129,1,Poor support experience
+CUST-00741,2024-01-03,Basic,Monthly,199,2,1,24,0,
+CUST-00742,2025-01-23,Basic,Annual,199,15,5,59,0,
+CUST-00743,2024-04-02,Standard,Annual,349,4,3,41,1,No longer needed
+CUST-00744,2025-08-04,Standard,Monthly,349,1,3,40,0,
+CUST-00745,2024-07-24,Basic,Monthly,199,2,1,15,0,
+CUST-00746,2025-06-05,Basic,Monthly,199,18,3,52,0,
+CUST-00747,2024-03-08,Basic,Monthly,199,17,1,56,0,
+CUST-00748,2025-07-08,Premium,Monthly,599,2,0,51,0,
+CUST-00749,2024-07-12,Basic,Monthly,199,5,0,50,1,Switched to a competitor
+CUST-00750,2025-06-05,Standard,Monthly,349,5,0,53,0,
+CUST-00751,2025-06-09,Basic,Annual,199,2,1,79,0,
+CUST-00752,2025-08-18,Basic,Monthly,199,2,2,67,0,
+CUST-00753,2024-05-21,Basic,Monthly,199,7,0,38,0,
+CUST-00754,2024-03-23,Premium,Monthly,599,5,8,15,0,
+CUST-00755,2024-08-31,Premium,Annual,599,1,0,78,1,Missing features I need
+CUST-00756,2025-06-06,Standard,Annual,349,36,2,36,0,
+CUST-00757,2025-08-19,Standard,Annual,349,28,1,26,0,
+CUST-00758,2024-11-01,Basic,Monthly,199,9,1,47,1,No longer needed
+CUST-00759,2025-04-04,Basic,Monthly,199,10,5,11,0,
+CUST-00760,2025-09-09,Premium,Monthly,599,4,0,34,0,
+CUST-00761,2024-03-28,Basic,Annual,199,11,3,44,0,
+CUST-00762,2025-07-08,Standard,Monthly,349,1,0,17,0,
+CUST-00763,2025-01-12,Standard,Monthly,349,30,0,25,0,
+CUST-00764,2024-03-20,Premium,Monthly,599,1,2,42,0,
+CUST-00765,2024-04-18,Standard,Annual,349,5,2,35,0,
+CUST-00766,2024-05-25,Basic,Annual,199,21,1,41,0,
+CUST-00767,2024-07-02,Standard,Annual,349,11,5,89,0,
+CUST-00768,2025-05-16,Basic,Monthly,199,13,0,4,0,
+CUST-00769,2024-05-29,Basic,Monthly,199,24,1,81,0,
+CUST-00770,2024-03-11,Premium,Annual,599,27,0,40,0,
+CUST-00771,2025-09-19,Standard,Monthly,349,24,3,16,0,
+CUST-00772,2024-08-24,Basic,Monthly,199,12,5,16,0,
+CUST-00773,2024-10-15,Basic,Monthly,199,14,0,39,1,Too expensive
+CUST-00774,2024-08-13,Standard,Monthly,349,3,1,49,0,
+CUST-00775,2024-06-13,Basic,Annual,199,7,5,81,1,Poor support experience
+CUST-00776,2024-05-12,Basic,Annual,199,22,0,40,0,
+CUST-00777,2024-05-11,Premium,Annual,599,13,0,10,0,
+CUST-00778,2024-02-23,Standard,Annual,349,5,0,52,0,
+CUST-00779,2025-01-03,Standard,Monthly,349,1,0,14,0,
+CUST-00780,2024-10-06,Basic,Annual,199,1,0,53,0,
+CUST-00781,2024-09-10,Premium,Monthly,599,3,2,83,0,
+CUST-00782,2025-08-30,Basic,Annual,199,10,2,3,0,
+CUST-00783,2024-03-21,Standard,Annual,349,22,1,24,0,
+CUST-00784,2024-07-21,Basic,Annual,199,20,0,65,0,
+CUST-00785,2024-11-02,Standard,Monthly,349,3,1,49,0,
+CUST-00786,2024-12-23,Basic,Monthly,199,6,3,55,0,
+CUST-00787,2025-08-08,Standard,Monthly,349,5,0,40,0,
+CUST-00788,2025-03-11,Standard,Annual,349,24,3,77,0,
+CUST-00789,2024-01-10,Basic,Monthly,199,3,1,31,0,
+CUST-00790,2025-07-21,Basic,Annual,199,27,1,42,0,
+CUST-00791,2024-06-01,Basic,Monthly,199,4,0,51,1,Too expensive
+CUST-00792,2024-09-22,Basic,Annual,199,2,3,82,0,
+CUST-00793,2024-04-14,Premium,Monthly,599,36,1,119,1,No longer needed
+CUST-00794,2025-07-16,Basic,Annual,199,20,2,65,0,
+CUST-00795,2025-09-16,Standard,Annual,349,19,3,81,0,
+CUST-00796,2024-05-03,Basic,Monthly,199,2,2,18,0,
+CUST-00797,2025-01-25,Standard,Annual,349,33,1,67,0,
+CUST-00798,2025-08-05,Basic,Monthly,199,3,1,73,0,
+CUST-00799,2025-01-26,Basic,Monthly,199,9,1,49,1,Poor support experience
+CUST-00800,2025-07-20,Standard,Annual,349,32,3,22,0,
+CUST-00801,2024-10-31,Basic,Monthly,199,4,1,171,1,Too expensive
+CUST-00802,2025-04-07,Standard,Monthly,349,16,3,23,0,
+CUST-00803,2025-09-02,Basic,Monthly,199,10,0,99,1,No longer needed
+CUST-00804,2024-01-26,Premium,Annual,599,6,0,177,1,Poor support experience
+CUST-00805,2024-12-14,Standard,Annual,349,5,0,37,1,Poor support experience
+CUST-00806,2024-05-19,Basic,Monthly,199,21,2,2,0,
+CUST-00807,2025-07-11,Standard,Annual,349,10,0,10,0,
+CUST-00808,2025-01-23,Basic,Monthly,199,4,3,81,1,Missing features I need
+CUST-00809,2025-02-07,Standard,Annual,349,4,0,19,0,
+CUST-00810,2024-10-09,Basic,Annual,199,10,0,66,0,
+CUST-00811,2025-05-06,Standard,Monthly,349,1,0,85,0,
+CUST-00812,2024-12-01,Standard,Annual,349,11,0,69,0,
+CUST-00813,2024-12-04,Basic,Monthly,199,13,2,49,0,
+CUST-00814,2024-02-13,Standard,Annual,349,3,0,38,0,
+CUST-00815,2025-05-05,Basic,Monthly,199,8,0,31,0,
+CUST-00816,2025-05-29,Basic,Monthly,199,5,0,85,0,
+CUST-00817,2025-09-13,Standard,Annual,349,2,0,55,0,
+CUST-00818,2024-04-07,Standard,Annual,349,1,1,13,0,
+CUST-00819,2024-08-14,Standard,Monthly,349,1,1,54,0,
+CUST-00820,2024-01-01,Premium,Annual,599,3,1,44,0,
+CUST-00821,2024-09-12,Basic,Monthly,199,16,0,20,0,
+CUST-00822,2025-02-15,Standard,Annual,349,8,5,50,0,
+CUST-00823,2025-08-07,Basic,Monthly,199,3,0,47,1,Too hard to use
+CUST-00824,2024-02-06,Basic,Annual,199,14,5,17,0,
+CUST-00825,2024-06-26,Basic,Annual,199,3,0,61,0,
+CUST-00826,2024-09-23,Basic,Monthly,199,12,1,64,1,Switched to a competitor
+CUST-00827,2024-01-31,Standard,Annual,349,6,0,50,0,
+CUST-00828,2025-05-10,Standard,Monthly,349,36,0,45,0,
+CUST-00829,2024-01-23,Premium,Monthly,599,7,1,57,0,
+CUST-00830,2024-07-15,Basic,Annual,199,6,2,37,0,
+CUST-00831,2024-12-29,Standard,Monthly,349,10,1,38,0,
+CUST-00832,2025-02-07,Standard,Monthly,349,1,1,42,0,
+CUST-00833,2024-11-13,Basic,Monthly,199,36,8,76,0,
+CUST-00834,2024-06-28,Standard,Annual,349,16,8,78,0,
+CUST-00835,2024-11-04,Standard,Monthly,349,29,2,18,0,
+CUST-00836,2025-05-27,Standard,Monthly,349,7,3,166,1,No longer needed
+CUST-00837,2025-02-28,Standard,Monthly,349,9,1,47,0,
+CUST-00838,2024-01-09,Premium,Annual,599,3,1,61,0,
+CUST-00839,2025-03-04,Premium,Monthly,599,4,1,8,0,
+CUST-00840,2025-06-16,Premium,Monthly,599,11,1,2,0,
+CUST-00841,2025-05-29,Premium,Annual,599,14,2,54,0,
+CUST-00842,2024-08-05,Basic,Monthly,199,5,2,59,1,Switched to a competitor
+CUST-00843,2024-12-25,Standard,Monthly,349,12,1,89,1,Too expensive
+CUST-00844,2024-04-15,Standard,Monthly,349,9,0,61,0,
+CUST-00845,2024-11-12,Basic,Monthly,199,8,2,56,0,
+CUST-00846,2024-10-19,Standard,Monthly,349,1,0,86,1,No longer needed
+CUST-00847,2025-04-27,Basic,Annual,199,9,2,11,0,
+CUST-00848,2025-02-16,Basic,Annual,199,25,0,33,0,
+CUST-00849,2025-05-27,Basic,Annual,199,18,2,66,0,
+CUST-00850,2024-09-26,Basic,Annual,199,2,3,129,1,Missing features I need
+CUST-00851,2025-02-14,Standard,Monthly,349,4,8,4,0,
+CUST-00852,2024-08-03,Basic,Monthly,199,8,5,172,1,Poor support experience
+CUST-00853,2024-09-12,Basic,Monthly,199,18,5,63,1,Poor support experience
+CUST-00854,2024-12-16,Basic,Monthly,199,15,1,78,0,
+CUST-00855,2024-10-13,Basic,Monthly,199,1,8,15,0,
+CUST-00856,2024-08-12,Basic,Monthly,199,1,0,73,1,Switched to a competitor
+CUST-00857,2025-05-14,Standard,Annual,349,20,2,34,0,
+CUST-00858,2024-08-12,Basic,Annual,199,36,0,57,0,
+CUST-00859,2024-05-18,Basic,Annual,199,8,0,88,1,Poor support experience
+CUST-00860,2024-03-09,Standard,Annual,349,12,0,46,1,Missing features I need
+CUST-00861,2024-09-03,Basic,Monthly,199,4,1,80,0,
+CUST-00862,2025-08-25,Standard,Annual,349,6,2,72,0,
+CUST-00863,2024-11-18,Standard,Annual,349,19,0,1,0,
+CUST-00864,2025-04-12,Standard,Monthly,349,10,2,9,0,
+CUST-00865,2024-11-06,Premium,Annual,599,11,0,87,0,
+CUST-00866,2025-04-13,Premium,Monthly,599,1,1,81,0,
+CUST-00867,2025-01-03,Standard,Monthly,349,3,0,69,0,
+CUST-00868,2024-04-15,Standard,Monthly,349,3,1,45,0,
+CUST-00869,2024-01-31,Premium,Monthly,599,1,1,160,1,Switched to a competitor
+CUST-00870,2025-06-19,Basic,Annual,199,9,1,66,0,
+CUST-00871,2024-07-20,Standard,Monthly,349,14,0,90,0,
+CUST-00872,2024-03-09,Basic,Monthly,199,1,5,161,1,Switched to a competitor
+CUST-00873,2024-03-21,Standard,Monthly,349,36,0,41,0,
+CUST-00874,2025-09-24,Standard,Monthly,349,1,3,62,0,
+CUST-00875,2025-05-03,Basic,Annual,199,12,0,16,0,
+CUST-00876,2024-04-29,Standard,Annual,349,20,3,29,0,
+CUST-00877,2024-11-02,Basic,Annual,199,9,1,64,0,
+CUST-00878,2025-07-24,Premium,Monthly,599,6,1,121,1,No longer needed
+CUST-00879,2024-10-12,Standard,Annual,349,7,0,54,0,
+CUST-00880,2024-01-21,Basic,Annual,199,11,1,82,0,
+CUST-00881,2025-05-08,Basic,Annual,199,7,1,18,0,
+CUST-00882,2024-05-22,Basic,Monthly,199,2,5,37,1,Switched to a competitor
+CUST-00883,2025-01-15,Premium,Annual,599,5,2,4,0,
+CUST-00884,2024-12-13,Standard,Monthly,349,9,0,77,0,
+CUST-00885,2024-09-08,Standard,Monthly,349,11,1,74,0,
+CUST-00886,2025-07-08,Standard,Annual,349,10,0,148,1,Too hard to use
+CUST-00887,2025-04-19,Basic,Monthly,199,18,0,37,0,
+CUST-00888,2025-08-21,Premium,Annual,599,3,3,80,0,
+CUST-00889,2024-04-02,Standard,Monthly,349,1,0,77,0,
+CUST-00890,2024-09-22,Standard,Annual,349,16,0,69,0,
+CUST-00891,2025-08-22,Basic,Monthly,199,6,2,13,0,
+CUST-00892,2024-08-30,Standard,Monthly,349,9,1,2,0,
+CUST-00893,2025-06-04,Standard,Monthly,349,1,0,83,0,
+CUST-00894,2024-10-28,Standard,Monthly,349,1,1,150,1,No longer needed
+CUST-00895,2024-03-11,Standard,Annual,349,3,2,24,0,
+CUST-00896,2024-11-20,Basic,Annual,199,1,1,25,0,
+CUST-00897,2024-01-01,Premium,Monthly,599,11,0,76,1,Too hard to use
+CUST-00898,2025-06-30,Premium,Annual,599,2,2,8,0,
+CUST-00899,2025-04-24,Premium,Annual,599,2,1,54,0,
+CUST-00900,2024-01-24,Standard,Monthly,349,4,0,88,0,
+CUST-00901,2024-10-11,Standard,Annual,349,15,0,20,0,
+CUST-00902,2025-05-23,Basic,Annual,199,12,1,30,0,
+CUST-00903,2025-03-28,Basic,Monthly,199,5,8,41,0,
+CUST-00904,2024-09-22,Premium,Annual,599,2,0,76,0,
+CUST-00905,2025-02-25,Basic,Annual,199,24,3,26,0,
+CUST-00906,2024-08-25,Basic,Annual,199,21,0,30,0,
+CUST-00907,2024-06-25,Standard,Annual,349,4,0,21,0,
+CUST-00908,2024-03-23,Basic,Annual,199,11,3,82,0,
+CUST-00909,2025-03-21,Basic,Monthly,199,5,0,52,1,Too expensive
+CUST-00910,2024-01-05,Basic,Annual,199,11,0,63,0,
+CUST-00911,2025-01-10,Basic,Monthly,199,1,1,3,0,
+CUST-00912,2025-07-29,Standard,Monthly,349,2,3,2,0,
+CUST-00913,2025-02-28,Basic,Monthly,199,17,2,14,0,
+CUST-00914,2024-11-12,Premium,Annual,599,3,1,56,0,
+CUST-00915,2024-02-14,Basic,Monthly,199,13,2,33,0,
+CUST-00916,2024-04-24,Standard,Monthly,349,11,3,75,0,
+CUST-00917,2024-10-07,Standard,Monthly,349,23,0,49,0,
+CUST-00918,2025-08-19,Standard,Annual,349,20,3,79,0,
+CUST-00919,2024-02-12,Basic,Monthly,199,9,0,63,1,Switched to a competitor
+CUST-00920,2025-05-01,Basic,Annual,199,36,1,66,0,
+CUST-00921,2025-05-09,Premium,Annual,599,1,0,25,0,
+CUST-00922,2024-11-16,Basic,Monthly,199,4,1,63,1,Too expensive
+CUST-00923,2024-06-08,Basic,Annual,199,2,0,89,0,
+CUST-00924,2025-04-14,Basic,Annual,199,1,0,35,0,
+CUST-00925,2024-03-19,Standard,Monthly,349,11,2,74,0,
+CUST-00926,2024-09-25,Premium,Monthly,599,11,8,47,0,
+CUST-00927,2025-04-16,Standard,Monthly,349,21,0,77,0,
+CUST-00928,2024-09-28,Basic,Monthly,199,30,0,73,0,
+CUST-00929,2024-12-09,Basic,Monthly,199,6,2,70,1,Switched to a competitor
+CUST-00930,2024-09-14,Basic,Annual,199,14,2,67,0,
+CUST-00931,2024-03-20,Basic,Monthly,199,20,0,101,1,Missing features I need
+CUST-00932,2025-01-25,Basic,Monthly,199,21,0,16,0,
+CUST-00933,2025-06-21,Standard,Annual,349,13,8,59,0,
+CUST-00934,2025-07-07,Standard,Annual,349,8,0,56,0,
+CUST-00935,2024-07-02,Standard,Monthly,349,2,0,84,0,
+CUST-00936,2025-08-06,Basic,Monthly,199,2,8,51,1,Switched to a competitor
+CUST-00937,2024-02-05,Basic,Monthly,199,14,0,85,0,
+CUST-00938,2025-09-06,Standard,Annual,349,23,3,81,0,
+CUST-00939,2024-03-20,Basic,Monthly,199,20,3,12,0,
+CUST-00940,2024-10-30,Premium,Monthly,599,30,1,12,0,
+CUST-00941,2024-11-01,Standard,Annual,349,32,3,15,0,
+CUST-00942,2025-09-13,Basic,Monthly,199,13,1,64,1,Missing features I need
+CUST-00943,2024-07-21,Standard,Monthly,349,20,2,17,0,
+CUST-00944,2025-06-29,Basic,Monthly,199,32,0,32,0,
+CUST-00945,2024-04-02,Basic,Monthly,199,1,8,125,1,Too hard to use
+CUST-00946,2025-04-25,Standard,Monthly,349,1,0,43,0,
+CUST-00947,2025-05-20,Premium,Monthly,599,5,3,29,0,
+CUST-00948,2025-03-14,Standard,Monthly,349,1,1,113,1,Too expensive
+CUST-00949,2025-08-06,Standard,Annual,349,4,0,136,1,Missing features I need
+CUST-00950,2024-04-01,Premium,Annual,599,14,1,36,0,
+CUST-00951,2024-07-01,Basic,Annual,199,2,1,62,0,
+CUST-00952,2024-05-04,Standard,Monthly,349,4,0,47,0,
+CUST-00953,2024-09-17,Premium,Annual,599,1,3,71,0,
+CUST-00954,2024-01-31,Basic,Monthly,199,4,0,81,0,
+CUST-00955,2024-06-15,Basic,Annual,199,15,0,26,0,
+CUST-00956,2024-12-13,Basic,Monthly,199,3,0,54,1,Missing features I need
+CUST-00957,2024-10-19,Standard,Annual,349,2,2,97,1,Switched to a competitor
+CUST-00958,2024-02-07,Basic,Monthly,199,13,3,64,0,
+CUST-00959,2024-01-31,Standard,Monthly,349,19,1,52,0,
+CUST-00960,2025-04-29,Basic,Annual,199,25,5,32,0,
+CUST-00961,2024-06-10,Basic,Monthly,199,7,0,56,0,
+CUST-00962,2025-09-23,Standard,Monthly,349,3,3,62,0,
+CUST-00963,2024-03-04,Basic,Monthly,199,24,2,50,1,Too expensive
+CUST-00964,2025-07-10,Basic,Monthly,199,6,0,80,1,Switched to a competitor
+CUST-00965,2025-04-13,Standard,Annual,349,20,0,42,0,
+CUST-00966,2024-05-20,Basic,Monthly,199,9,3,198,1,Missing features I need
+CUST-00967,2025-08-08,Standard,Monthly,349,7,1,84,0,
+CUST-00968,2024-05-28,Standard,Monthly,349,1,1,59,0,
+CUST-00969,2024-05-24,Basic,Monthly,199,2,0,120,1,Too expensive
+CUST-00970,2024-12-15,Premium,Monthly,599,10,1,105,1,Missing features I need
+CUST-00971,2024-11-07,Basic,Annual,199,4,1,199,1,Too expensive
+CUST-00972,2024-02-11,Basic,Monthly,199,19,0,166,1,Poor support experience
+CUST-00973,2024-09-09,Basic,Monthly,199,22,0,79,0,
+CUST-00974,2025-01-22,Standard,Annual,349,6,1,130,1,Too expensive
+CUST-00975,2025-07-12,Standard,Monthly,349,4,0,16,0,
+CUST-00976,2025-02-20,Basic,Monthly,199,5,1,43,1,Too expensive
+CUST-00977,2024-02-29,Standard,Annual,349,5,0,46,0,
+CUST-00978,2025-05-26,Basic,Annual,199,5,0,17,0,
+CUST-00979,2025-02-13,Standard,Annual,349,9,3,107,1,No longer needed
+CUST-00980,2025-01-02,Standard,Monthly,349,8,5,208,1,Switched to a competitor
+CUST-00981,2024-11-02,Standard,Monthly,349,7,1,146,1,Missing features I need
+CUST-00982,2025-07-01,Standard,Monthly,349,26,8,44,0,
+CUST-00983,2024-12-26,Basic,Monthly,199,9,1,34,1,Too hard to use
+CUST-00984,2024-08-31,Premium,Annual,599,31,3,7,0,
+CUST-00985,2025-05-24,Standard,Monthly,349,36,0,71,0,
+CUST-00986,2024-08-23,Basic,Monthly,199,1,1,177,1,Switched to a competitor
+CUST-00987,2024-10-05,Basic,Monthly,199,16,1,175,1,Too hard to use
+CUST-00988,2025-02-09,Standard,Annual,349,4,2,64,0,
+CUST-00989,2024-07-15,Basic,Monthly,199,10,2,203,1,No longer needed
+CUST-00990,2025-04-25,Basic,Monthly,199,3,1,166,1,Too expensive
+CUST-00991,2025-09-28,Standard,Monthly,349,2,2,55,0,
+CUST-00992,2024-12-11,Standard,Monthly,349,18,3,15,0,
+CUST-00993,2024-01-15,Standard,Monthly,349,15,2,10,0,
+CUST-00994,2024-11-22,Standard,Monthly,349,22,2,61,0,
+CUST-00995,2025-01-13,Basic,Annual,199,7,5,23,0,
+CUST-00996,2024-08-20,Basic,Annual,199,5,0,62,0,
+CUST-00997,2025-06-08,Basic,Annual,199,3,1,75,0,
+CUST-00998,2024-09-14,Basic,Monthly,199,23,2,34,0,
+CUST-00999,2025-05-20,Basic,Monthly,199,19,2,86,1,Missing features I need
+CUST-01000,2024-01-07,Standard,Monthly,349,5,0,6,0,
+CUST-01001,2025-02-16,Premium,Annual,599,1,0,81,0,
+CUST-01002,2024-06-04,Standard,Annual,349,21,0,62,0,
+CUST-01003,2024-10-09,Standard,Annual,349,6,2,10,0,
+CUST-01004,2025-09-04,Standard,Monthly,349,3,0,66,0,
+CUST-01005,2025-05-14,Basic,Monthly,199,7,0,164,1,Too expensive
+CUST-01006,2024-09-14,Premium,Monthly,599,23,0,5,0,
+CUST-01007,2024-07-29,Basic,Monthly,199,3,0,47,1,No longer needed
+CUST-01008,2025-07-16,Basic,Monthly,199,8,1,192,1,Too hard to use
+CUST-01009,2024-09-02,Basic,Annual,199,10,1,143,1,No longer needed
+CUST-01010,2024-01-17,Standard,Annual,349,26,3,64,0,
+CUST-01011,2024-03-22,Standard,Monthly,349,8,1,10,0,
+CUST-01012,2025-07-28,Basic,Monthly,199,4,0,52,0,
+CUST-01013,2024-09-09,Premium,Monthly,599,29,2,78,0,
+CUST-01014,2024-07-16,Standard,Monthly,349,1,2,36,0,
+CUST-01015,2025-01-16,Premium,Annual,599,8,0,53,0,
+CUST-01016,2025-05-20,Basic,Annual,199,31,1,162,1,Too expensive
+CUST-01017,2024-07-12,Basic,Monthly,199,28,0,7,0,
+CUST-01018,2024-04-12,Standard,Monthly,349,6,0,61,0,
+CUST-01019,2025-06-24,Standard,Annual,349,10,1,65,0,
+CUST-01020,2024-01-07,Basic,Monthly,199,1,0,69,1,No longer needed
+CUST-01021,2025-05-09,Basic,Annual,199,6,0,66,0,
+CUST-01022,2024-02-19,Basic,Monthly,199,9,0,26,0,
+CUST-01023,2025-08-30,Standard,Monthly,349,13,0,41,0,
+CUST-01024,2025-05-11,Basic,Monthly,199,1,5,60,0,
+CUST-01025,2024-07-28,Standard,Monthly,349,11,0,72,0,
+CUST-01026,2025-07-29,Premium,Monthly,599,4,1,28,0,
+CUST-01027,2025-01-06,Standard,Monthly,349,15,0,100,1,No longer needed
+CUST-01028,2025-05-17,Premium,Annual,599,4,0,23,0,
+CUST-01029,2025-08-14,Basic,Monthly,199,8,2,37,0,
+CUST-01030,2024-06-06,Basic,Monthly,199,3,5,10,0,
+CUST-01031,2024-02-14,Standard,Monthly,349,15,5,137,1,Switched to a competitor
+CUST-01032,2024-04-28,Standard,Monthly,349,33,0,36,0,
+CUST-01033,2024-06-15,Standard,Monthly,349,3,1,79,0,
+CUST-01034,2024-10-27,Basic,Annual,199,1,0,5,0,
+CUST-01035,2024-02-15,Premium,Monthly,599,16,1,13,0,
+CUST-01036,2024-09-03,Basic,Monthly,199,2,1,45,0,
+CUST-01037,2024-01-17,Standard,Monthly,349,13,0,31,1,No longer needed
+CUST-01038,2025-08-18,Standard,Annual,349,17,2,84,0,
+CUST-01039,2025-09-23,Basic,Monthly,199,13,2,57,0,
+CUST-01040,2024-03-12,Basic,Annual,199,31,0,23,0,
+CUST-01041,2024-10-01,Standard,Monthly,349,19,8,27,0,
+CUST-01042,2025-03-01,Standard,Monthly,349,2,3,97,1,No longer needed
+CUST-01043,2025-06-14,Standard,Monthly,349,5,3,62,0,
+CUST-01044,2024-09-18,Standard,Monthly,349,6,1,88,1,No longer needed
+CUST-01045,2024-03-11,Basic,Monthly,199,12,0,59,0,
+CUST-01046,2024-05-31,Standard,Monthly,349,22,0,12,0,
+CUST-01047,2025-03-26,Basic,Monthly,199,1,3,148,1,Switched to a competitor
+CUST-01048,2024-08-17,Basic,Monthly,199,8,3,171,1,Too expensive
+CUST-01049,2025-03-20,Basic,Monthly,199,5,0,15,0,
+CUST-01050,2024-01-15,Basic,Annual,199,11,0,16,0,
+CUST-01051,2024-03-04,Basic,Monthly,199,22,1,47,0,
+CUST-01052,2025-01-31,Basic,Monthly,199,6,0,33,0,
+CUST-01053,2024-11-10,Premium,Annual,599,15,1,59,0,
+CUST-01054,2025-06-05,Standard,Monthly,349,1,1,49,0,
+CUST-01055,2024-05-10,Basic,Annual,199,2,0,143,1,Too hard to use
+CUST-01056,2025-06-24,Premium,Annual,599,21,3,62,0,
+CUST-01057,2025-03-30,Standard,Annual,349,4,1,72,1,Switched to a competitor
+CUST-01058,2025-07-09,Standard,Monthly,349,8,3,132,1,Missing features I need
+CUST-01059,2024-07-20,Basic,Monthly,199,10,1,1,0,
+CUST-01060,2024-05-07,Basic,Monthly,199,4,1,140,1,Switched to a competitor
+CUST-01061,2025-03-18,Basic,Monthly,199,3,1,83,1,Switched to a competitor
+CUST-01062,2024-08-10,Standard,Monthly,349,2,0,203,1,Too expensive
+CUST-01063,2024-03-06,Basic,Monthly,199,9,5,103,1,Switched to a competitor
+CUST-01064,2025-07-31,Basic,Monthly,199,15,5,133,1,No longer needed
+CUST-01065,2025-08-07,Standard,Monthly,349,15,5,9,0,
+CUST-01066,2024-03-12,Premium,Monthly,599,5,0,178,1,No longer needed
+CUST-01067,2024-10-30,Basic,Annual,199,36,0,67,0,
+CUST-01068,2025-07-25,Basic,Annual,199,11,0,15,0,
+CUST-01069,2024-11-07,Premium,Monthly,599,15,2,46,0,
+CUST-01070,2024-09-21,Basic,Monthly,199,22,0,151,1,Too expensive
+CUST-01071,2025-08-21,Standard,Monthly,349,36,0,21,0,
+CUST-01072,2024-11-11,Basic,Annual,199,7,2,1,0,
+CUST-01073,2024-07-29,Basic,Annual,199,3,0,129,1,Switched to a competitor
+CUST-01074,2024-11-28,Basic,Monthly,199,11,8,63,1,Too expensive
+CUST-01075,2025-01-30,Premium,Monthly,599,5,0,30,0,
+CUST-01076,2025-03-02,Premium,Monthly,599,6,0,71,0,
+CUST-01077,2024-07-01,Basic,Monthly,199,29,1,63,0,
+CUST-01078,2025-02-11,Basic,Annual,199,12,0,63,0,
+CUST-01079,2024-03-11,Standard,Annual,349,8,1,205,1,Too expensive
+CUST-01080,2024-11-22,Basic,Annual,199,9,0,29,0,
+CUST-01081,2025-08-05,Standard,Monthly,349,18,1,73,0,
+CUST-01082,2024-07-16,Basic,Annual,199,16,2,57,1,Too expensive
+CUST-01083,2024-10-12,Standard,Annual,349,5,2,156,1,Switched to a competitor
+CUST-01084,2024-09-03,Standard,Monthly,349,34,5,204,1,Missing features I need
+CUST-01085,2024-12-15,Standard,Monthly,349,2,0,86,0,
+CUST-01086,2024-01-25,Standard,Monthly,349,2,5,55,0,
+CUST-01087,2024-05-24,Basic,Annual,199,18,1,29,0,
+CUST-01088,2025-01-04,Basic,Monthly,199,9,0,32,0,
+CUST-01089,2024-11-12,Premium,Monthly,599,9,0,202,1,Missing features I need
+CUST-01090,2024-05-18,Basic,Monthly,199,2,1,129,1,Missing features I need
+CUST-01091,2024-04-22,Basic,Monthly,199,36,0,199,1,No longer needed
+CUST-01092,2025-08-30,Basic,Annual,199,1,0,145,1,Too expensive
+CUST-01093,2025-04-29,Premium,Monthly,599,6,1,60,0,
+CUST-01094,2024-05-08,Standard,Monthly,349,16,1,79,0,
+CUST-01095,2024-08-26,Standard,Monthly,349,3,1,64,1,Switched to a competitor
+CUST-01096,2024-05-22,Premium,Annual,599,18,2,87,0,
+CUST-01097,2024-03-04,Basic,Monthly,199,3,1,164,1,Switched to a competitor
+CUST-01098,2024-12-14,Standard,Monthly,349,3,3,51,0,
+CUST-01099,2024-01-18,Basic,Monthly,199,6,1,25,0,
+CUST-01100,2024-07-31,Basic,Monthly,199,15,0,14,0,
+CUST-01101,2025-01-08,Standard,Annual,349,18,0,8,0,
+CUST-01102,2024-05-04,Basic,Monthly,199,21,0,82,1,Too hard to use
+CUST-01103,2025-03-16,Basic,Annual,199,11,3,86,1,Missing features I need
+CUST-01104,2024-08-06,Basic,Annual,199,10,2,51,0,
+CUST-01105,2024-09-10,Basic,Monthly,199,12,1,8,0,
+CUST-01106,2024-05-25,Basic,Annual,199,9,0,27,0,
+CUST-01107,2024-09-08,Standard,Monthly,349,3,0,90,1,No longer needed
+CUST-01108,2024-08-26,Basic,Monthly,199,35,1,67,0,
+CUST-01109,2024-02-16,Standard,Monthly,349,6,2,24,0,
+CUST-01110,2025-01-30,Basic,Monthly,199,8,0,20,0,
+CUST-01111,2025-04-20,Premium,Monthly,599,7,1,43,0,
+CUST-01112,2025-09-25,Standard,Annual,349,13,2,5,0,
+CUST-01113,2025-08-17,Premium,Monthly,599,11,3,56,0,
+CUST-01114,2025-04-24,Basic,Monthly,199,4,2,22,0,
+CUST-01115,2024-12-22,Standard,Annual,349,19,2,72,0,
+CUST-01116,2024-11-11,Basic,Monthly,199,9,0,79,0,
+CUST-01117,2024-04-13,Basic,Annual,199,4,1,181,1,No longer needed
+CUST-01118,2024-08-12,Basic,Monthly,199,6,2,29,0,
+CUST-01119,2024-10-11,Basic,Monthly,199,4,3,187,1,Switched to a competitor
+CUST-01120,2025-01-01,Standard,Monthly,349,5,2,41,0,
+CUST-01121,2025-05-24,Standard,Monthly,349,2,0,8,0,
+CUST-01122,2024-11-16,Basic,Monthly,199,21,0,195,1,No longer needed
+CUST-01123,2024-07-13,Basic,Monthly,199,14,3,69,1,Too expensive
+CUST-01124,2025-06-28,Basic,Monthly,199,21,2,112,1,Missing features I need
+CUST-01125,2025-02-01,Standard,Annual,349,5,3,141,1,Switched to a competitor
+CUST-01126,2024-01-19,Standard,Monthly,349,13,8,43,0,
+CUST-01127,2025-02-06,Premium,Monthly,599,11,0,26,0,
+CUST-01128,2024-07-04,Basic,Monthly,199,3,0,94,1,Poor support experience
+CUST-01129,2025-01-24,Basic,Monthly,199,36,3,93,1,Missing features I need
+CUST-01130,2025-06-02,Standard,Annual,349,5,0,90,1,Switched to a competitor
+CUST-01131,2024-03-21,Standard,Monthly,349,5,1,209,1,Too hard to use
+CUST-01132,2025-04-10,Basic,Annual,199,5,1,82,1,Poor support experience
+CUST-01133,2024-07-04,Standard,Monthly,349,6,1,32,0,
+CUST-01134,2025-04-01,Premium,Annual,599,23,1,81,0,
+CUST-01135,2025-03-10,Premium,Annual,599,14,1,23,0,
+CUST-01136,2024-02-14,Premium,Annual,599,22,2,19,0,
+CUST-01137,2025-09-03,Basic,Monthly,199,3,2,133,1,Too hard to use
+CUST-01138,2024-09-21,Basic,Monthly,199,2,0,59,0,
+CUST-01139,2024-04-17,Basic,Annual,199,5,3,7,0,
+CUST-01140,2025-02-16,Basic,Monthly,199,17,2,30,1,Too expensive
+CUST-01141,2024-10-04,Standard,Monthly,349,1,0,57,0,
+CUST-01142,2024-09-17,Basic,Annual,199,4,0,5,0,
+CUST-01143,2024-01-06,Basic,Monthly,199,14,2,48,0,
+CUST-01144,2024-11-29,Standard,Monthly,349,3,0,14,0,
+CUST-01145,2025-08-13,Basic,Monthly,199,1,0,131,1,No longer needed
+CUST-01146,2024-02-15,Basic,Monthly,199,18,0,13,0,
+CUST-01147,2024-08-20,Basic,Annual,199,36,3,75,1,Too expensive
+CUST-01148,2024-09-10,Premium,Monthly,599,13,3,74,0,
+CUST-01149,2024-07-12,Standard,Annual,349,16,0,21,0,
+CUST-01150,2025-05-04,Premium,Annual,599,33,1,49,0,
+CUST-01151,2024-10-09,Premium,Monthly,599,30,2,6,0,
+CUST-01152,2024-02-01,Standard,Annual,349,2,3,33,1,Too hard to use
+CUST-01153,2024-09-19,Standard,Annual,349,3,8,52,0,
+CUST-01154,2025-04-25,Standard,Annual,349,4,0,10,0,
+CUST-01155,2024-11-10,Basic,Annual,199,16,3,45,0,
+CUST-01156,2024-04-22,Basic,Monthly,199,21,0,44,0,
+CUST-01157,2025-04-19,Standard,Annual,349,1,0,189,1,No longer needed
+CUST-01158,2025-01-02,Standard,Monthly,349,22,0,47,0,
+CUST-01159,2024-04-30,Basic,Annual,199,9,0,210,1,Poor support experience
+CUST-01160,2025-02-04,Basic,Monthly,199,6,0,4,0,
+CUST-01161,2025-05-01,Basic,Monthly,199,2,1,60,0,
+CUST-01162,2024-02-20,Standard,Annual,349,4,0,19,0,
+CUST-01163,2025-01-31,Basic,Annual,199,3,0,3,0,
+CUST-01164,2024-09-07,Standard,Monthly,349,9,0,63,0,
+CUST-01165,2025-03-05,Basic,Monthly,199,15,0,106,1,Switched to a competitor
+CUST-01166,2025-06-29,Basic,Annual,199,6,1,68,0,
+CUST-01167,2025-03-31,Standard,Monthly,349,3,3,40,0,
+CUST-01168,2024-07-13,Standard,Monthly,349,17,0,151,1,Missing features I need
+CUST-01169,2024-02-16,Premium,Annual,599,1,0,74,0,
+CUST-01170,2024-08-02,Premium,Monthly,599,2,1,65,0,
+CUST-01171,2024-09-06,Basic,Annual,199,15,5,31,0,
+CUST-01172,2024-05-07,Basic,Annual,199,2,2,104,1,Switched to a competitor
+CUST-01173,2025-02-05,Basic,Monthly,199,3,1,90,1,Switched to a competitor
+CUST-01174,2025-07-19,Basic,Monthly,199,3,1,78,1,No longer needed
+CUST-01175,2024-07-02,Premium,Annual,599,2,8,25,0,
+CUST-01176,2025-02-12,Basic,Monthly,199,7,1,60,0,
+CUST-01177,2025-08-30,Standard,Monthly,349,5,0,52,0,
+CUST-01178,2024-09-25,Basic,Monthly,199,7,0,55,1,Switched to a competitor
+CUST-01179,2025-10-01,Basic,Annual,199,3,1,42,0,
+CUST-01180,2025-01-31,Basic,Annual,199,18,0,83,0,
+CUST-01181,2025-09-20,Basic,Monthly,199,1,1,65,0,
+CUST-01182,2024-11-19,Basic,Monthly,199,20,0,64,0,
+CUST-01183,2025-04-18,Basic,Monthly,199,1,2,7,0,
+CUST-01184,2024-08-05,Premium,Annual,599,10,0,64,1,No longer needed
+CUST-01185,2024-10-28,Basic,Monthly,199,4,8,72,1,Missing features I need
+CUST-01186,2025-06-06,Premium,Annual,599,1,3,130,1,Too expensive
+CUST-01187,2024-02-17,Standard,Monthly,349,10,5,42,0,
+CUST-01188,2025-08-25,Standard,Monthly,349,16,0,189,1,Too expensive
+CUST-01189,2024-01-23,Standard,Annual,349,6,0,96,1,Too hard to use
+CUST-01190,2024-10-11,Basic,Monthly,199,3,0,55,0,
+CUST-01191,2025-04-09,Standard,Monthly,349,1,8,75,0,
+CUST-01192,2024-08-01,Premium,Monthly,599,4,0,54,0,
+CUST-01193,2024-09-04,Basic,Monthly,199,32,1,19,0,
+CUST-01194,2024-10-13,Standard,Monthly,349,2,1,84,0,
+CUST-01195,2024-01-17,Basic,Monthly,199,5,1,84,1,Switched to a competitor
+CUST-01196,2025-04-13,Premium,Annual,599,19,3,41,0,
+CUST-01197,2025-06-03,Standard,Monthly,349,18,8,105,1,Missing features I need
+CUST-01198,2025-01-30,Basic,Monthly,199,2,1,34,0,
+CUST-01199,2025-08-17,Basic,Monthly,199,8,1,60,0,
+CUST-01200,2024-05-31,Basic,Monthly,199,5,1,86,0,
+CUST-01201,2024-04-08,Standard,Monthly,349,17,0,27,0,
+CUST-01202,2024-12-08,Premium,Monthly,599,19,0,32,0,
+CUST-01203,2024-11-20,Basic,Monthly,199,1,3,160,1,Too expensive
+CUST-01204,2024-03-18,Basic,Monthly,199,2,0,51,0,
+CUST-01205,2025-03-23,Standard,Annual,349,15,5,87,0,
+CUST-01206,2025-06-14,Standard,Monthly,349,6,0,35,0,
+CUST-01207,2025-05-20,Standard,Monthly,349,36,2,44,0,
+CUST-01208,2024-03-20,Basic,Monthly,199,10,5,42,0,
+CUST-01209,2025-02-26,Standard,Annual,349,3,0,21,0,
+CUST-01210,2025-02-09,Premium,Monthly,599,22,1,80,0,
+CUST-01211,2025-01-04,Standard,Annual,349,9,2,64,0,
+CUST-01212,2025-03-09,Premium,Annual,599,6,1,17,0,
+CUST-01213,2024-06-20,Basic,Monthly,199,2,0,54,1,Too expensive
+CUST-01214,2024-01-12,Premium,Monthly,599,3,0,18,0,
+CUST-01215,2024-11-04,Premium,Monthly,599,24,1,72,0,
+CUST-01216,2024-07-15,Standard,Annual,349,12,0,71,0,
+CUST-01217,2025-09-24,Standard,Monthly,349,6,0,36,0,
+CUST-01218,2024-07-25,Standard,Monthly,349,6,5,51,0,
+CUST-01219,2024-08-02,Standard,Monthly,349,8,0,103,1,Switched to a competitor
+CUST-01220,2024-01-18,Premium,Annual,599,3,1,76,0,
+CUST-01221,2024-05-06,Premium,Annual,599,5,1,66,0,
+CUST-01222,2024-12-03,Standard,Annual,349,9,0,45,0,
+CUST-01223,2024-06-22,Premium,Monthly,599,5,3,35,0,
+CUST-01224,2025-07-04,Standard,Monthly,349,5,8,17,0,
+CUST-01225,2025-06-12,Standard,Annual,349,15,5,20,0,
+CUST-01226,2024-11-03,Basic,Monthly,199,2,0,125,1,Too expensive
+CUST-01227,2025-02-01,Basic,Monthly,199,1,1,114,1,Too hard to use
+CUST-01228,2024-07-09,Basic,Monthly,199,12,2,132,1,Switched to a competitor
+CUST-01229,2025-09-20,Standard,Annual,349,3,3,10,0,
+CUST-01230,2024-11-26,Basic,Monthly,199,24,3,79,0,
+CUST-01231,2024-06-13,Premium,Monthly,599,13,5,37,0,
+CUST-01232,2025-09-20,Basic,Annual,199,2,5,26,0,
+CUST-01233,2025-03-08,Standard,Monthly,349,10,3,31,0,
+CUST-01234,2025-01-13,Basic,Annual,199,33,1,7,0,
+CUST-01235,2024-12-31,Basic,Monthly,199,1,0,111,1,Missing features I need
+CUST-01236,2025-03-05,Standard,Monthly,349,6,3,40,1,Switched to a competitor
+CUST-01237,2024-08-25,Premium,Monthly,599,1,0,71,0,
+CUST-01238,2024-09-02,Standard,Annual,349,19,0,18,0,
+CUST-01239,2024-02-29,Premium,Monthly,599,21,2,35,0,
+CUST-01240,2025-06-06,Standard,Annual,349,4,0,43,1,Too expensive
+CUST-01241,2024-05-09,Premium,Monthly,599,23,0,15,0,
+CUST-01242,2025-09-05,Standard,Annual,349,11,1,62,0,
+CUST-01243,2024-07-16,Standard,Monthly,349,13,1,27,0,
+CUST-01244,2024-03-28,Basic,Annual,199,2,0,73,0,
+CUST-01245,2024-09-25,Standard,Monthly,349,11,2,19,0,
+CUST-01246,2025-06-01,Basic,Annual,199,16,3,16,0,
+CUST-01247,2024-08-16,Basic,Monthly,199,6,0,53,0,
+CUST-01248,2024-10-11,Premium,Monthly,599,36,2,65,0,
+CUST-01249,2024-07-10,Premium,Monthly,599,4,8,124,1,Too hard to use
+CUST-01250,2024-07-03,Premium,Annual,599,8,0,17,0,
+CUST-01251,2025-01-03,Standard,Monthly,349,7,1,44,0,
+CUST-01252,2024-05-14,Basic,Annual,199,16,1,57,0,
+CUST-01253,2025-08-18,Standard,Monthly,349,5,5,45,1,No longer needed
+CUST-01254,2024-11-28,Premium,Monthly,599,8,2,35,0,
+CUST-01255,2025-05-15,Basic,Annual,199,1,0,163,1,Too expensive
+CUST-01256,2025-04-15,Basic,Annual,199,25,0,83,0,
+CUST-01257,2024-11-11,Basic,Monthly,199,11,0,79,0,
+CUST-01258,2025-07-15,Basic,Monthly,199,20,0,46,0,
+CUST-01259,2024-01-11,Standard,Annual,349,13,3,20,0,
+CUST-01260,2025-03-20,Basic,Monthly,199,3,2,7,0,
+CUST-01261,2024-09-27,Basic,Monthly,199,2,1,187,1,Switched to a competitor
+CUST-01262,2025-06-28,Premium,Monthly,599,13,5,73,0,
+CUST-01263,2025-05-03,Premium,Monthly,599,5,0,62,0,
+CUST-01264,2024-10-28,Basic,Monthly,199,12,5,55,0,
+CUST-01265,2024-04-20,Standard,Monthly,349,1,0,3,0,
+CUST-01266,2025-05-25,Standard,Annual,349,6,0,51,0,
+CUST-01267,2024-10-24,Premium,Annual,599,2,0,79,0,
+CUST-01268,2025-03-06,Standard,Monthly,349,7,1,195,1,Switched to a competitor
+CUST-01269,2025-06-08,Standard,Annual,349,4,0,27,0,
+CUST-01270,2024-11-24,Basic,Monthly,199,4,0,42,1,Switched to a competitor
+CUST-01271,2025-04-13,Standard,Monthly,349,22,1,47,0,
+CUST-01272,2024-03-27,Basic,Annual,199,3,1,1,0,
+CUST-01273,2025-09-27,Standard,Monthly,349,9,1,153,1,Switched to a competitor
+CUST-01274,2024-02-01,Basic,Monthly,199,9,3,71,0,
+CUST-01275,2025-09-21,Basic,Annual,199,21,1,56,1,Switched to a competitor
+CUST-01276,2024-12-12,Basic,Annual,199,3,0,69,0,
+CUST-01277,2025-06-26,Standard,Monthly,349,1,8,82,0,
+CUST-01278,2025-06-01,Standard,Annual,349,3,1,29,0,
+CUST-01279,2024-02-22,Basic,Annual,199,2,0,69,0,
+CUST-01280,2024-10-26,Basic,Annual,199,6,1,15,0,
+CUST-01281,2025-03-06,Basic,Monthly,199,27,3,129,1,Missing features I need
+CUST-01282,2024-12-06,Basic,Annual,199,3,5,167,1,Too expensive
+CUST-01283,2024-04-17,Basic,Annual,199,11,1,58,0,
+CUST-01284,2024-08-21,Basic,Monthly,199,3,0,82,0,
+CUST-01285,2024-07-30,Standard,Monthly,349,1,1,57,0,
+CUST-01286,2025-03-22,Basic,Monthly,199,6,5,183,1,Switched to a competitor
+CUST-01287,2024-08-04,Basic,Monthly,199,1,8,168,1,Too hard to use
+CUST-01288,2024-05-26,Standard,Monthly,349,3,2,5,0,
+CUST-01289,2025-09-04,Standard,Monthly,349,3,0,162,1,Switched to a competitor
+CUST-01290,2025-08-29,Basic,Monthly,199,6,5,69,0,
+CUST-01291,2024-05-27,Basic,Monthly,199,7,5,60,0,
+CUST-01292,2025-01-15,Standard,Monthly,349,28,0,13,0,
+CUST-01293,2025-01-04,Standard,Monthly,349,7,1,60,0,
+CUST-01294,2024-12-07,Basic,Annual,199,20,0,82,0,
+CUST-01295,2024-11-26,Basic,Monthly,199,12,1,84,1,Switched to a competitor
+CUST-01296,2024-02-14,Basic,Monthly,199,5,8,189,1,Missing features I need
+CUST-01297,2025-02-17,Premium,Annual,599,9,8,32,0,
+CUST-01298,2025-04-14,Basic,Annual,199,18,0,33,0,
+CUST-01299,2024-02-05,Basic,Annual,199,2,1,24,0,
+CUST-01300,2024-09-13,Basic,Monthly,199,13,2,104,1,Missing features I need
+CUST-01301,2024-06-17,Premium,Monthly,599,2,1,81,1,Too expensive
+CUST-01302,2024-10-09,Basic,Annual,199,5,0,67,0,
+CUST-01303,2025-09-23,Basic,Monthly,199,16,1,40,0,
+CUST-01304,2025-06-27,Standard,Monthly,349,1,5,86,1,Too hard to use
+CUST-01305,2024-03-29,Standard,Monthly,349,17,3,48,0,
+CUST-01306,2025-05-21,Standard,Annual,349,6,0,61,0,
+CUST-01307,2025-01-06,Standard,Annual,349,2,1,32,0,
+CUST-01308,2024-07-04,Standard,Monthly,349,9,3,12,0,
+CUST-01309,2025-02-07,Premium,Monthly,599,5,3,63,0,
+CUST-01310,2025-04-25,Basic,Monthly,199,23,0,66,0,
+CUST-01311,2024-12-15,Premium,Monthly,599,5,2,68,0,
+CUST-01312,2024-06-22,Premium,Monthly,599,8,0,49,0,
+CUST-01313,2025-05-24,Premium,Monthly,599,6,0,74,1,Switched to a competitor
+CUST-01314,2024-08-18,Standard,Monthly,349,26,0,4,0,
+CUST-01315,2025-04-15,Basic,Monthly,199,23,3,39,0,
+CUST-01316,2024-03-03,Basic,Monthly,199,17,0,19,0,
+CUST-01317,2024-12-05,Premium,Monthly,599,5,1,50,0,
+CUST-01318,2024-12-30,Basic,Monthly,199,7,0,55,1,Poor support experience
+CUST-01319,2025-08-04,Standard,Monthly,349,18,0,131,1,Too expensive
+CUST-01320,2024-12-19,Basic,Annual,199,5,0,84,0,
+CUST-01321,2025-02-18,Basic,Annual,199,2,1,14,0,
+CUST-01322,2024-12-05,Basic,Monthly,199,12,0,23,0,
+CUST-01323,2024-01-18,Premium,Annual,599,2,5,35,0,
+CUST-01324,2025-03-27,Standard,Annual,349,8,0,22,0,
+CUST-01325,2024-04-09,Basic,Monthly,199,2,5,52,1,Too hard to use
+CUST-01326,2025-07-07,Standard,Annual,349,36,1,85,0,
+CUST-01327,2025-03-23,Premium,Monthly,599,13,1,42,0,
+CUST-01328,2024-01-12,Premium,Annual,599,10,1,70,0,
+CUST-01329,2025-09-18,Basic,Monthly,199,36,1,58,0,
+CUST-01330,2024-10-22,Premium,Monthly,599,5,1,74,0,
+CUST-01331,2024-07-11,Basic,Monthly,199,2,0,202,1,Too hard to use
+CUST-01332,2025-01-16,Premium,Monthly,599,4,2,52,0,
+CUST-01333,2024-10-07,Premium,Monthly,599,9,5,49,0,
+CUST-01334,2025-09-11,Basic,Annual,199,4,1,38,0,
+CUST-01335,2024-02-11,Premium,Annual,599,6,0,67,0,
+CUST-01336,2025-04-04,Premium,Annual,599,4,0,60,0,
+CUST-01337,2024-11-17,Basic,Annual,199,26,0,81,0,
+CUST-01338,2025-08-06,Standard,Monthly,349,5,2,152,1,Switched to a competitor
+CUST-01339,2025-05-15,Basic,Annual,199,1,2,74,0,
+CUST-01340,2025-08-24,Premium,Monthly,599,3,1,40,0,
+CUST-01341,2024-03-17,Premium,Annual,599,10,1,74,0,
+CUST-01342,2025-02-05,Basic,Monthly,199,12,1,89,0,
+CUST-01343,2025-04-04,Basic,Monthly,199,3,8,97,1,Switched to a competitor
+CUST-01344,2025-04-18,Standard,Annual,349,7,2,63,0,
+CUST-01345,2024-12-20,Basic,Annual,199,1,2,40,0,
+CUST-01346,2025-02-28,Standard,Annual,349,2,3,28,0,
+CUST-01347,2024-07-17,Basic,Monthly,199,9,3,96,1,Poor support experience
+CUST-01348,2025-06-16,Standard,Annual,349,5,2,24,0,
+CUST-01349,2024-06-26,Basic,Monthly,199,8,0,18,0,
+CUST-01350,2024-08-05,Basic,Annual,199,5,1,39,1,Too expensive
+CUST-01351,2024-02-11,Premium,Monthly,599,2,8,142,1,Switched to a competitor
+CUST-01352,2025-06-03,Standard,Monthly,349,3,0,128,1,Too expensive
+CUST-01353,2024-01-26,Basic,Monthly,199,3,0,70,0,
+CUST-01354,2024-12-28,Basic,Annual,199,13,1,5,0,
+CUST-01355,2024-06-09,Premium,Monthly,599,18,3,28,0,
+CUST-01356,2024-10-14,Standard,Monthly,349,3,2,70,0,
+CUST-01357,2024-09-25,Standard,Monthly,349,9,0,59,0,
+CUST-01358,2024-08-14,Premium,Annual,599,2,2,26,0,
+CUST-01359,2025-05-25,Basic,Annual,199,3,0,157,1,No longer needed
+CUST-01360,2024-01-31,Standard,Monthly,349,3,1,65,0,
+CUST-01361,2025-01-20,Standard,Annual,349,9,3,53,0,
+CUST-01362,2024-12-20,Basic,Monthly,199,9,2,54,0,
+CUST-01363,2025-09-16,Standard,Monthly,349,4,0,117,1,Missing features I need
+CUST-01364,2025-08-08,Basic,Annual,199,1,1,49,1,Too hard to use
+CUST-01365,2024-05-12,Basic,Monthly,199,19,0,31,1,Too expensive
+CUST-01366,2025-03-29,Standard,Monthly,349,11,2,85,0,
+CUST-01367,2025-04-08,Premium,Monthly,599,22,0,2,0,
+CUST-01368,2024-03-21,Basic,Annual,199,9,5,64,0,
+CUST-01369,2024-04-22,Basic,Monthly,199,1,0,41,1,Too hard to use
+CUST-01370,2024-09-04,Basic,Monthly,199,16,0,40,0,
+CUST-01371,2024-11-24,Standard,Monthly,349,3,2,66,0,
+CUST-01372,2025-03-31,Standard,Annual,349,8,0,63,1,Switched to a competitor
+CUST-01373,2024-02-09,Standard,Annual,349,2,0,182,1,Too expensive
+CUST-01374,2024-12-26,Premium,Monthly,599,2,5,48,0,
+CUST-01375,2025-05-16,Standard,Monthly,349,1,0,94,1,No longer needed
+CUST-01376,2024-01-24,Basic,Monthly,199,9,5,69,0,
+CUST-01377,2025-01-23,Basic,Monthly,199,7,2,60,1,Too hard to use
+CUST-01378,2025-08-20,Standard,Annual,349,11,2,86,0,
+CUST-01379,2025-03-28,Basic,Monthly,199,14,2,78,0,
+CUST-01380,2025-06-29,Basic,Monthly,199,3,1,113,1,No longer needed
+CUST-01381,2024-10-01,Standard,Annual,349,3,5,25,0,
+CUST-01382,2025-04-07,Standard,Monthly,349,15,0,47,0,
+CUST-01383,2024-07-06,Basic,Monthly,199,8,1,38,0,
+CUST-01384,2025-04-04,Basic,Monthly,199,11,3,37,1,Switched to a competitor
+CUST-01385,2024-06-28,Basic,Monthly,199,18,5,45,0,
+CUST-01386,2025-02-14,Standard,Annual,349,16,3,89,0,
+CUST-01387,2024-02-22,Standard,Monthly,349,20,2,87,0,
+CUST-01388,2025-02-11,Basic,Annual,199,13,0,70,1,Too expensive
+CUST-01389,2024-08-04,Basic,Annual,199,14,0,28,0,
+CUST-01390,2024-09-01,Basic,Monthly,199,18,1,3,0,
+CUST-01391,2025-03-28,Basic,Monthly,199,27,2,146,1,Poor support experience
+CUST-01392,2025-09-20,Basic,Annual,199,5,1,68,0,
+CUST-01393,2024-10-13,Standard,Monthly,349,22,3,15,0,
+CUST-01394,2024-01-08,Basic,Annual,199,3,0,68,0,
+CUST-01395,2025-02-13,Standard,Monthly,349,1,1,6,0,
+CUST-01396,2025-01-05,Standard,Monthly,349,1,2,136,1,Too expensive
+CUST-01397,2025-03-29,Basic,Annual,199,27,3,82,0,
+CUST-01398,2025-04-27,Standard,Monthly,349,5,3,29,0,
+CUST-01399,2024-08-21,Standard,Monthly,349,2,0,192,1,Switched to a competitor
+CUST-01400,2024-05-29,Basic,Annual,199,12,3,77,0,
+CUST-01401,2024-06-17,Standard,Monthly,349,9,0,37,0,
+CUST-01402,2025-01-31,Basic,Annual,199,12,0,44,0,
+CUST-01403,2025-06-22,Standard,Annual,349,1,0,7,0,
+CUST-01404,2024-03-14,Standard,Annual,349,36,0,9,0,
+CUST-01405,2024-12-24,Premium,Monthly,599,8,1,3,0,
+CUST-01406,2025-09-23,Standard,Monthly,349,2,2,126,1,Missing features I need
+CUST-01407,2024-07-31,Basic,Annual,199,29,0,82,0,
+CUST-01408,2024-12-04,Standard,Monthly,349,21,0,78,0,
+CUST-01409,2025-08-07,Standard,Annual,349,3,1,33,0,
+CUST-01410,2024-05-25,Basic,Monthly,199,7,0,186,1,Too expensive
+CUST-01411,2024-06-21,Standard,Annual,349,23,2,31,0,
+CUST-01412,2025-07-20,Basic,Monthly,199,15,8,32,0,
+CUST-01413,2025-01-14,Standard,Monthly,349,6,0,50,0,
+CUST-01414,2024-08-29,Standard,Monthly,349,5,0,41,0,
+CUST-01415,2024-05-09,Standard,Monthly,349,2,1,103,1,Too hard to use
+CUST-01416,2024-12-31,Basic,Monthly,199,2,5,71,1,Poor support experience
+CUST-01417,2024-08-31,Basic,Annual,199,11,2,67,0,
+CUST-01418,2025-09-23,Basic,Annual,199,6,1,87,1,Too expensive
+CUST-01419,2024-08-22,Premium,Annual,599,25,5,2,0,
+CUST-01420,2024-03-03,Premium,Annual,599,12,1,7,0,
+CUST-01421,2025-03-27,Basic,Monthly,199,22,0,71,0,
+CUST-01422,2024-01-29,Standard,Monthly,349,5,0,35,0,
+CUST-01423,2024-03-03,Basic,Annual,199,18,0,13,0,
+CUST-01424,2024-03-16,Basic,Monthly,199,3,0,89,1,Too expensive
+CUST-01425,2024-03-12,Basic,Annual,199,8,2,81,0,
+CUST-01426,2024-05-30,Basic,Annual,199,36,0,25,0,
+CUST-01427,2025-04-01,Premium,Monthly,599,5,0,54,1,Too expensive
+CUST-01428,2025-09-16,Standard,Monthly,349,20,2,160,1,Too hard to use
+CUST-01429,2024-12-22,Premium,Monthly,599,5,2,48,0,
+CUST-01430,2025-01-23,Premium,Annual,599,9,0,59,1,Too hard to use
+CUST-01431,2025-06-20,Basic,Annual,199,3,3,22,0,
+CUST-01432,2025-01-21,Standard,Monthly,349,9,1,93,1,Switched to a competitor
+CUST-01433,2024-06-07,Basic,Monthly,199,4,1,63,0,
+CUST-01434,2024-03-22,Basic,Monthly,199,5,0,115,1,No longer needed
+CUST-01435,2024-01-27,Basic,Monthly,199,29,2,71,0,
+CUST-01436,2024-01-26,Basic,Annual,199,2,5,12,0,
+CUST-01437,2024-03-23,Standard,Monthly,349,4,0,94,1,Too expensive
+CUST-01438,2024-03-15,Premium,Monthly,599,1,0,34,0,
+CUST-01439,2024-01-09,Basic,Monthly,199,34,1,81,0,
+CUST-01440,2025-09-14,Basic,Monthly,199,1,5,152,1,Too hard to use
+CUST-01441,2025-05-01,Basic,Annual,199,3,5,53,0,
+CUST-01442,2025-04-09,Standard,Monthly,349,6,0,80,1,Switched to a competitor
+CUST-01443,2025-06-11,Standard,Monthly,349,13,3,21,0,
+CUST-01444,2024-06-01,Basic,Annual,199,36,1,39,0,
+CUST-01445,2025-09-03,Basic,Annual,199,19,0,26,0,
+CUST-01446,2025-07-02,Standard,Annual,349,5,2,78,1,Missing features I need
+CUST-01447,2024-06-25,Standard,Monthly,349,17,0,8,0,
+CUST-01448,2024-10-22,Basic,Monthly,199,10,1,70,0,
+CUST-01449,2025-04-02,Standard,Annual,349,6,8,63,0,
+CUST-01450,2024-03-28,Basic,Annual,199,29,2,74,0,
+CUST-01451,2024-01-17,Basic,Monthly,199,1,0,92,1,Poor support experience
+CUST-01452,2024-07-13,Basic,Annual,199,5,0,77,0,
+CUST-01453,2024-01-26,Basic,Monthly,199,1,2,148,1,Too expensive
+CUST-01454,2025-06-29,Standard,Annual,349,10,0,23,0,
+CUST-01455,2024-08-04,Basic,Monthly,199,2,2,56,0,
+CUST-01456,2025-05-11,Basic,Monthly,199,18,2,10,0,
+CUST-01457,2025-06-03,Premium,Annual,599,4,5,29,0,
+CUST-01458,2024-04-01,Standard,Monthly,349,35,2,57,0,
+CUST-01459,2025-01-13,Basic,Annual,199,3,1,128,1,No longer needed
+CUST-01460,2024-06-21,Basic,Annual,199,10,2,69,0,
+CUST-01461,2025-07-26,Standard,Monthly,349,11,0,84,0,
+CUST-01462,2025-08-14,Standard,Monthly,349,13,0,78,0,
+CUST-01463,2025-08-26,Basic,Monthly,199,7,2,15,0,
+CUST-01464,2025-05-15,Premium,Monthly,599,18,1,31,0,
+CUST-01465,2025-01-13,Basic,Monthly,199,4,1,69,1,Too expensive
+CUST-01466,2025-03-18,Premium,Annual,599,13,0,45,0,
+CUST-01467,2024-10-04,Basic,Monthly,199,2,2,110,1,Too expensive
+CUST-01468,2024-02-16,Premium,Annual,599,28,1,22,0,
+CUST-01469,2024-10-03,Standard,Annual,349,18,0,88,0,
+CUST-01470,2025-05-07,Standard,Monthly,349,2,0,128,1,Too expensive
+CUST-01471,2024-05-01,Basic,Annual,199,7,1,52,0,
+CUST-01472,2025-09-24,Standard,Annual,349,2,0,50,0,
+CUST-01473,2024-05-08,Basic,Annual,199,21,5,82,0,
+CUST-01474,2025-07-06,Standard,Monthly,349,8,1,95,1,Switched to a competitor
+CUST-01475,2024-01-31,Standard,Monthly,349,9,1,69,0,
+CUST-01476,2025-09-25,Basic,Annual,199,14,0,140,1,Too expensive
+CUST-01477,2025-01-29,Basic,Monthly,199,3,1,36,1,Too expensive
+CUST-01478,2024-04-29,Premium,Annual,599,16,2,65,0,
+CUST-01479,2024-03-13,Standard,Monthly,349,8,1,17,0,
+CUST-01480,2025-02-13,Premium,Annual,599,9,1,77,0,
+CUST-01481,2024-07-26,Basic,Annual,199,9,1,47,0,
+CUST-01482,2024-03-10,Standard,Monthly,349,7,0,36,0,
+CUST-01483,2025-06-24,Standard,Monthly,349,5,5,29,0,
+CUST-01484,2024-08-24,Basic,Monthly,199,9,0,93,1,Too expensive
+CUST-01485,2024-11-18,Standard,Monthly,349,7,1,197,1,No longer needed
+CUST-01486,2024-09-03,Standard,Monthly,349,6,1,30,0,
+CUST-01487,2025-08-08,Premium,Annual,599,7,2,73,0,
+CUST-01488,2024-12-06,Standard,Annual,349,3,5,91,1,Switched to a competitor
+CUST-01489,2025-07-15,Standard,Monthly,349,6,0,68,1,No longer needed
+CUST-01490,2025-06-21,Basic,Monthly,199,4,1,84,0,
+CUST-01491,2024-09-03,Standard,Monthly,349,24,0,17,0,
+CUST-01492,2024-11-29,Basic,Annual,199,4,5,83,1,No longer needed
+CUST-01493,2025-02-07,Basic,Annual,199,13,1,84,0,
+CUST-01494,2025-09-16,Standard,Monthly,349,1,3,20,0,
+CUST-01495,2025-06-11,Basic,Monthly,199,6,0,90,1,Switched to a competitor
+CUST-01496,2024-06-14,Basic,Monthly,199,14,0,90,0,
+CUST-01497,2025-01-06,Basic,Monthly,199,18,2,197,1,Switched to a competitor
+CUST-01498,2024-06-28,Premium,Annual,599,33,0,75,0,
+CUST-01499,2025-07-21,Standard,Monthly,349,7,0,90,1,Too expensive
+CUST-01500,2025-08-22,Standard,Monthly,349,30,2,149,1,Too expensive
+CUST-01501,2024-09-28,Basic,Annual,199,1,1,82,1,Too expensive
+CUST-01502,2024-11-19,Premium,Annual,599,2,8,100,1,Missing features I need
+CUST-01503,2024-08-08,Premium,Monthly,599,7,5,155,1,No longer needed
+CUST-01504,2024-02-18,Premium,Monthly,599,4,0,34,0,
+CUST-01505,2025-05-09,Standard,Monthly,349,17,0,76,0,
+CUST-01506,2025-02-19,Basic,Monthly,199,1,2,41,0,
+CUST-01507,2025-04-27,Standard,Annual,349,11,1,103,1,Poor support experience
+CUST-01508,2024-04-08,Standard,Monthly,349,26,0,45,0,
+CUST-01509,2024-11-09,Standard,Monthly,349,36,0,82,0,
+CUST-01510,2025-03-28,Basic,Monthly,199,11,1,53,0,
+CUST-01511,2024-02-09,Premium,Monthly,599,22,1,37,0,
+CUST-01512,2024-09-02,Basic,Annual,199,23,2,49,0,
+CUST-01513,2024-12-18,Premium,Monthly,599,7,0,72,0,
+CUST-01514,2024-09-19,Basic,Monthly,199,13,1,70,1,No longer needed
+CUST-01515,2024-05-27,Standard,Annual,349,10,0,15,0,
+CUST-01516,2024-06-20,Premium,Monthly,599,3,3,53,0,
+CUST-01517,2024-07-16,Basic,Annual,199,4,0,76,0,
+CUST-01518,2024-06-14,Standard,Monthly,349,2,1,70,0,
+CUST-01519,2024-06-30,Standard,Monthly,349,23,0,81,0,
+CUST-01520,2024-09-01,Basic,Monthly,199,5,0,143,1,Switched to a competitor
+CUST-01521,2024-09-27,Premium,Monthly,599,1,5,7,0,
+CUST-01522,2024-09-07,Premium,Monthly,599,5,2,88,0,
+CUST-01523,2024-01-17,Basic,Monthly,199,10,1,110,1,Switched to a competitor
+CUST-01524,2024-06-18,Basic,Monthly,199,29,0,27,0,
+CUST-01525,2024-02-17,Standard,Monthly,349,9,0,13,0,
+CUST-01526,2025-07-21,Standard,Annual,349,26,1,60,0,
+CUST-01527,2024-05-31,Premium,Monthly,599,10,1,121,1,Too hard to use
+CUST-01528,2025-09-02,Premium,Monthly,599,11,1,86,0,
+CUST-01529,2025-09-05,Standard,Annual,349,6,2,40,0,
+CUST-01530,2024-06-18,Standard,Monthly,349,18,5,61,0,
+CUST-01531,2024-03-23,Standard,Annual,349,2,0,2,0,
+CUST-01532,2024-02-24,Basic,Annual,199,12,1,88,0,
+CUST-01533,2024-08-03,Basic,Annual,199,3,1,13,0,
+CUST-01534,2024-02-06,Standard,Monthly,349,8,1,110,1,Switched to a competitor
+CUST-01535,2024-04-10,Standard,Monthly,349,5,5,42,0,
+CUST-01536,2025-06-24,Basic,Annual,199,3,0,1,0,
+CUST-01537,2025-08-12,Standard,Monthly,349,5,3,51,1,Missing features I need
+CUST-01538,2024-04-15,Standard,Monthly,349,15,0,43,0,
+CUST-01539,2025-03-30,Basic,Annual,199,15,0,50,0,
+CUST-01540,2024-06-11,Premium,Monthly,599,2,1,164,1,Too expensive
+CUST-01541,2025-02-10,Standard,Annual,349,5,0,9,0,
+CUST-01542,2025-05-17,Basic,Annual,199,12,2,198,1,Too expensive
+CUST-01543,2024-01-19,Standard,Monthly,349,6,2,62,0,
+CUST-01544,2024-08-29,Premium,Monthly,599,4,0,64,1,Too expensive
+CUST-01545,2025-06-07,Basic,Annual,199,10,0,23,0,
+CUST-01546,2024-06-22,Standard,Monthly,349,35,0,194,1,Too expensive
+CUST-01547,2024-06-12,Standard,Annual,349,1,2,129,1,Missing features I need
+CUST-01548,2025-02-23,Standard,Monthly,349,25,0,41,0,
+CUST-01549,2024-12-23,Basic,Monthly,199,6,0,62,0,
+CUST-01550,2024-10-13,Standard,Annual,349,12,0,87,0,
+CUST-01551,2025-04-13,Basic,Monthly,199,5,1,30,0,
+CUST-01552,2025-09-02,Standard,Monthly,349,6,0,65,0,
+CUST-01553,2025-03-17,Standard,Monthly,349,12,3,49,0,
+CUST-01554,2025-08-09,Basic,Monthly,199,4,1,13,0,
+CUST-01555,2024-01-15,Premium,Monthly,599,17,8,3,0,
+CUST-01556,2024-06-28,Standard,Annual,349,14,5,35,0,
+CUST-01557,2025-04-18,Premium,Annual,599,22,3,40,0,
+CUST-01558,2024-06-06,Basic,Monthly,199,5,1,42,1,Too expensive
+CUST-01559,2024-05-21,Standard,Monthly,349,15,1,47,0,
+CUST-01560,2025-03-18,Basic,Monthly,199,2,5,173,1,Too expensive
+CUST-01561,2024-05-18,Basic,Annual,199,11,1,22,0,
+CUST-01562,2024-10-16,Standard,Monthly,349,1,0,26,0,
+CUST-01563,2025-04-17,Standard,Monthly,349,5,0,114,1,Missing features I need
+CUST-01564,2025-02-04,Standard,Monthly,349,13,1,57,0,
+CUST-01565,2024-04-18,Premium,Monthly,599,3,1,85,0,
+CUST-01566,2024-09-15,Standard,Monthly,349,6,0,131,1,Too expensive
+CUST-01567,2025-03-06,Standard,Annual,349,5,1,4,0,
+CUST-01568,2024-03-26,Premium,Annual,599,8,0,163,1,Too expensive
+CUST-01569,2024-05-29,Basic,Annual,199,15,2,80,0,
+CUST-01570,2024-06-17,Basic,Monthly,199,3,3,17,0,
+CUST-01571,2024-12-20,Basic,Annual,199,12,0,48,0,
+CUST-01572,2024-06-15,Basic,Monthly,199,9,0,22,0,
+CUST-01573,2025-02-11,Basic,Annual,199,9,1,19,0,
+CUST-01574,2025-02-24,Basic,Monthly,199,5,2,187,1,No longer needed
+CUST-01575,2024-05-20,Premium,Annual,599,6,1,86,0,
+CUST-01576,2024-08-24,Basic,Monthly,199,2,0,41,0,
+CUST-01577,2024-12-15,Standard,Monthly,349,1,3,54,0,
+CUST-01578,2024-03-31,Basic,Monthly,199,32,0,43,0,
+CUST-01579,2024-07-17,Standard,Annual,349,2,2,7,0,
+CUST-01580,2024-11-20,Standard,Monthly,349,36,3,6,0,
+CUST-01581,2025-05-23,Basic,Monthly,199,1,0,79,0,
+CUST-01582,2025-05-13,Standard,Monthly,349,11,3,4,0,
+CUST-01583,2024-02-24,Basic,Monthly,199,23,5,41,0,
+CUST-01584,2025-02-16,Standard,Monthly,349,26,5,87,0,
+CUST-01585,2025-04-20,Basic,Annual,199,13,8,48,1,Too expensive
+CUST-01586,2025-03-04,Premium,Annual,599,5,2,163,1,Too expensive
+CUST-01587,2025-09-28,Premium,Annual,599,11,1,43,0,
+CUST-01588,2024-04-06,Basic,Monthly,199,10,0,73,0,
+CUST-01589,2024-01-06,Standard,Monthly,349,3,0,108,1,Too hard to use
+CUST-01590,2024-05-27,Premium,Monthly,599,5,2,63,0,
+CUST-01591,2025-07-12,Basic,Monthly,199,4,2,198,1,Poor support experience
+CUST-01592,2024-08-24,Premium,Monthly,599,4,1,68,0,
+CUST-01593,2024-10-17,Premium,Annual,599,13,0,57,0,
+CUST-01594,2024-05-11,Standard,Annual,349,1,0,92,1,Too expensive
+CUST-01595,2024-10-10,Standard,Annual,349,21,0,44,0,
+CUST-01596,2025-03-27,Basic,Monthly,199,1,0,168,1,Poor support experience
+CUST-01597,2024-11-01,Premium,Monthly,599,4,1,59,0,
+CUST-01598,2024-01-11,Basic,Monthly,199,10,1,47,0,
+CUST-01599,2024-04-08,Basic,Monthly,199,3,0,122,1,Too hard to use
+CUST-01600,2025-06-11,Basic,Annual,199,2,0,16,0,
+CUST-01601,2024-05-25,Standard,Annual,349,1,0,154,1,Too expensive
+CUST-01602,2025-01-02,Premium,Annual,599,12,0,27,0,
+CUST-01603,2024-02-01,Basic,Annual,199,1,5,60,1,Too expensive
+CUST-01604,2024-03-03,Standard,Annual,349,8,8,77,0,
+CUST-01605,2025-01-20,Basic,Monthly,199,30,2,76,0,
+CUST-01606,2025-03-24,Basic,Monthly,199,16,2,51,0,
+CUST-01607,2025-05-18,Standard,Annual,349,4,2,185,1,Too expensive
+CUST-01608,2024-05-16,Basic,Monthly,199,17,3,67,0,
+CUST-01609,2024-06-27,Standard,Annual,349,9,1,56,0,
+CUST-01610,2024-06-08,Basic,Monthly,199,12,0,116,1,No longer needed
+CUST-01611,2024-12-07,Premium,Monthly,599,7,0,181,1,No longer needed
+CUST-01612,2024-02-28,Standard,Monthly,349,14,1,86,1,Too expensive
+CUST-01613,2025-04-20,Standard,Annual,349,12,0,208,1,Too hard to use
+CUST-01614,2025-06-21,Premium,Monthly,599,3,3,8,0,
+CUST-01615,2025-02-04,Premium,Monthly,599,1,8,73,0,
+CUST-01616,2025-06-29,Premium,Monthly,599,6,0,83,0,
+CUST-01617,2024-11-17,Basic,Monthly,199,8,1,37,0,
+CUST-01618,2024-01-24,Basic,Monthly,199,9,0,208,1,Too expensive
+CUST-01619,2024-12-12,Basic,Monthly,199,4,2,195,1,Too hard to use
+CUST-01620,2025-08-19,Basic,Annual,199,7,2,30,0,
+CUST-01621,2024-06-08,Standard,Annual,349,34,0,66,0,
+CUST-01622,2025-09-26,Basic,Annual,199,2,1,8,0,
+CUST-01623,2024-09-30,Standard,Monthly,349,4,2,37,0,
+CUST-01624,2025-02-20,Basic,Annual,199,4,0,9,0,
+CUST-01625,2025-05-10,Standard,Monthly,349,36,1,14,0,
+CUST-01626,2025-05-26,Standard,Annual,349,2,0,76,0,
+CUST-01627,2024-05-30,Standard,Annual,349,5,1,83,1,No longer needed
+CUST-01628,2024-05-28,Basic,Monthly,199,4,2,51,0,
+CUST-01629,2024-02-04,Standard,Monthly,349,13,0,63,0,
+CUST-01630,2024-11-27,Basic,Monthly,199,13,2,4,0,
+CUST-01631,2025-02-27,Basic,Monthly,199,3,0,66,0,
+CUST-01632,2024-01-23,Standard,Monthly,349,15,0,56,0,
+CUST-01633,2025-03-14,Standard,Annual,349,27,5,43,0,
+CUST-01634,2024-04-20,Standard,Annual,349,4,0,8,0,
+CUST-01635,2025-02-27,Basic,Monthly,199,5,0,38,0,
+CUST-01636,2025-03-30,Standard,Annual,349,11,0,51,1,Too expensive
+CUST-01637,2024-10-01,Basic,Annual,199,28,0,1,0,
+CUST-01638,2024-08-10,Standard,Monthly,349,14,0,179,1,No longer needed
+CUST-01639,2024-09-06,Basic,Annual,199,2,1,47,0,
+CUST-01640,2024-02-11,Basic,Annual,199,5,0,42,0,
+CUST-01641,2025-01-10,Premium,Annual,599,3,1,41,0,
+CUST-01642,2024-11-16,Standard,Monthly,349,7,1,62,0,
+CUST-01643,2025-04-27,Basic,Monthly,199,30,5,83,0,
+CUST-01644,2024-06-20,Basic,Monthly,199,4,0,101,1,Switched to a competitor
+CUST-01645,2025-07-18,Basic,Monthly,199,1,0,24,0,
+CUST-01646,2024-06-23,Standard,Annual,349,9,1,37,0,
+CUST-01647,2025-03-25,Basic,Annual,199,5,1,27,0,
+CUST-01648,2025-08-20,Basic,Annual,199,5,2,2,0,
+CUST-01649,2024-01-24,Standard,Monthly,349,1,2,90,0,
+CUST-01650,2025-03-18,Standard,Monthly,349,13,2,14,0,
+CUST-01651,2024-03-04,Basic,Annual,199,11,1,12,0,
+CUST-01652,2024-08-31,Basic,Monthly,199,4,1,190,1,Switched to a competitor
+CUST-01653,2024-01-08,Basic,Monthly,199,15,2,137,1,Too expensive
+CUST-01654,2024-01-07,Standard,Monthly,349,8,0,77,0,
+CUST-01655,2024-03-07,Basic,Monthly,199,15,1,37,1,Too expensive
+CUST-01656,2025-01-29,Basic,Monthly,199,20,0,73,0,
+CUST-01657,2024-02-13,Standard,Monthly,349,20,3,52,0,
+CUST-01658,2025-09-14,Standard,Annual,349,10,0,69,0,
+CUST-01659,2025-08-11,Basic,Annual,199,21,3,36,0,
+CUST-01660,2024-09-21,Standard,Annual,349,3,1,43,0,
+CUST-01661,2025-07-12,Basic,Monthly,199,7,0,81,1,Switched to a competitor
+CUST-01662,2024-08-24,Basic,Monthly,199,1,2,59,0,
+CUST-01663,2024-04-01,Standard,Annual,349,7,2,89,0,
+CUST-01664,2024-12-17,Standard,Annual,349,1,0,146,1,Too expensive
+CUST-01665,2024-04-03,Basic,Monthly,199,6,0,76,0,
+CUST-01666,2024-01-31,Basic,Monthly,199,2,1,90,1,Poor support experience
+CUST-01667,2024-06-07,Basic,Monthly,199,14,0,2,0,
+CUST-01668,2025-03-20,Standard,Monthly,349,35,1,60,0,
+CUST-01669,2024-04-16,Standard,Monthly,349,14,0,162,1,Too expensive
+CUST-01670,2024-06-08,Standard,Annual,349,2,0,26,0,
+CUST-01671,2025-07-09,Standard,Monthly,349,12,0,16,0,
+CUST-01672,2024-07-11,Basic,Monthly,199,4,5,1,0,
+CUST-01673,2024-09-24,Standard,Annual,349,4,1,10,0,
+CUST-01674,2024-03-24,Basic,Annual,199,4,3,66,0,
+CUST-01675,2025-05-10,Premium,Annual,599,13,0,53,0,
+CUST-01676,2024-07-02,Standard,Monthly,349,11,0,45,0,
+CUST-01677,2025-05-09,Basic,Monthly,199,3,0,46,1,Too hard to use
+CUST-01678,2024-12-08,Premium,Annual,599,8,0,39,0,
+CUST-01679,2024-09-27,Standard,Annual,349,7,1,134,1,Switched to a competitor
+CUST-01680,2024-12-12,Basic,Monthly,199,14,0,8,0,
+CUST-01681,2024-01-18,Basic,Monthly,199,10,1,193,1,Too hard to use
+CUST-01682,2025-03-31,Premium,Annual,599,9,8,29,0,
+CUST-01683,2024-01-08,Basic,Annual,199,19,0,10,0,
+CUST-01684,2025-07-16,Standard,Annual,349,14,8,67,1,Missing features I need
+CUST-01685,2025-03-17,Basic,Monthly,199,2,0,146,1,Too expensive
+CUST-01686,2024-06-14,Standard,Monthly,349,11,0,13,0,
+CUST-01687,2024-06-18,Basic,Monthly,199,5,5,28,0,
+CUST-01688,2024-01-12,Standard,Annual,349,36,0,17,0,
+CUST-01689,2025-09-30,Basic,Monthly,199,13,0,48,0,
+CUST-01690,2025-04-18,Basic,Monthly,199,17,0,63,0,
+CUST-01691,2024-12-16,Premium,Monthly,599,9,2,45,0,
+CUST-01692,2024-01-07,Basic,Monthly,199,4,0,40,1,Too expensive
+CUST-01693,2024-08-04,Basic,Monthly,199,5,1,8,0,
+CUST-01694,2025-07-28,Standard,Annual,349,6,0,39,0,
+CUST-01695,2024-07-17,Premium,Monthly,599,1,0,87,0,
+CUST-01696,2025-07-21,Standard,Annual,349,1,1,14,0,
+CUST-01697,2024-04-09,Basic,Annual,199,5,0,64,0,
+CUST-01698,2025-02-13,Basic,Monthly,199,18,5,60,0,
+CUST-01699,2024-09-13,Standard,Annual,349,4,1,184,1,Too expensive
+CUST-01700,2025-07-05,Basic,Monthly,199,9,0,80,0,
+CUST-01701,2025-01-25,Basic,Monthly,199,7,1,101,1,Switched to a competitor
+CUST-01702,2024-05-30,Standard,Monthly,349,4,0,85,0,
+CUST-01703,2024-02-23,Basic,Annual,199,3,1,70,1,Poor support experience
+CUST-01704,2024-09-11,Basic,Monthly,199,5,0,89,1,Poor support experience
+CUST-01705,2025-06-28,Basic,Monthly,199,3,0,61,1,Missing features I need
+CUST-01706,2025-01-31,Standard,Monthly,349,32,1,76,0,
+CUST-01707,2024-09-17,Basic,Annual,199,26,1,75,0,
+CUST-01708,2025-02-24,Basic,Monthly,199,25,2,81,0,
+CUST-01709,2025-01-30,Standard,Monthly,349,15,2,71,1,Switched to a competitor
+CUST-01710,2024-03-31,Premium,Monthly,599,3,0,14,0,
+CUST-01711,2024-02-04,Standard,Annual,349,3,1,38,0,
+CUST-01712,2024-05-30,Basic,Monthly,199,15,0,69,1,Too expensive
+CUST-01713,2024-10-15,Basic,Monthly,199,12,0,166,1,Too hard to use
+CUST-01714,2024-07-02,Premium,Monthly,599,32,1,2,0,
+CUST-01715,2024-06-17,Basic,Monthly,199,5,1,30,0,
+CUST-01716,2025-06-29,Basic,Monthly,199,3,1,76,1,No longer needed
+CUST-01717,2025-06-30,Standard,Monthly,349,5,2,41,0,
+CUST-01718,2024-09-07,Basic,Monthly,199,6,0,156,1,Too expensive
+CUST-01719,2025-07-30,Basic,Monthly,199,1,0,65,0,
+CUST-01720,2024-02-18,Basic,Monthly,199,8,1,143,1,Switched to a competitor
+CUST-01721,2024-03-02,Standard,Annual,349,12,0,35,0,
+CUST-01722,2024-08-05,Standard,Monthly,349,12,0,75,1,Too expensive
+CUST-01723,2024-11-12,Standard,Monthly,349,2,0,43,1,Too expensive
+CUST-01724,2025-02-13,Standard,Monthly,349,36,1,46,0,
+CUST-01725,2025-05-27,Standard,Annual,349,2,1,37,0,
+CUST-01726,2025-07-08,Premium,Annual,599,10,0,1,0,
+CUST-01727,2025-05-10,Standard,Monthly,349,13,1,21,0,
+CUST-01728,2024-08-04,Basic,Monthly,199,12,5,102,1,Missing features I need
+CUST-01729,2024-05-01,Basic,Monthly,199,29,0,47,0,
+CUST-01730,2025-06-07,Standard,Annual,349,5,2,70,0,
+CUST-01731,2024-02-14,Basic,Monthly,199,36,1,2,0,
+CUST-01732,2025-08-16,Standard,Monthly,349,4,1,178,1,Too expensive
+CUST-01733,2024-12-29,Standard,Annual,349,4,5,72,0,
+CUST-01734,2025-06-18,Basic,Monthly,199,18,3,71,1,No longer needed
+CUST-01735,2025-02-10,Basic,Monthly,199,3,1,197,1,Too expensive
+CUST-01736,2024-06-07,Basic,Monthly,199,2,0,32,0,
+CUST-01737,2025-06-12,Basic,Annual,199,2,0,48,0,
+CUST-01738,2025-08-09,Standard,Annual,349,3,0,55,0,
+CUST-01739,2025-08-04,Standard,Monthly,349,8,0,138,1,Too hard to use
+CUST-01740,2025-04-03,Standard,Monthly,349,14,0,57,0,
+CUST-01741,2024-06-15,Standard,Annual,349,6,0,63,0,
+CUST-01742,2024-06-18,Standard,Monthly,349,9,0,11,0,
+CUST-01743,2024-11-17,Standard,Annual,349,1,1,70,1,Switched to a competitor
+CUST-01744,2025-04-15,Premium,Monthly,599,10,1,88,0,
+CUST-01745,2025-04-06,Basic,Annual,199,16,3,162,1,No longer needed
+CUST-01746,2024-04-27,Basic,Annual,199,10,3,57,0,
+CUST-01747,2024-07-19,Basic,Monthly,199,8,2,14,0,
+CUST-01748,2025-09-12,Basic,Monthly,199,10,0,55,0,
+CUST-01749,2024-06-18,Basic,Annual,199,3,0,64,0,
+CUST-01750,2024-04-08,Basic,Monthly,199,8,2,35,1,No longer needed
+CUST-01751,2024-02-05,Basic,Annual,199,2,5,176,1,Too hard to use
+CUST-01752,2024-05-19,Premium,Monthly,599,8,2,61,0,
+CUST-01753,2025-08-16,Basic,Monthly,199,4,8,68,1,Switched to a competitor
+CUST-01754,2025-02-28,Standard,Monthly,349,9,2,63,1,No longer needed
+CUST-01755,2024-05-21,Standard,Annual,349,2,1,63,0,
+CUST-01756,2025-07-27,Basic,Monthly,199,4,0,13,0,
+CUST-01757,2024-09-11,Standard,Monthly,349,4,3,79,0,
+CUST-01758,2025-05-12,Basic,Monthly,199,21,2,200,1,No longer needed
+CUST-01759,2024-06-09,Standard,Annual,349,4,1,7,0,
+CUST-01760,2024-05-10,Premium,Annual,599,2,2,115,1,Missing features I need
+CUST-01761,2025-03-07,Basic,Monthly,199,22,1,55,0,
+CUST-01762,2024-08-19,Premium,Monthly,599,36,1,61,0,
+CUST-01763,2025-06-26,Standard,Monthly,349,21,3,76,0,
+CUST-01764,2024-05-22,Standard,Monthly,349,35,2,14,0,
+CUST-01765,2024-11-27,Basic,Monthly,199,7,0,116,1,Too hard to use
+CUST-01766,2025-07-21,Standard,Monthly,349,6,0,210,1,Missing features I need
+CUST-01767,2025-07-13,Premium,Annual,599,1,1,136,1,Switched to a competitor
+CUST-01768,2025-09-23,Basic,Monthly,199,1,1,76,0,
+CUST-01769,2024-12-22,Standard,Monthly,349,7,5,36,0,
+CUST-01770,2025-03-31,Standard,Monthly,349,1,0,1,0,
+CUST-01771,2024-01-25,Basic,Annual,199,3,1,85,0,
+CUST-01772,2025-08-05,Standard,Monthly,349,4,3,51,0,
+CUST-01773,2024-07-24,Basic,Monthly,199,2,3,121,1,Poor support experience
+CUST-01774,2024-12-31,Basic,Annual,199,12,0,202,1,Too expensive
+CUST-01775,2024-06-28,Basic,Monthly,199,1,0,159,1,No longer needed
+CUST-01776,2025-07-27,Standard,Monthly,349,6,8,58,0,
+CUST-01777,2024-01-27,Standard,Annual,349,24,2,38,0,
+CUST-01778,2025-05-29,Basic,Monthly,199,26,0,79,0,
+CUST-01779,2024-12-27,Basic,Monthly,199,36,1,17,0,
+CUST-01780,2024-01-05,Basic,Monthly,199,3,3,4,0,
+CUST-01781,2024-12-19,Basic,Monthly,199,5,0,193,1,Missing features I need
+CUST-01782,2024-10-24,Basic,Monthly,199,23,1,62,0,
+CUST-01783,2024-06-20,Standard,Annual,349,8,1,7,0,
+CUST-01784,2024-03-03,Premium,Monthly,599,11,0,54,0,
+CUST-01785,2024-07-06,Basic,Annual,199,12,2,81,0,
+CUST-01786,2025-06-25,Basic,Annual,199,36,0,20,0,
+CUST-01787,2024-04-01,Standard,Monthly,349,8,0,207,1,Poor support experience
+CUST-01788,2024-01-18,Standard,Monthly,349,15,0,64,0,
+CUST-01789,2024-07-22,Basic,Monthly,199,17,0,106,1,No longer needed
+CUST-01790,2024-11-07,Standard,Annual,349,21,0,1,0,
+CUST-01791,2025-02-04,Standard,Monthly,349,1,1,73,0,
+CUST-01792,2025-09-04,Basic,Monthly,199,16,1,3,0,
+CUST-01793,2024-11-26,Standard,Monthly,349,3,0,85,0,
+CUST-01794,2025-09-29,Premium,Annual,599,25,1,13,0,
+CUST-01795,2025-01-14,Basic,Monthly,199,6,0,40,0,
+CUST-01796,2025-08-23,Basic,Annual,199,2,1,51,0,
+CUST-01797,2024-01-19,Standard,Monthly,349,2,1,48,0,
+CUST-01798,2024-09-14,Basic,Monthly,199,22,1,62,0,
+CUST-01799,2024-01-04,Premium,Annual,599,19,1,39,0,
+CUST-01800,2024-10-02,Standard,Monthly,349,6,2,21,0,
+CUST-01801,2024-10-06,Premium,Annual,599,1,1,58,0,
+CUST-01802,2024-11-21,Standard,Monthly,349,6,1,68,0,
+CUST-01803,2024-08-30,Standard,Annual,349,15,0,32,0,
+CUST-01804,2025-02-21,Basic,Annual,199,35,1,19,0,
+CUST-01805,2024-04-05,Basic,Monthly,199,36,0,76,0,
+CUST-01806,2025-08-02,Basic,Monthly,199,3,5,148,1,No longer needed
+CUST-01807,2024-01-02,Basic,Annual,199,36,2,56,0,
+CUST-01808,2025-04-07,Basic,Monthly,199,1,0,8,0,
+CUST-01809,2025-02-24,Basic,Annual,199,1,1,71,0,
+CUST-01810,2025-03-02,Standard,Monthly,349,10,1,6,0,
+CUST-01811,2024-03-16,Basic,Annual,199,6,0,79,0,
+CUST-01812,2024-11-04,Standard,Annual,349,2,0,15,0,
+CUST-01813,2025-04-04,Basic,Monthly,199,2,1,160,1,Too expensive
+CUST-01814,2024-01-08,Basic,Annual,199,2,1,35,0,
+CUST-01815,2025-03-12,Basic,Monthly,199,36,0,45,0,
+CUST-01816,2024-04-30,Basic,Monthly,199,5,0,22,0,
+CUST-01817,2025-08-28,Basic,Annual,199,10,3,15,0,
+CUST-01818,2025-09-21,Standard,Annual,349,11,2,42,0,
+CUST-01819,2025-06-06,Basic,Monthly,199,15,1,62,0,
+CUST-01820,2024-09-19,Basic,Monthly,199,4,0,86,0,
+CUST-01821,2025-09-16,Premium,Monthly,599,1,0,53,0,
+CUST-01822,2024-10-04,Standard,Monthly,349,3,0,32,0,
+CUST-01823,2024-10-08,Standard,Annual,349,12,0,88,0,
+CUST-01824,2024-05-16,Basic,Annual,199,12,3,174,1,No longer needed
+CUST-01825,2025-08-19,Standard,Monthly,349,1,5,185,1,Missing features I need
+CUST-01826,2024-01-26,Premium,Monthly,599,5,3,29,0,
+CUST-01827,2025-01-21,Premium,Annual,599,1,0,47,0,
+CUST-01828,2024-12-19,Premium,Monthly,599,12,1,38,0,
+CUST-01829,2024-08-25,Premium,Annual,599,6,0,30,0,
+CUST-01830,2024-07-19,Basic,Monthly,199,1,5,189,1,Switched to a competitor
+CUST-01831,2024-03-19,Premium,Monthly,599,5,0,156,1,Too hard to use
+CUST-01832,2024-02-14,Standard,Annual,349,11,1,191,1,Switched to a competitor
+CUST-01833,2024-04-23,Basic,Monthly,199,17,0,5,0,
+CUST-01834,2024-02-29,Standard,Annual,349,14,3,71,0,
+CUST-01835,2024-06-08,Basic,Annual,199,4,0,184,1,Too expensive
+CUST-01836,2024-05-22,Standard,Monthly,349,1,0,40,0,
+CUST-01837,2025-03-04,Premium,Monthly,599,5,0,43,0,
+CUST-01838,2024-07-09,Standard,Monthly,349,9,1,77,0,
+CUST-01839,2024-11-09,Basic,Monthly,199,20,0,202,1,Too expensive
+CUST-01840,2024-12-21,Basic,Annual,199,36,1,66,0,
+CUST-01841,2025-02-25,Premium,Monthly,599,36,1,51,0,
+CUST-01842,2025-03-17,Standard,Monthly,349,3,1,51,0,
+CUST-01843,2024-12-25,Standard,Monthly,349,11,0,57,0,
+CUST-01844,2024-12-17,Basic,Annual,199,7,5,73,0,
+CUST-01845,2025-02-27,Basic,Monthly,199,8,0,21,0,
+CUST-01846,2024-05-02,Standard,Monthly,349,29,0,62,0,
+CUST-01847,2024-10-03,Standard,Annual,349,9,2,31,0,
+CUST-01848,2024-03-07,Standard,Annual,349,3,5,87,0,
+CUST-01849,2025-05-17,Basic,Annual,199,12,0,32,1,No longer needed
+CUST-01850,2025-04-16,Standard,Monthly,349,5,0,90,0,
+CUST-01851,2024-10-30,Basic,Annual,199,3,1,17,0,
+CUST-01852,2025-04-25,Basic,Annual,199,2,1,125,1,Too expensive
+CUST-01853,2024-02-06,Standard,Annual,349,30,0,8,0,
+CUST-01854,2024-07-20,Standard,Monthly,349,19,0,81,0,
+CUST-01855,2024-06-20,Standard,Monthly,349,4,0,3,0,
+CUST-01856,2024-03-30,Standard,Monthly,349,4,2,17,0,
+CUST-01857,2025-07-15,Basic,Monthly,199,15,0,66,0,
+CUST-01858,2024-11-09,Basic,Monthly,199,5,3,68,1,Switched to a competitor
+CUST-01859,2024-08-11,Basic,Annual,199,5,0,76,1,Too expensive
+CUST-01860,2025-05-28,Premium,Monthly,599,15,2,20,0,
+CUST-01861,2024-05-21,Standard,Monthly,349,36,1,42,0,
+CUST-01862,2024-01-22,Basic,Annual,199,23,1,60,1,Too expensive
+CUST-01863,2025-03-28,Basic,Annual,199,3,3,16,0,
+CUST-01864,2025-07-08,Premium,Annual,599,13,0,39,0,
+CUST-01865,2025-03-06,Basic,Monthly,199,4,0,89,1,Switched to a competitor
+CUST-01866,2025-08-24,Basic,Monthly,199,4,0,150,1,Missing features I need
+CUST-01867,2025-06-17,Basic,Annual,199,2,1,37,0,
+CUST-01868,2024-03-31,Basic,Annual,199,22,2,16,0,
+CUST-01869,2024-05-31,Basic,Monthly,199,18,1,71,0,
+CUST-01870,2024-01-28,Basic,Monthly,199,16,1,45,0,
+CUST-01871,2024-01-12,Standard,Annual,349,4,2,86,0,
+CUST-01872,2025-09-27,Standard,Annual,349,6,2,34,0,
+CUST-01873,2024-07-10,Standard,Monthly,349,10,2,35,0,
+CUST-01874,2024-08-19,Standard,Monthly,349,3,0,203,1,Missing features I need
+CUST-01875,2024-06-19,Basic,Monthly,199,5,2,24,0,
+CUST-01876,2024-02-22,Basic,Monthly,199,14,1,81,1,No longer needed
+CUST-01877,2024-12-01,Standard,Monthly,349,11,1,11,0,
+CUST-01878,2024-08-16,Basic,Annual,199,10,1,6,0,
+CUST-01879,2024-09-30,Standard,Annual,349,9,0,83,0,
+CUST-01880,2024-05-08,Basic,Monthly,199,7,1,153,1,Poor support experience
+CUST-01881,2025-07-28,Basic,Annual,199,3,0,27,0,
+CUST-01882,2025-09-10,Basic,Monthly,199,15,2,36,0,
+CUST-01883,2024-01-28,Premium,Monthly,599,4,3,20,0,
+CUST-01884,2025-05-29,Standard,Monthly,349,1,3,105,1,Poor support experience
+CUST-01885,2024-02-02,Basic,Monthly,199,19,0,64,0,
+CUST-01886,2025-03-17,Standard,Annual,349,10,5,89,0,
+CUST-01887,2024-06-27,Premium,Monthly,599,35,8,24,0,
+CUST-01888,2025-02-03,Basic,Monthly,199,4,0,125,1,Too hard to use
+CUST-01889,2024-08-14,Basic,Annual,199,16,1,68,0,
+CUST-01890,2024-09-24,Standard,Monthly,349,4,0,45,0,
+CUST-01891,2024-07-02,Basic,Monthly,199,3,2,181,1,Too hard to use
+CUST-01892,2025-01-29,Standard,Monthly,349,7,1,1,0,
+CUST-01893,2025-03-02,Basic,Monthly,199,6,3,16,0,
+CUST-01894,2024-11-12,Standard,Monthly,349,5,2,165,1,Switched to a competitor
+CUST-01895,2024-07-23,Premium,Monthly,599,20,0,68,0,
+CUST-01896,2025-05-01,Basic,Annual,199,5,0,160,1,Switched to a competitor
+CUST-01897,2024-05-17,Basic,Monthly,199,19,1,60,0,
+CUST-01898,2024-08-06,Standard,Monthly,349,14,2,14,0,
+CUST-01899,2024-06-13,Premium,Annual,599,16,2,30,1,Poor support experience
+CUST-01900,2025-05-07,Basic,Annual,199,6,0,53,0,
+CUST-01901,2024-08-31,Standard,Annual,349,16,1,173,1,Too expensive
+CUST-01902,2024-07-21,Basic,Monthly,199,5,1,74,0,
+CUST-01903,2025-03-20,Standard,Monthly,349,8,0,86,0,
+CUST-01904,2025-08-26,Standard,Monthly,349,29,0,116,1,Poor support experience
+CUST-01905,2024-11-26,Standard,Annual,349,33,0,46,0,
+CUST-01906,2024-10-29,Premium,Monthly,599,3,3,115,1,Too hard to use
+CUST-01907,2024-08-22,Basic,Monthly,199,4,3,25,0,
+CUST-01908,2025-07-20,Standard,Monthly,349,12,1,25,0,
+CUST-01909,2024-06-20,Standard,Monthly,349,19,1,34,1,Poor support experience
+CUST-01910,2025-05-05,Basic,Annual,199,1,0,21,0,
+CUST-01911,2024-05-05,Basic,Monthly,199,34,0,11,0,
+CUST-01912,2024-03-04,Standard,Monthly,349,6,1,30,0,
+CUST-01913,2025-01-05,Basic,Monthly,199,12,2,204,1,Too expensive
+CUST-01914,2024-08-04,Standard,Monthly,349,4,5,37,0,
+CUST-01915,2025-07-11,Basic,Annual,199,2,0,190,1,Missing features I need
+CUST-01916,2025-05-30,Standard,Annual,349,9,1,62,0,
+CUST-01917,2025-09-17,Basic,Monthly,199,21,5,58,0,
+CUST-01918,2025-06-21,Basic,Annual,199,36,3,66,0,
+CUST-01919,2025-05-12,Basic,Monthly,199,8,3,82,0,
+CUST-01920,2025-01-15,Premium,Annual,599,2,2,145,1,Too expensive
+CUST-01921,2025-03-16,Premium,Monthly,599,15,1,57,0,
+CUST-01922,2024-06-14,Basic,Monthly,199,19,2,43,0,
+CUST-01923,2024-01-12,Basic,Monthly,199,3,0,151,1,Missing features I need
+CUST-01924,2025-06-03,Basic,Monthly,199,12,2,75,0,
+CUST-01925,2025-01-24,Premium,Monthly,599,15,2,50,0,
+CUST-01926,2025-02-05,Basic,Annual,199,5,0,49,0,
+CUST-01927,2024-08-24,Standard,Monthly,349,22,1,4,0,
+CUST-01928,2024-05-02,Premium,Monthly,599,11,3,30,0,
+CUST-01929,2024-11-14,Standard,Monthly,349,6,3,28,0,
+CUST-01930,2024-01-25,Standard,Annual,349,11,0,85,1,Missing features I need
+CUST-01931,2025-02-10,Standard,Monthly,349,9,2,45,0,
+CUST-01932,2024-11-16,Premium,Monthly,599,22,0,61,0,
+CUST-01933,2024-08-24,Standard,Monthly,349,1,3,40,0,
+CUST-01934,2025-01-01,Standard,Monthly,349,11,0,89,0,
+CUST-01935,2025-01-24,Basic,Annual,199,3,0,41,0,
+CUST-01936,2024-07-16,Premium,Monthly,599,11,1,30,0,
+CUST-01937,2025-01-19,Basic,Monthly,199,16,0,156,1,Too hard to use
+CUST-01938,2025-07-18,Basic,Annual,199,13,3,37,0,
+CUST-01939,2025-04-28,Standard,Monthly,349,2,3,127,1,Missing features I need
+CUST-01940,2025-05-21,Standard,Annual,349,2,2,20,0,
+CUST-01941,2025-09-30,Basic,Monthly,199,9,3,23,0,
+CUST-01942,2025-08-07,Standard,Monthly,349,9,3,20,0,
+CUST-01943,2024-09-09,Standard,Monthly,349,9,0,209,1,Missing features I need
+CUST-01944,2024-01-11,Standard,Monthly,349,9,2,3,0,
+CUST-01945,2025-08-21,Standard,Monthly,349,3,3,21,0,
+CUST-01946,2025-04-10,Basic,Annual,199,7,1,92,1,Too expensive
+CUST-01947,2024-03-27,Basic,Monthly,199,26,0,25,0,
+CUST-01948,2024-02-28,Premium,Monthly,599,3,1,37,0,
+CUST-01949,2025-02-23,Premium,Monthly,599,3,1,49,0,
+CUST-01950,2025-03-22,Basic,Annual,199,9,0,30,0,
+CUST-01951,2024-08-09,Basic,Monthly,199,2,8,143,1,No longer needed
+CUST-01952,2025-06-18,Standard,Annual,349,36,0,18,0,
+CUST-01953,2024-05-16,Basic,Monthly,199,8,0,16,0,
+CUST-01954,2024-04-23,Standard,Annual,349,3,3,157,1,Switched to a competitor
+CUST-01955,2024-10-09,Basic,Monthly,199,6,2,21,0,
+CUST-01956,2024-04-06,Standard,Annual,349,8,0,33,0,
+CUST-01957,2024-01-23,Basic,Annual,199,3,0,86,0,
+CUST-01958,2024-11-19,Premium,Monthly,599,10,1,26,0,
+CUST-01959,2025-08-13,Premium,Monthly,599,18,0,64,1,Too expensive
+CUST-01960,2025-05-17,Basic,Annual,199,18,5,59,0,
+CUST-01961,2024-10-17,Basic,Annual,199,8,1,180,1,Missing features I need
+CUST-01962,2024-08-30,Standard,Monthly,349,1,1,14,0,
+CUST-01963,2024-06-19,Standard,Annual,349,7,1,76,1,Too hard to use
+CUST-01964,2025-07-14,Standard,Monthly,349,5,5,183,1,Switched to a competitor
+CUST-01965,2025-03-07,Premium,Monthly,599,6,1,41,0,
+CUST-01966,2024-07-24,Premium,Monthly,599,19,2,42,0,
+CUST-01967,2025-08-25,Premium,Annual,599,6,1,76,0,
+CUST-01968,2024-01-06,Standard,Monthly,349,10,2,38,0,
+CUST-01969,2025-09-21,Standard,Monthly,349,2,1,11,0,
+CUST-01970,2024-10-11,Basic,Monthly,199,8,0,104,1,Missing features I need
+CUST-01971,2025-03-18,Standard,Monthly,349,2,1,165,1,Too hard to use
+CUST-01972,2024-07-23,Basic,Monthly,199,16,3,49,0,
+CUST-01973,2025-06-01,Standard,Annual,349,7,1,19,0,
+CUST-01974,2024-07-05,Standard,Annual,349,15,0,78,1,Switched to a competitor
+CUST-01975,2024-06-24,Basic,Monthly,199,6,2,6,0,
+CUST-01976,2025-08-07,Standard,Annual,349,8,1,50,0,
+CUST-01977,2025-02-24,Basic,Annual,199,4,1,19,0,
+CUST-01978,2024-12-22,Basic,Annual,199,18,3,66,0,
+CUST-01979,2025-09-05,Basic,Annual,199,16,0,110,1,Poor support experience
+CUST-01980,2024-07-19,Basic,Annual,199,3,1,168,1,Switched to a competitor
+CUST-01981,2024-07-13,Premium,Annual,599,1,0,68,1,No longer needed
+CUST-01982,2024-10-19,Premium,Annual,599,24,2,57,0,
+CUST-01983,2024-03-03,Basic,Annual,199,5,1,12,0,
+CUST-01984,2025-09-25,Standard,Monthly,349,4,1,183,1,Poor support experience
+CUST-01985,2024-10-15,Standard,Annual,349,1,5,51,0,
+CUST-01986,2024-06-02,Basic,Annual,199,18,0,65,0,
+CUST-01987,2024-03-30,Basic,Monthly,199,2,0,119,1,Too expensive
+CUST-01988,2025-02-27,Basic,Monthly,199,19,1,3,0,
+CUST-01989,2024-08-11,Standard,Monthly,349,1,1,117,1,No longer needed
+CUST-01990,2025-04-30,Basic,Annual,199,5,0,90,0,
+CUST-01991,2024-10-17,Premium,Monthly,599,1,8,58,0,
+CUST-01992,2025-07-11,Basic,Annual,199,36,0,11,0,
+CUST-01993,2024-11-09,Standard,Monthly,349,7,0,172,1,Switched to a competitor
+CUST-01994,2024-04-01,Basic,Annual,199,6,2,31,0,
+CUST-01995,2024-06-22,Standard,Monthly,349,7,0,176,1,Too expensive
+CUST-01996,2024-09-22,Premium,Annual,599,36,0,69,0,
+CUST-01997,2025-06-25,Basic,Monthly,199,20,0,38,0,
+CUST-01998,2024-01-26,Basic,Monthly,199,11,3,22,0,
+CUST-01999,2025-06-22,Premium,Annual,599,11,0,19,0,
+CUST-02000,2024-05-18,Standard,Monthly,349,25,0,57,0,
+CUST-02001,2024-04-02,Standard,Monthly,349,1,0,113,1,Too expensive
+CUST-02002,2025-02-01,Basic,Annual,199,16,8,59,0,
+CUST-02003,2025-08-29,Basic,Monthly,199,4,0,75,0,
+CUST-02004,2025-08-04,Standard,Monthly,349,5,5,89,0,
+CUST-02005,2024-08-14,Basic,Monthly,199,6,0,156,1,Poor support experience
+CUST-02006,2025-01-18,Basic,Annual,199,15,2,87,0,
+CUST-02007,2024-03-25,Basic,Monthly,199,1,3,119,1,Too expensive
+CUST-02008,2025-09-19,Standard,Annual,349,22,0,20,0,
+CUST-02009,2025-04-25,Basic,Annual,199,7,5,34,0,
+CUST-02010,2025-03-11,Basic,Monthly,199,4,0,191,1,No longer needed
+CUST-02011,2024-05-17,Basic,Annual,199,11,3,84,0,
+CUST-02012,2025-03-10,Standard,Monthly,349,1,0,2,0,
+CUST-02013,2024-07-03,Basic,Monthly,199,6,1,87,0,
+CUST-02014,2025-02-12,Standard,Monthly,349,1,0,69,0,
+CUST-02015,2024-07-06,Premium,Annual,599,15,1,41,0,
+CUST-02016,2024-12-07,Standard,Annual,349,10,1,3,0,
+CUST-02017,2024-01-02,Standard,Annual,349,36,0,171,1,No longer needed
+CUST-02018,2024-02-04,Basic,Annual,199,2,5,40,0,
+CUST-02019,2025-03-10,Premium,Monthly,599,1,2,48,0,
+CUST-02020,2024-07-10,Standard,Monthly,349,1,0,170,1,Too hard to use
+CUST-02021,2024-11-09,Premium,Annual,599,1,5,82,0,
+CUST-02022,2024-03-12,Basic,Annual,199,4,0,84,1,Poor support experience
+CUST-02023,2024-04-07,Basic,Annual,199,13,0,56,0,
+CUST-02024,2025-08-19,Basic,Monthly,199,24,2,146,1,No longer needed
+CUST-02025,2024-02-21,Standard,Monthly,349,36,3,85,0,
+CUST-02026,2025-05-02,Premium,Monthly,599,4,1,48,0,
+CUST-02027,2025-02-03,Basic,Monthly,199,4,0,112,1,Poor support experience
+CUST-02028,2024-05-17,Basic,Monthly,199,32,1,60,0,
+CUST-02029,2024-06-11,Basic,Annual,199,15,0,59,0,
+CUST-02030,2024-05-15,Premium,Annual,599,25,2,31,0,
+CUST-02031,2025-01-16,Basic,Monthly,199,5,1,93,1,Too expensive
+CUST-02032,2025-08-12,Standard,Monthly,349,9,0,26,0,
+CUST-02033,2024-02-23,Premium,Annual,599,19,5,64,0,
+CUST-02034,2024-02-12,Basic,Annual,199,5,2,56,0,
+CUST-02035,2025-05-01,Standard,Monthly,349,11,1,55,1,Too expensive
+CUST-02036,2025-08-01,Standard,Annual,349,1,0,57,0,
+CUST-02037,2024-07-22,Basic,Annual,199,1,0,30,0,
+CUST-02038,2024-03-30,Basic,Monthly,199,5,1,3,0,
+CUST-02039,2024-04-14,Standard,Monthly,349,5,1,87,0,
+CUST-02040,2024-12-05,Standard,Annual,349,3,1,56,0,
+CUST-02041,2024-11-29,Basic,Monthly,199,7,0,54,1,Missing features I need
+CUST-02042,2025-05-22,Basic,Monthly,199,15,1,76,0,
+CUST-02043,2024-01-05,Standard,Monthly,349,2,1,26,0,
+CUST-02044,2025-01-07,Premium,Monthly,599,4,0,152,1,Too expensive
+CUST-02045,2024-10-21,Basic,Monthly,199,18,0,49,0,
+CUST-02046,2025-06-29,Standard,Monthly,349,4,0,88,0,
+CUST-02047,2024-06-03,Basic,Monthly,199,14,0,66,0,
+CUST-02048,2024-11-21,Basic,Monthly,199,15,0,188,1,Too hard to use
+CUST-02049,2025-01-19,Basic,Monthly,199,21,0,148,1,Too expensive
+CUST-02050,2024-04-23,Basic,Monthly,199,4,0,107,1,Too expensive
+CUST-02051,2024-10-17,Basic,Annual,199,4,0,60,0,
+CUST-02052,2025-02-25,Basic,Annual,199,6,1,52,0,
+CUST-02053,2024-07-06,Basic,Annual,199,7,2,58,0,
+CUST-02054,2024-03-07,Standard,Monthly,349,6,5,36,1,Too expensive
+CUST-02055,2025-05-18,Basic,Monthly,199,6,2,62,0,
+CUST-02056,2024-01-24,Basic,Annual,199,8,1,31,0,
+CUST-02057,2025-07-27,Premium,Annual,599,5,0,1,0,
+CUST-02058,2025-05-20,Standard,Annual,349,6,3,67,1,Missing features I need
+CUST-02059,2024-10-09,Basic,Annual,199,11,1,88,1,No longer needed
+CUST-02060,2024-07-04,Premium,Monthly,599,18,5,39,1,Switched to a competitor
+CUST-02061,2024-09-15,Standard,Monthly,349,12,0,93,1,Too hard to use
+CUST-02062,2024-01-04,Standard,Monthly,349,7,0,45,0,
+CUST-02063,2025-08-02,Basic,Annual,199,6,0,18,0,
+CUST-02064,2024-02-17,Standard,Monthly,349,3,0,11,0,
+CUST-02065,2024-02-17,Basic,Monthly,199,13,3,87,0,
+CUST-02066,2025-04-06,Standard,Monthly,349,5,0,30,0,
+CUST-02067,2025-09-06,Basic,Annual,199,16,2,77,0,
+CUST-02068,2024-12-30,Basic,Annual,199,8,0,22,0,
+CUST-02069,2025-03-01,Basic,Monthly,199,1,0,119,1,Missing features I need
+CUST-02070,2024-04-11,Basic,Monthly,199,6,0,143,1,Missing features I need
+CUST-02071,2024-07-02,Premium,Monthly,599,16,5,48,0,
+CUST-02072,2025-07-03,Basic,Annual,199,12,1,12,0,
+CUST-02073,2024-06-09,Basic,Monthly,199,19,1,73,0,
+CUST-02074,2025-02-24,Standard,Monthly,349,10,0,164,1,Switched to a competitor
+CUST-02075,2024-04-09,Standard,Annual,349,16,0,39,1,Poor support experience
+CUST-02076,2024-10-28,Basic,Annual,199,2,3,138,1,Missing features I need
+CUST-02077,2024-07-10,Standard,Annual,349,6,1,25,0,
+CUST-02078,2024-03-26,Basic,Monthly,199,4,0,153,1,Missing features I need
+CUST-02079,2024-10-13,Standard,Annual,349,4,3,18,0,
+CUST-02080,2024-08-16,Standard,Monthly,349,3,1,115,1,Too hard to use
+CUST-02081,2024-01-11,Premium,Monthly,599,11,1,52,0,
+CUST-02082,2024-11-29,Premium,Annual,599,2,3,1,0,
+CUST-02083,2024-09-17,Standard,Monthly,349,17,5,12,0,
+CUST-02084,2025-04-20,Standard,Annual,349,7,1,54,0,
+CUST-02085,2025-03-04,Premium,Annual,599,11,0,53,0,
+CUST-02086,2024-02-04,Standard,Annual,349,12,1,181,1,Poor support experience
+CUST-02087,2025-01-20,Basic,Annual,199,1,0,77,0,
+CUST-02088,2024-11-13,Basic,Monthly,199,8,1,51,0,
+CUST-02089,2024-06-13,Basic,Monthly,199,22,5,21,0,
+CUST-02090,2025-04-10,Standard,Monthly,349,15,2,80,1,Missing features I need
+CUST-02091,2025-04-06,Basic,Monthly,199,7,8,76,1,No longer needed
+CUST-02092,2024-10-09,Basic,Monthly,199,1,8,149,1,Switched to a competitor
+CUST-02093,2024-06-04,Basic,Monthly,199,10,2,89,1,Poor support experience
+CUST-02094,2024-04-08,Premium,Annual,599,12,2,59,0,
+CUST-02095,2024-05-04,Basic,Annual,199,5,2,58,0,
+CUST-02096,2025-05-16,Standard,Monthly,349,2,2,43,1,Missing features I need
+CUST-02097,2024-06-02,Standard,Monthly,349,7,0,146,1,No longer needed
+CUST-02098,2024-09-14,Standard,Monthly,349,5,1,197,1,Switched to a competitor
+CUST-02099,2025-06-10,Premium,Monthly,599,4,0,89,0,
+CUST-02100,2025-07-26,Standard,Annual,349,2,0,185,1,Too hard to use
+CUST-02101,2024-06-23,Standard,Monthly,349,9,1,52,0,
+CUST-02102,2024-08-01,Basic,Annual,199,22,3,52,1,Too expensive
+CUST-02103,2024-08-12,Basic,Monthly,199,13,5,20,0,
+CUST-02104,2025-01-06,Premium,Annual,599,4,3,4,0,
+CUST-02105,2024-12-30,Basic,Monthly,199,6,1,43,0,
+CUST-02106,2025-02-23,Standard,Monthly,349,15,1,82,0,
+CUST-02107,2024-10-14,Basic,Monthly,199,1,0,127,1,Too expensive
+CUST-02108,2024-02-29,Standard,Monthly,349,14,0,29,0,
+CUST-02109,2024-05-04,Standard,Monthly,349,18,5,28,0,
+CUST-02110,2024-10-22,Basic,Annual,199,5,1,80,1,Too expensive
+CUST-02111,2024-12-05,Standard,Monthly,349,8,0,11,0,
+CUST-02112,2025-09-26,Basic,Monthly,199,14,3,89,0,
+CUST-02113,2025-01-07,Standard,Annual,349,36,1,59,0,
+CUST-02114,2025-06-24,Basic,Annual,199,6,3,39,1,Poor support experience
+CUST-02115,2025-03-18,Basic,Monthly,199,21,2,84,1,Too expensive
+CUST-02116,2024-03-12,Basic,Annual,199,29,8,59,0,
+CUST-02117,2025-08-11,Standard,Annual,349,2,1,79,0,
+CUST-02118,2024-04-22,Premium,Monthly,599,5,0,71,0,
+CUST-02119,2024-07-05,Standard,Monthly,349,2,5,28,0,
+CUST-02120,2024-05-13,Standard,Annual,349,8,0,14,0,
+CUST-02121,2024-11-11,Basic,Annual,199,4,0,87,0,
+CUST-02122,2025-07-01,Standard,Monthly,349,19,0,73,0,
+CUST-02123,2025-02-21,Basic,Monthly,199,27,2,92,1,Too expensive
+CUST-02124,2024-06-27,Basic,Monthly,199,15,0,33,0,
+CUST-02125,2025-08-28,Basic,Annual,199,2,0,20,0,
+CUST-02126,2025-03-04,Standard,Monthly,349,14,0,1,0,
+CUST-02127,2024-01-16,Standard,Annual,349,3,0,83,0,
+CUST-02128,2024-10-22,Standard,Monthly,349,34,0,39,0,
+CUST-02129,2024-07-19,Basic,Monthly,199,9,0,90,0,
+CUST-02130,2024-11-09,Standard,Monthly,349,8,0,53,0,
+CUST-02131,2025-02-10,Premium,Annual,599,1,0,83,0,
+CUST-02132,2025-03-02,Basic,Monthly,199,1,0,194,1,Missing features I need
+CUST-02133,2025-02-19,Standard,Monthly,349,7,3,134,1,Too hard to use
+CUST-02134,2024-10-21,Premium,Monthly,599,1,3,6,0,
+CUST-02135,2024-11-23,Basic,Monthly,199,5,5,35,0,
+CUST-02136,2025-01-02,Basic,Monthly,199,10,3,205,1,Too expensive
+CUST-02137,2025-09-08,Standard,Monthly,349,15,5,37,0,
+CUST-02138,2025-07-29,Premium,Monthly,599,12,1,121,1,No longer needed
+CUST-02139,2025-08-14,Basic,Monthly,199,8,0,201,1,Too hard to use
+CUST-02140,2024-10-28,Standard,Monthly,349,7,3,45,0,
+CUST-02141,2024-07-01,Basic,Monthly,199,4,1,61,0,
+CUST-02142,2024-06-10,Standard,Monthly,349,1,1,38,1,Switched to a competitor
+CUST-02143,2025-06-13,Standard,Annual,349,10,0,42,1,Missing features I need
+CUST-02144,2024-07-17,Standard,Annual,349,4,2,67,1,No longer needed
+CUST-02145,2025-02-06,Basic,Annual,199,4,2,42,0,
+CUST-02146,2025-02-04,Basic,Annual,199,1,5,24,0,
+CUST-02147,2024-06-11,Basic,Monthly,199,1,0,42,1,Missing features I need
+CUST-02148,2024-05-16,Basic,Monthly,199,12,2,24,0,
+CUST-02149,2024-09-30,Basic,Annual,199,10,1,96,1,Too expensive
+CUST-02150,2024-12-20,Basic,Monthly,199,6,0,149,1,Switched to a competitor
+CUST-02151,2024-01-19,Basic,Monthly,199,23,0,35,0,
+CUST-02152,2025-01-22,Standard,Monthly,349,1,8,35,0,
+CUST-02153,2024-02-19,Premium,Annual,599,5,1,45,0,
+CUST-02154,2024-07-26,Premium,Monthly,599,1,0,78,0,
+CUST-02155,2025-01-03,Standard,Annual,349,19,5,49,0,
+CUST-02156,2025-08-19,Basic,Annual,199,15,0,23,0,
+CUST-02157,2024-02-26,Standard,Annual,349,21,3,44,0,
+CUST-02158,2024-10-31,Basic,Monthly,199,30,0,89,0,
+CUST-02159,2025-04-27,Standard,Monthly,349,1,2,141,1,Poor support experience
+CUST-02160,2025-06-23,Basic,Monthly,199,12,0,66,0,
+CUST-02161,2024-01-07,Basic,Annual,199,2,0,6,0,
+CUST-02162,2024-02-09,Premium,Annual,599,1,1,31,0,
+CUST-02163,2024-02-03,Standard,Annual,349,10,0,179,1,Switched to a competitor
+CUST-02164,2024-12-01,Standard,Annual,349,31,0,14,0,
+CUST-02165,2024-02-26,Basic,Monthly,199,6,8,50,1,No longer needed
+CUST-02166,2025-06-21,Basic,Annual,199,19,0,86,0,
+CUST-02167,2024-06-18,Basic,Monthly,199,6,0,158,1,Too hard to use
+CUST-02168,2024-05-23,Standard,Annual,349,1,1,90,1,No longer needed
+CUST-02169,2024-01-27,Premium,Annual,599,36,3,68,0,
+CUST-02170,2024-12-08,Basic,Annual,199,12,1,29,0,
+CUST-02171,2025-01-28,Basic,Annual,199,2,2,41,0,
+CUST-02172,2025-04-14,Basic,Annual,199,19,1,61,0,
+CUST-02173,2024-05-22,Premium,Annual,599,4,0,71,0,
+CUST-02174,2025-02-03,Standard,Monthly,349,4,5,12,0,
+CUST-02175,2024-09-27,Basic,Monthly,199,1,2,143,1,Too hard to use
+CUST-02176,2024-08-05,Basic,Monthly,199,12,0,51,0,
+CUST-02177,2025-08-22,Standard,Annual,349,6,5,74,0,
+CUST-02178,2024-03-25,Basic,Annual,199,8,2,92,1,Missing features I need
+CUST-02179,2024-12-18,Basic,Annual,199,8,5,68,0,
+CUST-02180,2024-06-13,Standard,Monthly,349,4,1,59,0,
+CUST-02181,2025-07-01,Standard,Monthly,349,19,5,36,0,
+CUST-02182,2024-11-18,Basic,Monthly,199,8,2,167,1,No longer needed
+CUST-02183,2024-12-29,Standard,Annual,349,36,3,69,0,
+CUST-02184,2025-07-25,Basic,Monthly,199,12,3,30,0,
+CUST-02185,2025-01-17,Basic,Monthly,199,19,2,147,1,Too expensive
+CUST-02186,2025-05-18,Basic,Annual,199,5,3,51,0,
+CUST-02187,2025-07-10,Premium,Annual,599,18,3,41,0,
+CUST-02188,2024-03-30,Basic,Annual,199,29,0,60,0,
+CUST-02189,2024-04-22,Basic,Annual,199,8,1,7,0,
+CUST-02190,2025-07-20,Premium,Monthly,599,3,2,75,0,
+CUST-02191,2025-01-22,Standard,Monthly,349,5,2,204,1,Missing features I need
+CUST-02192,2024-01-07,Standard,Annual,349,11,2,68,0,
+CUST-02193,2025-05-03,Basic,Monthly,199,22,2,41,0,
+CUST-02194,2024-12-26,Premium,Annual,599,9,1,37,0,
+CUST-02195,2025-08-12,Basic,Monthly,199,5,1,100,1,Poor support experience
+CUST-02196,2024-12-21,Standard,Monthly,349,2,0,207,1,No longer needed
+CUST-02197,2025-04-26,Standard,Monthly,349,4,0,7,0,
+CUST-02198,2024-12-23,Standard,Monthly,349,36,1,25,0,
+CUST-02199,2024-09-12,Premium,Annual,599,24,2,58,0,
+CUST-02200,2024-10-07,Basic,Annual,199,18,2,61,0,
+CUST-02201,2024-03-18,Basic,Monthly,199,8,1,32,0,
+CUST-02202,2024-08-18,Premium,Annual,599,10,1,71,0,
+CUST-02203,2024-12-06,Standard,Monthly,349,11,1,204,1,Switched to a competitor
+CUST-02204,2025-09-28,Standard,Annual,349,36,2,13,0,
+CUST-02205,2024-03-15,Premium,Monthly,599,36,0,84,0,
+CUST-02206,2025-02-04,Standard,Monthly,349,9,2,102,1,Too hard to use
+CUST-02207,2024-10-29,Premium,Annual,599,11,2,84,0,
+CUST-02208,2024-04-25,Premium,Monthly,599,11,0,73,0,
+CUST-02209,2025-07-25,Standard,Annual,349,19,2,68,0,
+CUST-02210,2025-09-06,Basic,Monthly,199,2,0,106,1,Too hard to use
+CUST-02211,2025-08-01,Standard,Monthly,349,1,2,53,0,
+CUST-02212,2025-04-11,Premium,Monthly,599,3,2,80,1,No longer needed
+CUST-02213,2024-12-22,Premium,Monthly,599,14,2,30,0,
+CUST-02214,2025-03-15,Basic,Monthly,199,1,1,19,0,
+CUST-02215,2025-05-24,Basic,Monthly,199,6,0,24,0,
+CUST-02216,2025-07-27,Premium,Annual,599,8,0,119,1,Switched to a competitor
+CUST-02217,2025-09-08,Standard,Monthly,349,6,1,71,0,
+CUST-02218,2024-07-27,Premium,Monthly,599,5,0,21,0,
+CUST-02219,2025-03-11,Standard,Annual,349,3,0,40,0,
+CUST-02220,2025-02-14,Basic,Annual,199,13,1,209,1,Too hard to use
+CUST-02221,2024-03-27,Standard,Monthly,349,4,0,120,1,Missing features I need
+CUST-02222,2024-03-16,Standard,Monthly,349,20,0,63,0,
+CUST-02223,2024-09-30,Basic,Annual,199,12,0,9,0,
+CUST-02224,2025-06-03,Standard,Monthly,349,4,2,49,0,
+CUST-02225,2024-12-28,Standard,Monthly,349,11,1,86,0,
+CUST-02226,2025-04-28,Standard,Monthly,349,8,0,91,1,Poor support experience
+CUST-02227,2025-04-15,Basic,Monthly,199,17,0,27,0,
+CUST-02228,2024-05-10,Basic,Monthly,199,6,3,90,0,
+CUST-02229,2025-06-23,Standard,Monthly,349,2,1,47,0,
+CUST-02230,2024-08-26,Standard,Monthly,349,4,3,47,0,
+CUST-02231,2024-07-21,Premium,Annual,599,3,1,62,1,Poor support experience
+CUST-02232,2024-12-02,Premium,Monthly,599,14,2,36,0,
+CUST-02233,2025-02-17,Premium,Annual,599,3,1,54,0,
+CUST-02234,2025-04-25,Basic,Monthly,199,3,2,19,0,
+CUST-02235,2025-02-10,Premium,Monthly,599,6,3,71,0,
+CUST-02236,2024-10-24,Basic,Annual,199,7,2,175,1,Too expensive
+CUST-02237,2025-03-31,Basic,Monthly,199,14,0,28,0,
+CUST-02238,2025-09-01,Basic,Annual,199,25,5,82,0,
+CUST-02239,2024-06-05,Basic,Annual,199,9,3,69,0,
+CUST-02240,2025-06-30,Standard,Monthly,349,9,2,52,0,
+CUST-02241,2025-05-27,Basic,Annual,199,6,1,119,1,Too expensive
+CUST-02242,2024-01-17,Basic,Monthly,199,3,1,78,1,No longer needed
+CUST-02243,2024-11-21,Basic,Monthly,199,18,2,47,0,
+CUST-02244,2024-12-09,Premium,Annual,599,10,3,71,0,
+CUST-02245,2024-04-04,Premium,Annual,599,1,0,49,0,
+CUST-02246,2024-05-22,Standard,Monthly,349,2,5,21,0,
+CUST-02247,2024-09-09,Standard,Monthly,349,6,0,135,1,Switched to a competitor
+CUST-02248,2024-12-01,Premium,Monthly,599,6,2,40,0,
+CUST-02249,2024-01-17,Basic,Annual,199,30,1,3,0,
+CUST-02250,2024-04-03,Basic,Monthly,199,11,1,30,0,
+CUST-02251,2024-02-14,Standard,Annual,349,10,0,77,0,
+CUST-02252,2025-03-14,Basic,Monthly,199,7,1,6,0,
+CUST-02253,2025-08-02,Standard,Monthly,349,15,0,34,0,
+CUST-02254,2025-01-01,Basic,Monthly,199,9,0,63,0,
+CUST-02255,2024-03-19,Basic,Monthly,199,2,3,97,1,Missing features I need
+CUST-02256,2025-09-27,Standard,Annual,349,13,5,42,0,
+CUST-02257,2024-04-23,Standard,Monthly,349,7,1,87,0,
+CUST-02258,2024-01-26,Basic,Annual,199,1,2,145,1,Switched to a competitor
+CUST-02259,2025-06-14,Basic,Monthly,199,8,0,172,1,Too expensive
+CUST-02260,2024-03-28,Premium,Monthly,599,5,1,1,0,
+CUST-02261,2024-03-24,Basic,Annual,199,8,0,62,0,
+CUST-02262,2024-04-30,Premium,Annual,599,15,2,46,0,
+CUST-02263,2024-06-25,Basic,Monthly,199,6,1,16,0,
+CUST-02264,2024-12-26,Basic,Annual,199,28,1,66,0,
+CUST-02265,2025-06-01,Premium,Monthly,599,3,1,42,0,
+CUST-02266,2025-09-24,Basic,Annual,199,10,0,77,0,
+CUST-02267,2025-07-08,Basic,Monthly,199,18,1,87,0,
+CUST-02268,2024-01-03,Premium,Monthly,599,5,2,204,1,Too hard to use
+CUST-02269,2024-11-25,Basic,Monthly,199,14,3,89,0,
+CUST-02270,2024-02-25,Basic,Monthly,199,10,0,70,0,
+CUST-02271,2025-08-25,Basic,Annual,199,3,3,82,0,
+CUST-02272,2025-05-07,Premium,Annual,599,3,0,13,0,
+CUST-02273,2025-02-23,Basic,Monthly,199,4,3,89,1,No longer needed
+CUST-02274,2024-02-26,Standard,Monthly,349,5,1,18,0,
+CUST-02275,2025-01-26,Basic,Annual,199,1,1,167,1,Poor support experience
+CUST-02276,2024-10-21,Basic,Annual,199,9,0,88,0,
+CUST-02277,2024-07-30,Standard,Annual,349,21,0,55,0,
+CUST-02278,2024-07-04,Standard,Annual,349,21,1,84,0,
+CUST-02279,2024-11-10,Standard,Monthly,349,21,1,64,0,
+CUST-02280,2024-08-11,Basic,Monthly,199,1,0,98,1,Too hard to use
+CUST-02281,2025-09-20,Premium,Monthly,599,19,3,10,0,
+CUST-02282,2024-01-31,Premium,Monthly,599,5,5,61,0,
+CUST-02283,2024-08-18,Premium,Monthly,599,3,0,85,0,
+CUST-02284,2024-06-21,Basic,Monthly,199,1,1,170,1,Switched to a competitor
+CUST-02285,2024-05-14,Basic,Annual,199,16,0,75,0,
+CUST-02286,2024-09-30,Standard,Monthly,349,3,1,137,1,Too expensive
+CUST-02287,2024-07-24,Standard,Monthly,349,9,2,41,0,
+CUST-02288,2025-04-05,Standard,Annual,349,10,0,149,1,Too expensive
+CUST-02289,2024-08-14,Premium,Monthly,599,2,2,11,0,
+CUST-02290,2024-02-26,Basic,Monthly,199,7,8,172,1,Missing features I need
+CUST-02291,2025-01-06,Basic,Annual,199,14,1,161,1,Switched to a competitor
+CUST-02292,2025-05-30,Standard,Monthly,349,2,1,21,0,
+CUST-02293,2025-09-10,Basic,Monthly,199,6,0,67,0,
+CUST-02294,2024-04-16,Basic,Monthly,199,1,0,74,1,Too expensive
+CUST-02295,2024-06-30,Standard,Monthly,349,4,2,10,0,
+CUST-02296,2024-01-05,Standard,Annual,349,6,5,60,0,
+CUST-02297,2025-01-01,Basic,Monthly,199,2,0,107,1,No longer needed
+CUST-02298,2024-04-22,Basic,Monthly,199,7,0,45,0,
+CUST-02299,2024-11-04,Standard,Annual,349,1,0,22,0,
+CUST-02300,2025-07-22,Premium,Monthly,599,2,1,58,1,Too expensive
+CUST-02301,2024-02-09,Basic,Annual,199,19,0,3,0,
+CUST-02302,2025-09-21,Premium,Monthly,599,4,0,13,0,
+CUST-02303,2024-01-07,Standard,Annual,349,16,1,27,0,
+CUST-02304,2024-09-30,Basic,Annual,199,4,0,12,0,
+CUST-02305,2025-07-17,Premium,Monthly,599,7,2,2,0,
+CUST-02306,2024-02-23,Premium,Monthly,599,12,0,47,0,
+CUST-02307,2024-12-15,Basic,Annual,199,4,1,56,1,Too expensive
+CUST-02308,2025-06-29,Standard,Monthly,349,17,2,79,0,
+CUST-02309,2025-09-02,Basic,Monthly,199,2,2,129,1,Switched to a competitor
+CUST-02310,2024-10-27,Standard,Monthly,349,13,5,155,1,No longer needed
+CUST-02311,2025-07-11,Standard,Monthly,349,5,3,180,1,Switched to a competitor
+CUST-02312,2025-05-14,Basic,Annual,199,14,1,16,0,
+CUST-02313,2024-02-24,Standard,Monthly,349,6,2,62,0,
+CUST-02314,2024-09-18,Premium,Monthly,599,6,3,124,1,Too hard to use
+CUST-02315,2025-05-23,Basic,Annual,199,7,0,58,1,Missing features I need
+CUST-02316,2025-01-17,Premium,Monthly,599,7,0,160,1,Too hard to use
+CUST-02317,2024-11-05,Standard,Monthly,349,3,2,25,0,
+CUST-02318,2024-09-10,Basic,Monthly,199,8,0,39,0,
+CUST-02319,2025-04-15,Standard,Monthly,349,5,0,74,0,
+CUST-02320,2025-03-10,Basic,Monthly,199,4,8,22,0,
+CUST-02321,2025-06-24,Basic,Monthly,199,3,2,172,1,Too hard to use
+CUST-02322,2025-07-08,Basic,Annual,199,36,3,2,0,
+CUST-02323,2024-02-22,Standard,Annual,349,17,1,31,0,
+CUST-02324,2024-12-06,Standard,Annual,349,2,0,185,1,Switched to a competitor
+CUST-02325,2024-08-24,Standard,Monthly,349,25,1,84,0,
+CUST-02326,2024-03-16,Basic,Monthly,199,7,5,72,0,
+CUST-02327,2024-04-26,Basic,Monthly,199,20,2,53,0,
+CUST-02328,2024-04-03,Basic,Monthly,199,6,2,10,0,
+CUST-02329,2024-12-21,Basic,Monthly,199,18,1,21,0,
+CUST-02330,2024-08-26,Premium,Monthly,599,5,1,35,0,
+CUST-02331,2024-03-03,Premium,Annual,599,1,2,86,0,
+CUST-02332,2024-09-03,Premium,Monthly,599,4,0,32,0,
+CUST-02333,2024-07-08,Premium,Monthly,599,3,5,73,0,
+CUST-02334,2024-01-30,Basic,Monthly,199,16,2,95,1,Too expensive
+CUST-02335,2024-05-13,Premium,Monthly,599,16,2,80,0,
+CUST-02336,2024-04-29,Basic,Monthly,199,1,0,36,0,
+CUST-02337,2025-04-22,Basic,Annual,199,8,2,79,0,
+CUST-02338,2025-05-31,Basic,Monthly,199,11,1,102,1,Too hard to use
+CUST-02339,2025-03-03,Standard,Annual,349,7,0,8,0,
+CUST-02340,2025-05-30,Basic,Monthly,199,3,0,46,1,Too expensive
+CUST-02341,2025-03-01,Premium,Monthly,599,8,3,81,1,Missing features I need
+CUST-02342,2024-05-15,Standard,Monthly,349,5,0,116,1,Too hard to use
+CUST-02343,2024-09-11,Premium,Annual,599,8,2,57,0,
+CUST-02344,2025-06-26,Standard,Annual,349,14,0,24,0,
+CUST-02345,2024-09-19,Standard,Annual,349,7,1,77,0,
+CUST-02346,2025-07-26,Basic,Annual,199,1,0,16,0,
+CUST-02347,2025-01-30,Standard,Annual,349,11,1,75,1,Missing features I need
+CUST-02348,2025-08-06,Basic,Monthly,199,2,1,35,0,
+CUST-02349,2025-07-19,Premium,Monthly,599,36,2,69,0,
+CUST-02350,2025-01-03,Standard,Annual,349,33,0,17,0,
+CUST-02351,2025-09-15,Basic,Monthly,199,25,0,30,0,
+CUST-02352,2024-11-12,Standard,Monthly,349,26,1,129,1,Too expensive
+CUST-02353,2025-02-24,Basic,Monthly,199,3,1,84,1,Too expensive
+CUST-02354,2025-06-23,Standard,Monthly,349,11,3,53,0,
+CUST-02355,2024-05-29,Standard,Annual,349,32,0,54,0,
+CUST-02356,2025-06-01,Basic,Monthly,199,5,1,38,0,
+CUST-02357,2025-05-30,Premium,Annual,599,3,5,54,0,
+CUST-02358,2024-01-15,Basic,Annual,199,7,1,88,0,
+CUST-02359,2024-07-02,Standard,Monthly,349,15,0,88,0,
+CUST-02360,2025-01-29,Basic,Annual,199,11,1,54,0,
+CUST-02361,2024-11-09,Basic,Monthly,199,2,5,77,0,
+CUST-02362,2025-03-14,Standard,Monthly,349,3,3,181,1,Switched to a competitor
+CUST-02363,2025-04-28,Premium,Monthly,599,5,1,87,0,
+CUST-02364,2025-05-14,Basic,Monthly,199,2,0,7,0,
+CUST-02365,2024-02-26,Premium,Annual,599,18,3,35,0,
+CUST-02366,2024-06-12,Basic,Monthly,199,5,2,177,1,Missing features I need
+CUST-02367,2025-05-29,Premium,Monthly,599,1,2,66,0,
+CUST-02368,2025-07-14,Premium,Annual,599,1,1,7,0,
+CUST-02369,2024-03-05,Basic,Annual,199,21,3,5,0,
+CUST-02370,2024-09-21,Premium,Monthly,599,6,0,90,0,
+CUST-02371,2025-06-26,Standard,Annual,349,1,0,13,0,
+CUST-02372,2024-10-23,Basic,Monthly,199,5,0,109,1,Too expensive
+CUST-02373,2025-01-04,Basic,Annual,199,24,0,58,0,
+CUST-02374,2025-05-16,Basic,Monthly,199,1,0,98,1,Too expensive
+CUST-02375,2024-12-12,Standard,Annual,349,1,0,65,0,
+CUST-02376,2024-06-16,Basic,Annual,199,15,2,30,0,
+CUST-02377,2025-04-11,Premium,Monthly,599,8,0,54,0,
+CUST-02378,2025-03-28,Premium,Annual,599,9,3,78,0,
+CUST-02379,2024-01-24,Standard,Annual,349,16,0,51,0,
+CUST-02380,2024-07-25,Premium,Annual,599,3,0,207,1,Missing features I need
+CUST-02381,2024-01-24,Premium,Monthly,599,17,0,53,0,
+CUST-02382,2024-02-29,Basic,Annual,199,19,1,52,0,
+CUST-02383,2025-09-10,Premium,Monthly,599,8,0,81,0,
+CUST-02384,2025-04-03,Standard,Monthly,349,27,1,41,0,
+CUST-02385,2024-06-16,Standard,Annual,349,3,0,77,0,
+CUST-02386,2025-07-23,Basic,Monthly,199,36,0,55,1,Missing features I need
+CUST-02387,2025-05-21,Basic,Annual,199,11,0,75,0,
+CUST-02388,2025-09-26,Basic,Monthly,199,25,0,52,0,
+CUST-02389,2025-05-05,Standard,Annual,349,4,0,48,0,
+CUST-02390,2024-08-11,Basic,Monthly,199,7,1,134,1,Poor support experience
+CUST-02391,2024-09-08,Premium,Annual,599,2,2,34,0,
+CUST-02392,2025-07-29,Standard,Annual,349,24,1,51,0,
+CUST-02393,2025-03-12,Premium,Monthly,599,36,0,73,0,
+CUST-02394,2025-05-01,Standard,Monthly,349,2,0,84,0,
+CUST-02395,2024-09-17,Premium,Annual,599,2,0,102,1,Poor support experience
+CUST-02396,2025-02-22,Premium,Annual,599,9,0,24,0,
+CUST-02397,2025-09-03,Basic,Monthly,199,15,3,66,0,
+CUST-02398,2025-07-01,Premium,Monthly,599,9,2,31,0,
+CUST-02399,2025-02-28,Basic,Monthly,199,1,2,198,1,Too hard to use
+CUST-02400,2024-04-10,Basic,Monthly,199,11,3,118,1,Missing features I need

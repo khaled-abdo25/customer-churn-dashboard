@@ -1,0 +1,60 @@
+// Customer churn - DAX measures
+// Model: a single table, Customers (from customers.csv).
+// Copy each measure into Power BI Desktop with Modeling > New measure.
+
+Customers = COUNTROWS ( Customers )
+
+Churned Customers =
+CALCULATE ( [Customers], Customers[churned] = 1 )
+
+Retained Customers =
+[Customers] - [Churned Customers]
+
+Churn Rate =
+DIVIDE ( [Churned Customers], [Customers] )
+
+MRR =
+SUMX ( Customers, Customers[monthly_fee] )
+
+Revenue at Risk =
+CALCULATE ( [MRR], Customers[churned] = 1 )
+
+Revenue at Risk % =
+DIVIDE ( [Revenue at Risk], [MRR] )
+
+Average Tenure (months) =
+AVERAGE ( Customers[tenure_months] )
+
+Average Support Tickets =
+AVERAGE ( Customers[support_tickets] )
+
+// Calculated column, not a measure: put tenure into bands for the churn-by-tenure chart.
+Tenure Band =
+SWITCH (
+    TRUE (),
+    Customers[tenure_months] <= 6, "1-6 months",
+    Customers[tenure_months] <= 12, "7-12 months",
+    Customers[tenure_months] <= 24, "13-24 months",
+    "25+ months"
+)
+
+// Retention at a point in time: share of the base whose tenure reached that month.
+Retention at 6 months =
+DIVIDE ( CALCULATE ( [Customers], Customers[tenure_months] >= 6 ), [Customers] )
+
+Retention at 12 months =
+DIVIDE ( CALCULATE ( [Customers], Customers[tenure_months] >= 12 ), [Customers] )
+
+Retention at 24 months =
+DIVIDE ( CALCULATE ( [Customers], Customers[tenure_months] >= 24 ), [Customers] )
+
+// Churn rate inside the current filter context - use it in the tenure-band chart.
+Churn Rate by Band =
+DIVIDE (
+    CALCULATE ( [Customers], Customers[churned] = 1 ),
+    [Customers]
+)
+
+// Reasons, for the bar chart: rank reasons by churned customers.
+Churned by Reason =
+CALCULATE ( [Churned Customers], ALLEXCEPT ( Customers, Customers[churn_reason] ) )
